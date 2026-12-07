@@ -1,0 +1,17 @@
+pub mod api;
+pub mod auth;
+pub mod bus;
+pub mod cli;
+pub mod client_id;
+pub mod config;
+pub mod covers;
+pub mod history;
+pub mod hls;
+pub mod hotkeys;
+pub mod icon;
+pub mod model;
+pub mod player;
+pub mod queue;
+pub mod scrobble;
+pub mod search_history;
+pub mod waveform;

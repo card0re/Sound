@@ -1,0 +1,241 @@
+import { Palette } from "theme.slint";
+
+export struct TrackRow {
+    title: string,
+    artist: string,
+    duration: string,
+    liked: bool,
+    badge: string,
+    cover: image,
+    playing: bool,
+    is-playlist: bool,
+}
+
+export component NavItem inherits Rectangle {
+    in property <string> label;
+    in property <bool> active;
+    callback clicked;
+    height: 34px;
+    border-radius: 6px;
+    background: active ? Palette.panel : (ta.has-hover ? Palette.hover : transparent);
+    Text {
+        x: 12px;
+        text: root.label;
+        color: root.active ? Palette.text : Palette.muted;
+        font-size: Palette.base;
+        font-weight: root.active ? 600 : 400;
+        vertical-alignment: center;
+    }
+    ta := TouchArea { clicked => { root.clicked(); } }
+}
+
+export component IconButton inherits Rectangle {
+    in property <string> icon;
+    in property <string> font: "Segoe Fluent Icons";
+    in property <color> tint: Palette.text;
+    in property <length> size: 16px;
+    callback clicked;
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+    background: ta.has-hover ? Palette.hover : transparent;
+    Text {
+        text: root.icon;
+        color: root.tint;
+        font-size: root.size;
+        font-family: root.font;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+    ta := TouchArea { clicked => { root.clicked(); } }
+}
+
+export component TrackItem inherits Rectangle {
+    in property <TrackRow> track;
+    in property <int> idx;
+    callback need-cover(int);
+    callback play;
+    callback like;
+    callback station;
+    height: 52px;
+    // строка показана (ListView создаёт только видимые) — попросить обложку
+    init => { root.need-cover(root.idx); }
+    changed idx => { root.need-cover(root.idx); }
+    background: ta.has-hover ? Palette.hover : transparent;
+    ta := TouchArea {
+        clicked => { root.play(); }
+    }
+    HorizontalLayout {
+        padding-left: 12px;
+        padding-right: 8px;
+        spacing: 12px;
+        Image {
+            width: 36px;
+            height: 36px;
+            y: (parent.height - self.height) / 2;
+            source: root.track.cover;
+            image-fit: cover;
+        }
+        VerticalLayout {
+            alignment: center;
+            spacing: 2px;
+            Text {
+                text: root.track.title;
+                color: root.track.playing ? Palette.accent : Palette.text;
+                font-size: Palette.base;
+                font-weight: root.track.playing ? 600 : 400;
+                overflow: elide;
+            }
+            Text {
+                text: root.track.artist;
+                color: Palette.muted;
+                font-size: 12px;
+                overflow: elide;
+            }
+        }
+        if root.track.badge != "": Text {
+            text: root.track.badge;
+            color: Palette.muted;
+            font-size: 12px;
+            vertical-alignment: center;
+        }
+        if ta.has-hover && !root.track.is-playlist: Rectangle {
+            width: st-text.preferred-width + 16px;
+            height: 26px;
+            y: (parent.height - self.height) / 2;
+            border-radius: 13px;
+            background: st-ta.has-hover ? Palette.panel : transparent;
+            border-width: 1px;
+            border-color: Palette.panel;
+            st-text := Text { text: "station"; color: Palette.muted; font-size: 12px; }
+            st-ta := TouchArea { clicked => { root.station(); } }
+        }
+        Text {
+            width: 40px;
+            text: root.track.duration;
+            color: Palette.muted;
+            font-size: 12px;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+        }
+        if !root.track.is-playlist: IconButton {
+            y: (parent.height - self.height) / 2;
+            icon: root.track.liked ? "\u{EB52}" : "\u{EB51}";
+            tint: root.track.liked ? Palette.heart : Palette.muted;
+            clicked => { root.like(); }
+        }
+    }
+}
+
+
+// Волна трека: сыгранная часть — акцентом, клик — перемотка (0..1).
+export component Waveform inherits Rectangle {
+    in property <[float]> bars;
+    in property <float> progress;
+    callback seek(float);
+    for b[i] in root.bars: Rectangle {
+        x: i * root.width / root.bars.length;
+        width: max(1px, root.width / root.bars.length - 1px);
+        height: max(2px, b * root.height);
+        y: (root.height - self.height) / 2;
+        background: (i + 0.5) / root.bars.length <= root.progress ? Palette.accent : (ta.has-hover ? Palette.muted : Palette.hover);
+    }
+    ta := TouchArea {
+        clicked => { root.seek(clamp(self.mouse-x / self.width, 0, 1)); }
+    }
+}
+
+// Поле поиска: крупное, скруглённое, с лупой и кнопкой «очистить».
+export component SearchBox inherits Rectangle {
+    in-out property <string> text <=> input.text;
+    out property <bool> typing: input.has-focus;
+    callback accepted(string);
+    callback edited(string);
+    public function grab-focus() {
+        input.focus();
+    }
+    height: 42px;
+    border-radius: 21px;
+    background: Palette.panel;
+    border-width: 1px;
+    border-color: input.has-focus ? Palette.accent : Palette.panel;
+    HorizontalLayout {
+        padding-left: 16px;
+        padding-right: 6px;
+        spacing: 10px;
+        Text {
+            text: "\u{E721}";
+            font-family: "Segoe Fluent Icons";
+            font-size: 14px;
+            color: input.has-focus ? Palette.accent : Palette.muted;
+            vertical-alignment: center;
+        }
+        Rectangle {
+            horizontal-stretch: 1;
+            input := TextInput {
+                single-line: true;
+                color: Palette.text;
+                font-size: 14px;
+                vertical-alignment: center;
+                accepted => { root.accepted(self.text); }
+                edited => { root.edited(self.text); }
+            }
+            if input.text == "": Text {
+                x: 0;
+                text: "Search tracks and artists";
+                color: Palette.muted;
+                font-size: 14px;
+                vertical-alignment: center;
+            }
+        }
+        if input.text != "": IconButton {
+            y: (parent.height - self.height) / 2;
+            icon: "\u{E711}";
+            size: 11px;
+            tint: Palette.muted;
+            clicked => {
+                input.text = "";
+                root.edited("");
+                input.focus();
+            }
+        }
+    }
+}
+
+// Строка недавнего запроса / подсказки: клик — искать, ✕ (для недавних) — убрать.
+export component QueryRow inherits Rectangle {
+    in property <string> query;
+    in property <bool> removable;
+    callback pick();
+    callback remove();
+    height: 38px;
+    border-radius: 6px;
+    background: ta.has-hover ? Palette.hover : transparent;
+    ta := TouchArea { clicked => { root.pick(); } }
+    HorizontalLayout {
+        padding-left: 14px;
+        padding-right: 6px;
+        spacing: 12px;
+        Text {
+            text: root.removable ? "\u{E81C}" : "\u{E721}";
+            font-family: "Segoe Fluent Icons";
+            font-size: 13px;
+            color: Palette.muted;
+            vertical-alignment: center;
+        }
+        Text {
+            horizontal-stretch: 1;
+            text: root.query;
+            color: Palette.text;
+            vertical-alignment: center;
+            overflow: elide;
+        }
+        if root.removable: IconButton {
+            y: (parent.height - self.height) / 2;
+            icon: "\u{E711}";
+            size: 10px;
+            tint: Palette.muted;
+            clicked => { root.remove(); }
+        }
+    }
+}

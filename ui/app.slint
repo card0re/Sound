@@ -1,0 +1,307 @@
+import { ListView, LineEdit, Slider, Palette as StdPalette } from "std-widgets.slint";
+import { Palette } from "theme.slint";
+import { SettingsView, SettingsData } from "settings.slint";
+import { TrackRow, NavItem, IconButton, TrackItem, Waveform, SearchBox, QueryRow } from "widgets.slint";
+
+export { TrackRow, SettingsData }
+export { MiniWindow } from "mini.slint";
+
+export component AppWindow inherits Window {
+    title: "Sound";
+    icon: @image-url("../assets/icon.png");
+    preferred-width: 960px;
+    preferred-height: 640px;
+    min-width: 560px;
+    min-height: 360px;
+    background: Palette.bg;
+    default-font-family: "Segoe UI Variable Text";
+    default-font-size: Palette.base;
+
+    // 0 поиск, 1 лента, 2 лайки, 3 плейлисты, 4 станция, 5 история, 6 настройки, 7 плейлист
+    in-out property <int> view: 2;
+    // тема из настроек: наши цвета и стандартные виджеты (ползунок, поля) — в одном режиме
+    in property <int> theme-mode;
+    changed theme-mode => { root.apply-theme(); }
+    function apply-theme() {
+        Palette.mode = root.theme-mode;
+        StdPalette.color-scheme = root.theme-mode == 1 ? ColorScheme.dark : root.theme-mode == 2 ? ColorScheme.light : ColorScheme.unknown;
+    }
+
+    in property <[TrackRow]> rows;
+    in property <string> now-playing;
+    in property <float> position;
+    in property <float> duration;
+    in property <bool> playing;
+    in-out property <float> volume: 0.7;
+    in property <string> status;
+    in property <bool> need-token;
+    in property <string> token-message;
+    in property <bool> loading;
+    in property <string> empty-text;
+    in property <bool> shuffle;
+    in property <[float]> wave;
+    in property <string> list-title;
+    in property <[string]> recent;
+    in property <[string]> suggestions;
+    // 0 — выкл, 1 — вся очередь, 2 — один трек
+    in property <int> repeat;
+
+    callback search(string);
+    callback select-view(int);
+    callback play-row(int);
+    callback toggle-like(int);
+    callback start-station(int);
+    callback load-more();
+    callback play-pause();
+    callback next();
+    callback prev();
+    callback seek(float);
+    callback set-volume(float);
+    callback submit-token(string, string);
+    callback need-cover(int);
+    callback quit();
+    callback search-edited(string);
+    callback remove-recent(string);
+    callback clear-recent();
+    callback toggle-shuffle();
+    callback cycle-repeat();
+    // горячие клавиши: true — нажатие обработано
+    callback key(string, bool, bool, bool) -> bool;
+
+    public function focus-search() {
+        root.select-view(0);
+        search-box.grab-focus();
+    }
+
+    public function unfocus() {
+        keys.focus();
+    }
+
+    init => {
+        keys.focus();
+        root.apply-theme();
+    }
+
+    property <bool> query-panel: root.view == 0 && (search-box.typing || root.rows.length == 0)
+        && (search-box.text == "" ? root.recent.length > 0 : root.suggestions.length > 0);
+
+    pure function mmss(s: float) -> string {
+        let m = floor(s / 60);
+        let r = floor(s - m * 60);
+        return m + ":" + (r < 10 ? "0" : "") + r;
+    }
+
+    keys := FocusScope {
+        key-pressed(e) => {
+            if (root.key(
+                    e.text == Key.LeftArrow ? "Left" : e.text == Key.RightArrow ? "Right"
+                    : e.text == Key.UpArrow ? "Up" : e.text == Key.DownArrow ? "Down"
+                    : e.text == Key.Escape ? "Escape" : e.text,
+                    e.modifiers.shift, e.modifiers.control, search-box.typing)) {
+                return accept;
+            }
+            return reject;
+        }
+    VerticalLayout {
+        HorizontalLayout {
+            VerticalLayout {
+                width: 168px;
+                padding: 12px;
+                spacing: 4px;
+                NavItem { label: "Search"; active: root.view == 0; clicked => { root.select-view(0); } }
+                NavItem { label: "Feed"; active: root.view == 1; clicked => { root.select-view(1); } }
+                NavItem { label: "Likes"; active: root.view == 2; clicked => { root.select-view(2); } }
+                NavItem { label: "Playlists"; active: root.view == 3 || root.view == 7; clicked => { root.select-view(3); } }
+                NavItem { label: "Station"; active: root.view == 4; clicked => { root.select-view(4); } }
+                NavItem { label: "History"; active: root.view == 5; clicked => { root.select-view(5); } }
+                NavItem { label: "Settings"; active: root.view == 6; clicked => { root.select-view(6); } }
+                Rectangle {}
+                NavItem { label: "Quit"; active: false; clicked => { root.quit(); } }
+            }
+            VerticalLayout {
+                padding-top: 12px;
+                padding-right: 12px;
+                spacing: 8px;
+                search-box := SearchBox {
+                    visible: root.view == 0;
+                    height: root.view == 0 ? 42px : 0px;
+                    accepted(text) => {
+                        root.search(text);
+                        keys.focus(); // после Enter пробел снова управляет плеером
+                    }
+                    edited(text) => { root.search-edited(text); }
+                }
+                // как в оригинале: пустое поле — недавние запросы, ввод — подсказки
+                if root.query-panel: VerticalLayout {
+                    padding-top: 4px;
+                    spacing: 2px;
+                    if search-box.text == "": HorizontalLayout {
+                        height: 28px;
+                        padding-left: 14px;
+                        Text { text: "Recent searches"; color: Palette.muted; font-size: 12px; vertical-alignment: center; }
+                        Rectangle { horizontal-stretch: 1; }
+                        Rectangle {
+                            width: clear-text.preferred-width + 16px;
+                            clear-text := Text { text: "Clear"; color: clear-ta.has-hover ? Palette.text : Palette.muted; font-size: 12px; }
+                            clear-ta := TouchArea { clicked => { root.clear-recent(); } }
+                        }
+                    }
+                    for q in (search-box.text == "" ? root.recent : root.suggestions): QueryRow {
+                        query: q;
+                        removable: search-box.text == "";
+                        pick => {
+                            search-box.text = q;
+                            root.search(q);
+                            keys.focus();
+                        }
+                        remove => { root.remove-recent(q); }
+                    }
+                    Rectangle { vertical-stretch: 1; }
+                }
+                if root.view == 7: HorizontalLayout {
+                    height: 36px;
+                    spacing: 6px;
+                    IconButton { y: (parent.height - self.height) / 2; icon: "\u{E72B}"; clicked => { root.select-view(3); } }
+                    Text {
+                        text: root.list-title;
+                        color: Palette.text;
+                        font-size: 16px;
+                        font-weight: 600;
+                        vertical-alignment: center;
+                        overflow: elide;
+                    }
+                }
+                if root.view == 6: SettingsView { }
+                if !root.query-panel && root.view != 6: Rectangle {
+                    list := ListView {
+                        for row[i] in root.rows: TrackItem {
+                            track: row;
+                            idx: i;
+                            need-cover(k) => { root.need-cover(k); }
+                            play => { root.play-row(i); }
+                            like => { root.toggle-like(i); }
+                            station => { root.start-station(i); }
+                        }
+                        changed content-y => {
+                            if (-self.content-y + self.visible-height >= self.content-height - 160px) {
+                                root.load-more();
+                            }
+                        }
+                    }
+                    if root.rows.length == 0: Text {
+                        text: root.loading ? "Loading…" : root.empty-text;
+                        color: Palette.muted;
+                        horizontal-alignment: center;
+                        vertical-alignment: center;
+                    }
+                }
+            }
+        }
+        // волна трека (или тонкая линия, пока её нет); клик — перемотка
+        if root.wave.length > 0: Waveform {
+            height: 34px;
+            bars: root.wave;
+            progress: root.duration > 0 ? root.position / root.duration : 0;
+            seek(f) => { root.seek(f * root.duration); }
+        }
+        if root.wave.length == 0: Rectangle {
+            height: 10px;
+            background: transparent;
+            Rectangle {
+                y: 4px;
+                height: seek-area.has-hover ? 4px : 2px;
+                background: Palette.panel;
+            }
+            Rectangle {
+                x: 0;
+                y: 4px;
+                width: root.duration > 0 ? parent.width * clamp(root.position / root.duration, 0, 1) : 0;
+                height: seek-area.has-hover ? 4px : 2px;
+                background: Palette.accent;
+            }
+            seek-area := TouchArea {
+                clicked => {
+                    if (root.duration > 0) {
+                        root.seek(self.mouse-x / self.width * root.duration);
+                    }
+                }
+            }
+        }
+        HorizontalLayout {
+            height: 60px;
+            padding-left: 12px;
+            padding-right: 16px;
+            spacing: 6px;
+            IconButton { y: (parent.height - self.height) / 2; icon: "\u{E892}"; clicked => { root.prev(); } }
+            IconButton { y: (parent.height - self.height) / 2; icon: root.playing ? "\u{E769}" : "\u{E768}"; size: 18px; clicked => { root.play-pause(); } }
+            IconButton { y: (parent.height - self.height) / 2; icon: "\u{E893}"; clicked => { root.next(); } }
+            IconButton {
+                y: (parent.height - self.height) / 2;
+                icon: "\u{E8B1}";
+                size: 14px;
+                tint: root.shuffle ? Palette.accent : Palette.muted;
+                clicked => { root.toggle-shuffle(); }
+            }
+            IconButton {
+                y: (parent.height - self.height) / 2;
+                icon: root.repeat == 2 ? "\u{E8ED}" : "\u{E8EE}";
+                size: 14px;
+                tint: root.repeat > 0 ? Palette.accent : Palette.muted;
+                clicked => { root.cycle-repeat(); }
+            }
+            VerticalLayout {
+                padding-left: 10px;
+                horizontal-stretch: 1;
+                alignment: center;
+                spacing: 2px;
+                Text { text: root.now-playing; color: Palette.text; overflow: elide; }
+                Text {
+                    text: root.status != "" ? root.status : (root.duration > 0 ? root.mmss(root.position) + " / " + root.mmss(root.duration) : "");
+                    color: root.status != "" ? Palette.heart : Palette.muted;
+                    font-size: 12px;
+                    overflow: elide;
+                }
+            }
+            Text { text: "\u{E767}"; font-family: "Segoe Fluent Icons"; color: Palette.muted; vertical-alignment: center; }
+            Slider {
+                width: 110px;
+                minimum: 0;
+                maximum: 1;
+                value <=> root.volume;
+                changed(v) => { root.set-volume(v); }
+            }
+        }
+    }
+    }
+
+    if root.need-token: Rectangle {
+        background: Palette.bg;
+        TouchArea { } // поверх основного окна: клики под экран входа не проходят
+        VerticalLayout {
+            alignment: center;
+            padding: 48px;
+            spacing: 14px;
+            Text {
+                text: "Sign in to SoundCloud";
+                color: Palette.text;
+                font-size: 20px;
+                font-weight: 600;
+            }
+            Text {
+                text: root.token-message;
+                color: Palette.muted;
+                wrap: word-wrap;
+            }
+            access := LineEdit { placeholder-text: "oauth_token"; input-type: password; }
+            refresh := LineEdit { input-type: password; placeholder-text: "oauth_refresh_token (optional, without it you stay signed in for a day)"; }
+            Rectangle {
+                height: 36px;
+                width: 120px;
+                border-radius: 6px;
+                background: Palette.accent;
+                Text { text: "Sign in"; color: Palette.bg; font-weight: 600; }
+                TouchArea { clicked => { root.submit-token(access.text, refresh.text); } }
+            }
+        }
+    }
+}

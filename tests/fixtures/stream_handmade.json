@@ -1,0 +1,10 @@
+{
+  "collection": [
+    {"type": "track", "track": {"id": 1, "title": "A", "user": {"id": 10, "username": "u"}, "duration": 1000, "permalink_url": "https://x/a", "media": {"transcodings": []}}},
+    {"type": "track-repost", "track": {"id": 2, "title": "B", "user": {"id": 11, "username": "v"}, "duration": 1000, "permalink_url": "https://x/b", "media": {"transcodings": []}}},
+    {"type": "playlist", "playlist": {"id": 99, "title": "P"}},
+    {"type": "playlist-repost", "playlist": {"id": 98, "title": "Q"}},
+    {"type": "track-repost", "track": {"id": 1, "title": "A", "user": {"id": 10, "username": "u"}, "duration": 1000, "permalink_url": "https://x/a", "media": {"transcodings": []}}}
+  ],
+  "next_href": "https://api-v2.soundcloud.com/stream?offset=abc&limit=50"
+}

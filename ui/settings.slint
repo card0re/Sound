@@ -1,0 +1,100 @@
+import { Switch, Button, ScrollView, AboutSlint } from "std-widgets.slint";
+import { Palette } from "theme.slint";
+
+// Переключатель из нескольких вариантов (язык, тема).
+component Segmented inherits HorizontalLayout {
+    in property <[string]> options;
+    in property <int> selected;
+    callback picked(int);
+    spacing: 4px;
+    for o[i] in root.options: Rectangle {
+        height: 30px;
+        width: t.preferred-width + 24px;
+        border-radius: 15px;
+        background: i == root.selected ? Palette.accent : (ta.has-hover ? Palette.hover : Palette.panel);
+        t := Text { text: o; color: i == root.selected ? Palette.bg : Palette.text; font-size: 12px; }
+        ta := TouchArea { clicked => { root.picked(i); } }
+    }
+}
+
+component Section inherits VerticalLayout {
+    in property <string> title;
+    spacing: 8px;
+    padding-bottom: 14px;
+    Text { text: root.title; color: Palette.text; font-size: 15px; font-weight: 600; }
+    @children
+}
+
+component Row inherits HorizontalLayout {
+    in property <string> label;
+    spacing: 12px;
+    min-height: 30px;
+    Text { text: root.label; color: Palette.text; vertical-alignment: center; horizontal-stretch: 1; wrap: word-wrap; }
+    @children
+}
+
+// Данные экрана настроек: заполняет и слушает Rust (app/settings.rs).
+export global SettingsData {
+    in-out property <int> theme;
+    in-out property <bool> autostation;
+    in-out property <bool> close-to-tray;
+    in-out property <string> version;
+
+    callback set-theme(int);
+    callback set-autostation(bool);
+    callback set-close-to-tray(bool);
+    callback logout();
+    callback open-url(string);
+
+}
+
+export component SettingsView inherits ScrollView {
+    VerticalLayout {
+        padding: 8px;
+        padding-right: 20px;
+        spacing: 6px;
+        alignment: start;
+
+        Section {
+            title: "Appearance";
+            Row { label: "Theme"; Segmented { options: ["Match system", "Dark", "Light"]; selected: SettingsData.theme; picked(i) => { SettingsData.set-theme(i); } } }
+        }
+
+        Section {
+            title: "Playback";
+            Row {
+                label: "When the queue ends, start a station from the last track";
+                Switch { checked: SettingsData.autostation; toggled => { SettingsData.set-autostation(self.checked); } }
+            }
+            Row {
+                label: "Closing the window hides it to the tray (turn off to quit on close)";
+                Switch { checked: SettingsData.close-to-tray; toggled => { SettingsData.set-close-to-tray(self.checked); } }
+            }
+        }
+
+        Section {
+            title: "Account";
+            HorizontalLayout {
+                alignment: start;
+                Button { text: "Sign out of SoundCloud"; clicked => { SettingsData.logout(); } }
+            }
+        }
+
+        Section {
+            title: "About";
+            AboutSlint {
+                max-height: 70px;
+            }
+            Text { text: "Sound " + SettingsData.version + ", an unofficial SoundCloud client. MIT license."; color: Palette.muted; wrap: word-wrap; }
+            HorizontalLayout {
+                alignment: start;
+                spacing: 16px;
+                Text {
+                    text: "Source code";
+                    color: Palette.accent;
+                    TouchArea { clicked => { SettingsData.open-url("https://github.com/card0re/Sound"); } }
+                }
+            }
+        }
+    }
+}

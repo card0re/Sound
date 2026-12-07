@@ -1,0 +1,4190 @@
+{
+  "collection": [
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-NbiTxz9fagemVHeq-nRlzxg-large.jpg",
+      "caption": null,
+      "display_date": "2022-12-07T06:14:58Z",
+      "duration": 290057,
+      "full_duration": 290038,
+      "id": 1397776639,
+      "kind": "track",
+      "last_modified": "2022-12-07T06:15:09Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 290057,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1397776639/fdf645a3-8e90-4e1f-ae5a-61e2ecccd25c/stream/hls"
+          },
+          {
+            "duration": 290057,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1397776639/ed3ef6b5-7c42-40f0-8f24-b7e64e0a1bd8/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "n-u-ng-y-y-lofi-soobin-ho-ng-s",
+      "permalink_url": "https://soundcloud.com/thanh-nh-227237344/n-u-ng-y-y-lofi-soobin-ho-ng-s",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1397776639",
+      "station_urn": "soundcloud:system-playlists:track-stations:1397776639",
+      "title": "Nếu Ngày Ấy ( Lofi ) - Soobin Hoàng Sơn",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1397776639",
+      "urn": "soundcloud:tracks:1397776639",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-nswALsK7GgfcIKSK-zwbrwQ-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ben Tre",
+        "country_code": "VN",
+        "first_name": "Định",
+        "followers_count": 281,
+        "full_name": "Định Thanh",
+        "id": 959172046,
+        "kind": "user",
+        "last_modified": "2024-01-06T08:27:20Z",
+        "last_name": "Thanh",
+        "permalink": "thanh-nh-227237344",
+        "permalink_url": "https://soundcloud.com/thanh-nh-227237344",
+        "station_permalink": "artist-stations:959172046",
+        "station_urn": "soundcloud:system-playlists:artist-stations:959172046",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A959172046",
+        "urn": "soundcloud:users:959172046",
+        "username": "Thanh Định",
+        "verified": false
+      },
+      "user_id": 959172046
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-tPw3tzCFJ7pRctLH-HcE05g-large.jpg",
+      "caption": null,
+      "display_date": "2024-09-05T07:12:11Z",
+      "duration": 275742,
+      "full_duration": 275722,
+      "id": 1910570870,
+      "kind": "track",
+      "last_modified": "2025-07-18T17:25:55Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 275742,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1910570870/849712c9-4178-4d99-af1d-1e81d25e7281/stream/hls"
+          },
+          {
+            "duration": 275742,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1910570870/a089cb44-0be3-4436-bb42-9d7fbb97e4a9/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "24h-lyly-ft-magazine-arrix",
+      "permalink_url": "https://soundcloud.com/ng-khoa-746098725/24h-lyly-ft-magazine-arrix",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1910570870",
+      "station_urn": "soundcloud:system-playlists:track-stations:1910570870",
+      "title": "24h",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1910570870",
+      "urn": "soundcloud:tracks:1910570870",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-aU3NQg4CN079oJQ3-OVfmmA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Busan",
+        "country_code": "KR",
+        "first_name": "Khoa",
+        "followers_count": 396,
+        "full_name": "Khoa Đăng",
+        "id": 1359379962,
+        "kind": "user",
+        "last_modified": "2025-08-23T12:01:29Z",
+        "last_name": "Đăng",
+        "permalink": "ng-khoa-746098725",
+        "permalink_url": "https://soundcloud.com/ng-khoa-746098725",
+        "station_permalink": "artist-stations:1359379962",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1359379962",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1359379962",
+        "urn": "soundcloud:users:1359379962",
+        "username": "Dang Khoa",
+        "verified": false
+      },
+      "user_id": 1359379962
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-0ljHO6lNVPp3dJPy-CTOtGw-large.jpg",
+      "caption": "chilling",
+      "display_date": "2021-12-05T02:55:01Z",
+      "duration": 210776,
+      "full_duration": 210756,
+      "id": 1172136256,
+      "kind": "track",
+      "last_modified": "2022-01-18T14:56:51Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 210776,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/6eb44287-9c0e-42c9-ab77-53745fd3131e/stream/hls"
+          },
+          {
+            "duration": 210776,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/0d550d14-46cf-42a4-9b62-ad7f651bc0ca/stream/hls"
+          },
+          {
+            "duration": 210776,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/686cc901-c6b3-4f95-af97-36e129826b4d/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "chuyen-doi-ta-emcee-l-ft-muoii-lofi-ver",
+      "permalink_url": "https://soundcloud.com/minh-ph-789763242/chuyen-doi-ta-emcee-l-ft-muoii-lofi-ver",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1172136256",
+      "station_urn": "soundcloud:system-playlists:track-stations:1172136256",
+      "title": "Chuyện Đôi Ta  - Emcee L Ft Muộii (lofi ver.)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1172136256",
+      "urn": "soundcloud:tracks:1172136256",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000966168841-jtxi5g-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hai Phong",
+        "country_code": "VN",
+        "first_name": "Phú",
+        "followers_count": 540,
+        "full_name": "Phú Đỗ Minh",
+        "id": 948916771,
+        "kind": "user",
+        "last_modified": "2023-12-26T11:20:13Z",
+        "last_name": "Đỗ Minh",
+        "permalink": "minh-ph-789763242",
+        "permalink_url": "https://soundcloud.com/minh-ph-789763242",
+        "station_permalink": "artist-stations:948916771",
+        "station_urn": "soundcloud:system-playlists:artist-stations:948916771",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A948916771",
+        "urn": "soundcloud:users:948916771",
+        "username": "aga1n",
+        "verified": false
+      },
+      "user_id": 948916771
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-Wlp4Yz0biydOymIY-XulhEg-large.jpg",
+      "caption": null,
+      "display_date": "2021-06-14T15:40:10Z",
+      "duration": 165218,
+      "full_duration": 165198,
+      "id": 1068221248,
+      "kind": "track",
+      "last_modified": "2021-06-14T15:40:11Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 165218,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1068221248/79fd32ca-f1fb-415b-b95d-42c1f22115b2/stream/hls"
+          },
+          {
+            "duration": 165218,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1068221248/784e264c-72c2-4aa7-b629-6830d4ac2222/stream/hls"
+          },
+          {
+            "duration": 165218,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1068221248/9f35a0ef-c157-45a5-ae23-8f925162dc9f/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "she-neva-know-lofi-ver",
+      "permalink_url": "https://soundcloud.com/tien-pham-418156952/she-neva-know-lofi-ver",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1068221248",
+      "station_urn": "soundcloud:system-playlists:track-stations:1068221248",
+      "title": "She Neva Know Lofi Ver",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1068221248",
+      "urn": "soundcloud:tracks:1068221248",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-8ZMhNK4iv3gTcbYS-1JD89g-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": null,
+        "first_name": "Tien",
+        "followers_count": 272,
+        "full_name": "Tien Pham",
+        "id": 779476813,
+        "kind": "user",
+        "last_modified": "2024-02-10T08:45:29Z",
+        "last_name": "Pham",
+        "permalink": "tien-pham-418156952",
+        "permalink_url": "https://soundcloud.com/tien-pham-418156952",
+        "station_permalink": "artist-stations:779476813",
+        "station_urn": "soundcloud:system-playlists:artist-stations:779476813",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A779476813",
+        "urn": "soundcloud:users:779476813",
+        "username": "Tien Pham",
+        "verified": false
+      },
+      "user_id": 779476813
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-tewdMxMKa6az8oEb-Jby70g-large.jpg",
+      "caption": null,
+      "display_date": "2025-10-10T06:42:53Z",
+      "duration": 292686,
+      "full_duration": 292676,
+      "id": 2186859363,
+      "kind": "track",
+      "last_modified": "2026-11-30T11:09:04Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 292686,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2186859363/590d8411-518e-4db6-91e5-8c5880fea6b7/stream/hls"
+          },
+          {
+            "duration": 292686,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2186859363/8d8c1b36-259b-4650-a868-45d5b1001a33/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "b-ng-hoa-p-nh-t",
+      "permalink_url": "https://soundcloud.com/dong-thach-670282842/b-ng-hoa-p-nh-t",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2186859363",
+      "station_urn": "soundcloud:system-playlists:track-stations:2186859363",
+      "title": "bông hoa đẹp nhất",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2186859363",
+      "urn": "soundcloud:tracks:2186859363",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-oB3fhEWkNhn5P8Oa-uYufGQ-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Singapore",
+        "country_code": "VN",
+        "first_name": "Dong",
+        "followers_count": 126,
+        "full_name": "Dong Thach",
+        "id": 1564674450,
+        "kind": "user",
+        "last_modified": "2026-02-08T09:26:20Z",
+        "last_name": "Thach",
+        "permalink": "dong-thach-670282842",
+        "permalink_url": "https://soundcloud.com/dong-thach-670282842",
+        "station_permalink": "artist-stations:1564674450",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1564674450",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1564674450",
+        "urn": "soundcloud:users:1564674450",
+        "username": "Thach Nhat Dong",
+        "verified": false
+      },
+      "user_id": 1564674450
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-uIrDXMqRizVaTrgn-Y6XnJg-large.jpg",
+      "caption": null,
+      "display_date": "2022-01-20T14:40:48Z",
+      "duration": 254446,
+      "full_duration": 254433,
+      "id": 1200040123,
+      "kind": "track",
+      "last_modified": "2022-04-11T06:32:08Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 254446,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1200040123/14266789-72fc-47e4-b46e-c5d6cdf79dc9/stream/hls"
+          },
+          {
+            "duration": 254446,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1200040123/e9d69499-5591-4701-b615-d4e0af687184/stream/hls"
+          },
+          {
+            "duration": 254446,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1200040123/5d98a5f2-974f-42d3-9061-f174bb52a981/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "dang-ly-ra-phai-la-anh-duc-truong-kun-bmz",
+      "permalink_url": "https://soundcloud.com/ng-b-nh-minh-2/dang-ly-ra-phai-la-anh-duc-truong-kun-bmz",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1200040123",
+      "station_urn": "soundcloud:system-playlists:track-stations:1200040123",
+      "title": "Đáng Lý Ra Phải Là Anh - Đức Trường ft. Kun",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1200040123",
+      "urn": "soundcloud:tracks:1200040123",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-3Nv4vNimZO5ULGyR-QPoJxw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 737,
+        "full_name": "",
+        "id": 152927411,
+        "kind": "user",
+        "last_modified": "2022-02-01T18:42:33Z",
+        "last_name": "",
+        "permalink": "ng-b-nh-minh-2",
+        "permalink_url": "https://soundcloud.com/ng-b-nh-minh-2",
+        "station_permalink": "artist-stations:152927411",
+        "station_urn": "soundcloud:system-playlists:artist-stations:152927411",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A152927411",
+        "urn": "soundcloud:users:152927411",
+        "username": "Bình Minh",
+        "verified": false
+      },
+      "user_id": 152927411
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-pPkLtqAHtadptxpa-zDuceA-large.jpg",
+      "caption": null,
+      "display_date": "2023-12-11T10:43:30Z",
+      "duration": 212006,
+      "full_duration": 212010,
+      "id": 1687605723,
+      "kind": "track",
+      "last_modified": "2026-11-23T13:54:46Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 212006,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1687605723/6c6b00b0-f07a-4019-bfa8-9044fefccd2b/stream/hls"
+          },
+          {
+            "duration": 212006,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1687605723/af4e38e0-cded-4101-a65b-d4c788ff3be9/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "anh-a-quen-vo-i-co-o-n",
+      "permalink_url": "https://soundcloud.com/triett-pahm/anh-a-quen-vo-i-co-o-n",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1687605723",
+      "station_urn": "soundcloud:system-playlists:track-stations:1687605723",
+      "title": "Anh Đã Quen Với Cô Đơn",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1687605723",
+      "urn": "soundcloud:tracks:1687605723",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-0bjh24gS6S65O1WL-GzYwdw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ha Noi",
+        "country_code": "VN",
+        "first_name": "Pahm",
+        "followers_count": 471,
+        "full_name": "Pahm Triett",
+        "id": 1126260088,
+        "kind": "user",
+        "last_modified": "2026-11-23T13:55:32Z",
+        "last_name": "Triett",
+        "permalink": "triett-pahm",
+        "permalink_url": "https://soundcloud.com/triett-pahm",
+        "station_permalink": "artist-stations:1126260088",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1126260088",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1126260088",
+        "urn": "soundcloud:users:1126260088",
+        "username": "Mr Titt",
+        "verified": false
+      },
+      "user_id": 1126260088
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-9BNAUw25RbctDmNH-ifVz0g-large.jpg",
+      "caption": "Lofi music",
+      "display_date": "2022-05-25T08:48:55Z",
+      "duration": 249509,
+      "full_duration": 249496,
+      "id": 1274808823,
+      "kind": "track",
+      "last_modified": "2022-05-25T08:49:37Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 249509,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/7fe1bef3-4819-4c79-a3f6-79cc01ee859e/stream/hls"
+          },
+          {
+            "duration": 249509,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/8635d792-677a-45b8-9bcd-8ebbdaf3c266/stream/hls"
+          },
+          {
+            "duration": 249509,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/dceccf1b-164f-45a7-8f3c-b488ebcde36b/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "y-u-t-u-m-ra-lil-z-poet-lofi",
+      "permalink_url": "https://soundcloud.com/ekidprodr/y-u-t-u-m-ra-lil-z-poet-lofi",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1274808823",
+      "station_urn": "soundcloud:system-playlists:track-stations:1274808823",
+      "title": "Yêu Từ Đâu Mà Ra - Lil Z Poet (Lofi ver. by Ekid) | Lofi Vietnam",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1274808823",
+      "urn": "soundcloud:tracks:1274808823",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-4OeLpEp6AoLpwLY5-Vf5BEw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 1061,
+        "full_name": "",
+        "id": 286496684,
+        "kind": "user",
+        "last_modified": "2026-02-16T08:51:21Z",
+        "last_name": "",
+        "permalink": "ekidprodr",
+        "permalink_url": "https://soundcloud.com/ekidprodr",
+        "station_permalink": "artist-stations:286496684",
+        "station_urn": "soundcloud:system-playlists:artist-stations:286496684",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A286496684",
+        "urn": "soundcloud:users:286496684",
+        "username": "Ekid",
+        "verified": false
+      },
+      "user_id": 286496684
+    },
+    {
+      "artwork_url": null,
+      "caption": null,
+      "display_date": "2022-12-01T15:39:48Z",
+      "duration": 234234,
+      "full_duration": 234214,
+      "id": 1394183809,
+      "kind": "track",
+      "last_modified": "2022-12-01T15:39:49Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 234234,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1394183809/94fbfb8e-6b98-4558-b8e6-751a7f58ebb1/stream/hls"
+          },
+          {
+            "duration": 234234,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1394183809/6ff47f7f-83d3-49b6-81d4-711d4304da04/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "banh-mi-khong-dat-g-x-du-uyen",
+      "permalink_url": "https://soundcloud.com/thuongchotamthancohan281/banh-mi-khong-dat-g-x-du-uyen",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1394183809",
+      "station_urn": "soundcloud:system-playlists:track-stations:1394183809",
+      "title": "Bánh Mì Không - Đạt G X Du Uyên",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1394183809",
+      "urn": "soundcloud:tracks:1394183809",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-zQEPhkYMXGEnfXjQ-q3RT7w-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "HYc",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 323,
+        "full_name": "Xuân",
+        "id": 1061400574,
+        "kind": "user",
+        "last_modified": "2026-06-19T10:01:23Z",
+        "last_name": "Xuân",
+        "permalink": "thuongchotamthancohan281",
+        "permalink_url": "https://soundcloud.com/thuongchotamthancohan281",
+        "station_permalink": "artist-stations:1061400574",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1061400574",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1061400574",
+        "urn": "soundcloud:users:1061400574",
+        "username": "khê",
+        "verified": false
+      },
+      "user_id": 1061400574
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-2GBzSYAcctwO2Xqa-AAMtqA-large.jpg",
+      "caption": null,
+      "display_date": "2024-05-19T06:35:18Z",
+      "duration": 302695,
+      "full_duration": 302681,
+      "id": 1825320069,
+      "kind": "track",
+      "last_modified": "2026-04-11T18:22:45Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 302695,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1825320069/a12182c2-d68c-4f9c-8a2d-b211cf0e7411/stream/hls"
+          },
+          {
+            "duration": 302695,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1825320069/72ab938a-83e4-4463-9a54-e27d8ffd7206/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "nhu-anh-a-tha-y-em-lofi-ver",
+      "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max/nhu-anh-a-tha-y-em-lofi-ver",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1825320069",
+      "station_urn": "soundcloud:system-playlists:track-stations:1825320069",
+      "title": "Như Anh Đã Thấy Em",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1825320069",
+      "urn": "soundcloud:tracks:1825320069",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-4z4WySTlXmyEnZ7s-8QIY2w-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Bình Phước",
+        "country_code": "VN",
+        "first_name": "Max",
+        "followers_count": 1829,
+        "full_name": "Max Siu",
+        "id": 1393674933,
+        "kind": "user",
+        "last_modified": "2026-04-11T18:22:34Z",
+        "last_name": "Siu",
+        "permalink": "playlist-lofi-chill-siu-max",
+        "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max",
+        "station_permalink": "artist-stations:1393674933",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1393674933",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1393674933",
+        "urn": "soundcloud:users:1393674933",
+        "username": "Lofi Chill",
+        "verified": false
+      },
+      "user_id": 1393674933
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000176945984-rjnjrq-large.jpg",
+      "caption": null,
+      "display_date": "2016-08-16T08:20:11Z",
+      "duration": 253513,
+      "full_duration": 253568,
+      "id": 278472037,
+      "kind": "track",
+      "last_modified": "2016-08-16T08:20:15Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 253513,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:278472037/0115f3f9-071e-4dfe-876a-d3564deeedc4/stream/hls"
+          },
+          {
+            "duration": 253513,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:278472037/ce2a1dba-c5d0-429f-bdd7-5210542b8a0f/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "yeu-mot-nguoi-co-le",
+      "permalink_url": "https://soundcloud.com/nhactonghop/yeu-mot-nguoi-co-le",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:278472037",
+      "station_urn": "soundcloud:system-playlists:track-stations:278472037",
+      "title": "Yêu Một Người Có Lẽ",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A278472037",
+      "urn": "soundcloud:tracks:278472037",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000244884561-3tj55j-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "",
+        "followers_count": 180,
+        "full_name": "",
+        "id": 244901417,
+        "kind": "user",
+        "last_modified": "2016-08-09T04:10:04Z",
+        "last_name": "",
+        "permalink": "nhactonghop",
+        "permalink_url": "https://soundcloud.com/nhactonghop",
+        "station_permalink": "artist-stations:244901417",
+        "station_urn": "soundcloud:system-playlists:artist-stations:244901417",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A244901417",
+        "urn": "soundcloud:users:244901417",
+        "username": "Nhạc Tổng hợp",
+        "verified": false
+      },
+      "user_id": 244901417
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-m8tb9fGFZqftgwHT-Fl8ncQ-large.jpg",
+      "caption": null,
+      "display_date": "2025-10-23T13:20:55Z",
+      "duration": 199294,
+      "full_duration": 199288,
+      "id": 2197106259,
+      "kind": "track",
+      "last_modified": "2025-10-23T13:22:01Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 199294,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2197106259/201ebd08-6179-42e1-a18e-ec3c27754c03/stream/hls"
+          },
+          {
+            "duration": 199294,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2197106259/86d7f122-b7a5-44eb-8d1e-8049a8335f5f/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "khong-buong-lofi",
+      "permalink_url": "https://soundcloud.com/my-sayhi/khong-buong-lofi",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2197106259",
+      "station_urn": "soundcloud:system-playlists:track-stations:2197106259",
+      "title": "không buông     |lofi|",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2197106259",
+      "urn": "soundcloud:tracks:2197106259",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-V9CVqbSf6yw536qk-x8TU8A-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "My",
+        "followers_count": 1813,
+        "full_name": "My Sayhi",
+        "id": 942347812,
+        "kind": "user",
+        "last_modified": "2026-04-27T08:25:54Z",
+        "last_name": "Sayhi",
+        "permalink": "my-sayhi",
+        "permalink_url": "https://soundcloud.com/my-sayhi",
+        "station_permalink": "artist-stations:942347812",
+        "station_urn": "soundcloud:system-playlists:artist-stations:942347812",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A942347812",
+        "urn": "soundcloud:users:942347812",
+        "username": "tomie",
+        "verified": false
+      },
+      "user_id": 942347812
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000035076847-jn889n-large.jpg",
+      "caption": null,
+      "display_date": "2012-11-28T10:27:19Z",
+      "duration": 247342,
+      "full_duration": 247350,
+      "id": 69153607,
+      "kind": "track",
+      "last_modified": "2014-12-16T01:59:50Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 247342,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:69153607/9c8156aa-7dc2-4ba2-9710-f5b1530409f9/stream/hls"
+          },
+          {
+            "duration": 247342,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:69153607/15285472-11e7-491b-beb9-11920d5f024e/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "du-co-cach-xa-dinh-manh-ninh",
+      "permalink_url": "https://soundcloud.com/nghiacoi/du-co-cach-xa-dinh-manh-ninh",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:69153607",
+      "station_urn": "soundcloud:system-playlists:track-stations:69153607",
+      "title": "Dù Có Cách Xa - Đinh Mạnh Ninh",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A69153607",
+      "urn": "soundcloud:tracks:69153607",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000027380447-2capqu-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ho Chi Minh City",
+        "country_code": null,
+        "first_name": "Nghia",
+        "followers_count": 526,
+        "full_name": "Nghia D. Nguyen",
+        "id": 5847320,
+        "kind": "user",
+        "last_modified": "2015-09-01T15:40:37Z",
+        "last_name": "D. Nguyen",
+        "permalink": "nghiacoi",
+        "permalink_url": "https://soundcloud.com/nghiacoi",
+        "station_permalink": "artist-stations:5847320",
+        "station_urn": "soundcloud:system-playlists:artist-stations:5847320",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A5847320",
+        "urn": "soundcloud:users:5847320",
+        "username": "Nghia D. Nguyen",
+        "verified": false
+      },
+      "user_id": 5847320
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000654140140-ak64cl-large.jpg",
+      "caption": null,
+      "display_date": "2019-12-18T08:10:27Z",
+      "duration": 222360,
+      "full_duration": 222354,
+      "id": 729870493,
+      "kind": "track",
+      "last_modified": "2026-08-13T05:54:49Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 222360,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:729870493/3b7d2b77-23b3-4259-a0eb-b9fae16cab09/stream/hls"
+          },
+          {
+            "duration": 222360,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:729870493/9c8131fd-3510-4ded-a2ce-641858cf18d9/stream/hls"
+          },
+          {
+            "duration": 222360,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:729870493/d46d2a46-da05-445a-84f9-a4e75c16f01b/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "buon-thi-cu-khoc-di-lynk-lee",
+      "permalink_url": "https://soundcloud.com/lynk_lee/buon-thi-cu-khoc-di-lynk-lee",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:729870493",
+      "station_urn": "soundcloud:system-playlists:track-stations:729870493",
+      "title": "Buồn Thì Cứ Khóc Đi - Lynk Lee",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A729870493",
+      "urn": "soundcloud:tracks:729870493",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000747283588-equeaz-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": true
+        },
+        "city": "thành phố Hồ Chí Minh",
+        "country_code": "VN",
+        "first_name": "Lynk",
+        "followers_count": 20927,
+        "full_name": "Lynk Lee",
+        "id": 9847820,
+        "kind": "user",
+        "last_modified": "2026-09-12T17:51:06Z",
+        "last_name": "Lee",
+        "permalink": "lynk_lee",
+        "permalink_url": "https://soundcloud.com/lynk_lee",
+        "station_permalink": "artist-stations:9847820",
+        "station_urn": "soundcloud:system-playlists:artist-stations:9847820",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A9847820",
+        "urn": "soundcloud:users:9847820",
+        "username": "Lynk Lee",
+        "verified": true
+      },
+      "user_id": 9847820
+    },
+    {
+      "artwork_url": null,
+      "caption": null,
+      "display_date": "2017-04-27T14:18:03Z",
+      "duration": 232979,
+      "full_duration": 233032,
+      "id": 319734663,
+      "kind": "track",
+      "last_modified": "2018-04-12T21:40:01Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 232979,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:319734663/0b2421cf-e0cd-428e-b803-c0a689cdd5ad/stream/hls"
+          },
+          {
+            "duration": 232979,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:319734663/d3038594-89a0-4cdb-a594-e0706f418972/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "co-em-cho-official-min-ft-mra",
+      "permalink_url": "https://soundcloud.com/quang-nguyen-07/co-em-cho-official-min-ft-mra",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:319734663",
+      "station_urn": "soundcloud:system-playlists:track-stations:319734663",
+      "title": "Có Em Chờ ( FULL MP3 LYRICS) - Min f.t Mr.A",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A319734663",
+      "urn": "soundcloud:tracks:319734663",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000302218446-z2fr8z-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ha Noi",
+        "country_code": "VN",
+        "first_name": "Quang",
+        "followers_count": 379,
+        "full_name": "Quang Nguyen",
+        "id": 101216503,
+        "kind": "user",
+        "last_modified": "2022-05-13T04:57:49Z",
+        "last_name": "Nguyen",
+        "permalink": "quang-nguyen-07",
+        "permalink_url": "https://soundcloud.com/quang-nguyen-07",
+        "station_permalink": "artist-stations:101216503",
+        "station_urn": "soundcloud:system-playlists:artist-stations:101216503",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A101216503",
+        "urn": "soundcloud:users:101216503",
+        "username": "Mr_Q7_My",
+        "verified": false
+      },
+      "user_id": 101216503
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-MMcX78bJKsCc808j-DTaJnQ-large.jpg",
+      "caption": null,
+      "display_date": "2024-06-03T18:50:04Z",
+      "duration": 238290,
+      "full_duration": 238289,
+      "id": 1836767436,
+      "kind": "track",
+      "last_modified": "2024-06-09T15:03:42Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 238290,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1836767436/fa53721f-54ea-46f0-8879-86f7a84e5357/stream/hls"
+          },
+          {
+            "duration": 238290,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1836767436/3792e7a9-7621-4ac4-b0a8-1627fea826bc/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "s-i-g-n-h-m-nay-m-a",
+      "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max/s-i-g-n-h-m-nay-m-a",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1836767436",
+      "station_urn": "soundcloud:system-playlists:track-stations:1836767436",
+      "title": "Sài Gòn Hôm Nay Mưa",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1836767436",
+      "urn": "soundcloud:tracks:1836767436",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-4z4WySTlXmyEnZ7s-8QIY2w-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Bình Phước",
+        "country_code": "VN",
+        "first_name": "Max",
+        "followers_count": 1829,
+        "full_name": "Max Siu",
+        "id": 1393674933,
+        "kind": "user",
+        "last_modified": "2026-04-11T18:22:34Z",
+        "last_name": "Siu",
+        "permalink": "playlist-lofi-chill-siu-max",
+        "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max",
+        "station_permalink": "artist-stations:1393674933",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1393674933",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1393674933",
+        "urn": "soundcloud:users:1393674933",
+        "username": "Lofi Chill",
+        "verified": false
+      },
+      "user_id": 1393674933
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-8fecusoCE85czkzz-EnLFcQ-large.png",
+      "caption": null,
+      "display_date": "2025-10-16T05:13:54Z",
+      "duration": 262334,
+      "full_duration": 262322,
+      "id": 2191275195,
+      "kind": "track",
+      "last_modified": "2025-10-16T05:13:54Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 262334,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2191275195/a9899af9-1117-4433-853c-099e09746917/stream/hls"
+          },
+          {
+            "duration": 262334,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2191275195/2fc0c716-03b4-4543-9714-59a8d9f241e8/stream/hls"
+          },
+          {
+            "duration": 262334,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2191275195/ca2cbb6c-1758-4ce3-a0c6-548ed4ea53f8/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "4c7b5cc0-e086-4fb8-80c2-17ba3a272f40",
+      "permalink_url": "https://soundcloud.com/thichbacsiu/4c7b5cc0-e086-4fb8-80c2-17ba3a272f40",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2191275195",
+      "station_urn": "soundcloud:system-playlists:track-stations:2191275195",
+      "title": "KIẾM ĐÂU BÂY GIỜ  (OST CỤC VÀNG CỦA NGOẠI)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2191275195",
+      "urn": "soundcloud:tracks:2191275195",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-seqAz3SMtJ8oEpKi-2yVyqw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hanoi",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 562,
+        "full_name": "",
+        "id": 1595167536,
+        "kind": "user",
+        "last_modified": "2025-11-10T13:49:33Z",
+        "last_name": "",
+        "permalink": "thichbacsiu",
+        "permalink_url": "https://soundcloud.com/thichbacsiu",
+        "station_permalink": "artist-stations:1595167536",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1595167536",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1595167536",
+        "urn": "soundcloud:users:1595167536",
+        "username": "Thích bạc sỉu",
+        "verified": false
+      },
+      "user_id": 1595167536
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000149394796-e8wqzi-large.jpg",
+      "caption": null,
+      "display_date": "2016-03-02T13:24:49Z",
+      "duration": 253526,
+      "full_duration": 253593,
+      "id": 249822207,
+      "kind": "track",
+      "last_modified": "2022-05-03T07:19:04Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 253526,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:249822207/fd3b524f-c6dd-44eb-9fb9-f3f084973d84/stream/hls"
+          },
+          {
+            "duration": 253526,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:249822207/2b7dca2f-e8b0-44b0-bb4a-c40267ea9634/stream/hls"
+          },
+          {
+            "duration": 253526,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:249822207/ecbc2cb7-16d6-4975-aeaf-4acd7adc5394/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "yeu-mot-nguoi-co-le-miu-le-ft-lou-hoang",
+      "permalink_url": "https://soundcloud.com/unk-t/yeu-mot-nguoi-co-le-miu-le-ft-lou-hoang",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:249822207",
+      "station_urn": "soundcloud:system-playlists:track-stations:249822207",
+      "title": "Yêu Một Nguời Có Lẽ -=- MIU Le ft LOU Hoang",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A249822207",
+      "urn": "soundcloud:tracks:249822207",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-jkuItooIdyeR2M4k-WIUCkA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": null,
+        "first_name": "UNKNOWN",
+        "followers_count": 4160,
+        "full_name": "UNKNOWN Team",
+        "id": 129374399,
+        "kind": "user",
+        "last_modified": "2021-05-18T12:02:46Z",
+        "last_name": "Team",
+        "permalink": "unk-t",
+        "permalink_url": "https://soundcloud.com/unk-t",
+        "station_permalink": "artist-stations:129374399",
+        "station_urn": "soundcloud:system-playlists:artist-stations:129374399",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A129374399",
+        "urn": "soundcloud:users:129374399",
+        "username": "UNK-Team",
+        "verified": false
+      },
+      "user_id": 129374399
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-fyS5dTYjz7E85MQ7-qDprEA-large.jpg",
+      "caption": ":D",
+      "display_date": "2022-02-24T15:35:14Z",
+      "duration": 210068,
+      "full_duration": 210051,
+      "id": 1221748540,
+      "kind": "track",
+      "last_modified": "2025-08-31T15:44:13Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 210068,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1221748540/6dcc9679-878b-4bf8-bae2-f1124c99ad90/stream/hls"
+          },
+          {
+            "duration": 210068,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1221748540/a8c28a76-7268-4ddd-821c-e30a7b62760f/stream/hls"
+          },
+          {
+            "duration": 210068,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1221748540/04cdbfbf-768c-4df8-8d96-031a7a725724/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "mo-vu-cat-tuong-marco-remix",
+      "permalink_url": "https://soundcloud.com/gtlmarco/mo-vu-cat-tuong-marco-remix",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1221748540",
+      "station_urn": "soundcloud:system-playlists:track-stations:1221748540",
+      "title": "Mơ - Vu Cat Tuong (ym flip)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1221748540",
+      "urn": "soundcloud:tracks:1221748540",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-Q8eElzRGzjnSpoQi-no6pOw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 682,
+        "full_name": "",
+        "id": 816628039,
+        "kind": "user",
+        "last_modified": "2026-01-09T08:23:09Z",
+        "last_name": "",
+        "permalink": "gtlmarco",
+        "permalink_url": "https://soundcloud.com/gtlmarco",
+        "station_permalink": "artist-stations:816628039",
+        "station_urn": "soundcloud:system-playlists:artist-stations:816628039",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A816628039",
+        "urn": "soundcloud:users:816628039",
+        "username": "ym",
+        "verified": false
+      },
+      "user_id": 816628039
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000016549619-sid4tz-large.jpg",
+      "caption": null,
+      "display_date": "2012-01-10T12:05:09Z",
+      "duration": 220467,
+      "full_duration": 220557,
+      "id": 32958326,
+      "kind": "track",
+      "last_modified": "2022-05-01T02:17:51Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 220467,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:32958326/fd75c7fc-977e-4601-86b5-b867706821fe/stream/hls"
+          },
+          {
+            "duration": 220467,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:32958326/74c17ba2-3f40-4398-8d59-f8569a4bd2fe/stream/hls"
+          },
+          {
+            "duration": 220467,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:32958326/f17e071c-efce-4ec2-ac00-aeacdc13079a/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "she-neva-know-justatee",
+      "permalink_url": "https://soundcloud.com/locpham/she-neva-know-justatee",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:32958326",
+      "station_urn": "soundcloud:system-playlists:track-stations:32958326",
+      "title": "She neva know - JustaTee",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A32958326",
+      "urn": "soundcloud:tracks:32958326",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-vbwzIfrzmu7m8RP9-PjA6gg-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ha Noi",
+        "country_code": "VN",
+        "first_name": "Lộc",
+        "followers_count": 923,
+        "full_name": "Lộc Phạm",
+        "id": 10093126,
+        "kind": "user",
+        "last_modified": "2021-07-04T13:24:49Z",
+        "last_name": "Phạm",
+        "permalink": "locpham",
+        "permalink_url": "https://soundcloud.com/locpham",
+        "station_permalink": "artist-stations:10093126",
+        "station_urn": "soundcloud:system-playlists:artist-stations:10093126",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A10093126",
+        "urn": "soundcloud:users:10093126",
+        "username": "V.I",
+        "verified": false
+      },
+      "user_id": 10093126
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-o7zzuNbzjLr6CIDz-D6gXsQ-large.jpg",
+      "caption": null,
+      "display_date": "2022-02-09T12:58:01Z",
+      "duration": 225419,
+      "full_duration": 225411,
+      "id": 1212669337,
+      "kind": "track",
+      "last_modified": "2022-03-23T07:28:28Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 225419,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/2dfee5f5-65fc-4d38-9181-88e594d5968c/stream/hls"
+          },
+          {
+            "duration": 225419,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/7c8dbf01-5693-4cb0-9787-d64eec698e62/stream/hls"
+          },
+          {
+            "duration": 225419,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/1c72be4f-658b-4b54-808a-d2cdc2c84f5e/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ke-dien-tin-vao-tinh-yeu-lil-z-poetchill-out-ver-by-ekid-x-t-bin-lofi-vietnam",
+      "permalink_url": "https://soundcloud.com/ekidprodr/ke-dien-tin-vao-tinh-yeu-lil-z-poetchill-out-ver-by-ekid-x-t-bin-lofi-vietnam",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1212669337",
+      "station_urn": "soundcloud:system-playlists:track-stations:1212669337",
+      "title": "Kẻ Điên Tin Vào Tình Yêu - Lil Z Poet (Chill Out Ver. By Ekid x T - Bin) / Lofi Vietnam",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1212669337",
+      "urn": "soundcloud:tracks:1212669337",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-4OeLpEp6AoLpwLY5-Vf5BEw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 1061,
+        "full_name": "",
+        "id": 286496684,
+        "kind": "user",
+        "last_modified": "2026-02-16T08:51:21Z",
+        "last_name": "",
+        "permalink": "ekidprodr",
+        "permalink_url": "https://soundcloud.com/ekidprodr",
+        "station_permalink": "artist-stations:286496684",
+        "station_urn": "soundcloud:system-playlists:artist-stations:286496684",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A286496684",
+        "urn": "soundcloud:users:286496684",
+        "username": "Ekid",
+        "verified": false
+      },
+      "user_id": 286496684
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-l8aJlozJhsyzESuh-fULSmw-large.jpg",
+      "caption": null,
+      "display_date": "2023-03-18T15:17:51Z",
+      "duration": 259877,
+      "full_duration": 259866,
+      "id": 1471876978,
+      "kind": "track",
+      "last_modified": "2023-03-18T15:17:59Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 259877,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1471876978/04b16a69-b211-4952-b29f-ba180dfbd34d/stream/hls"
+          },
+          {
+            "duration": 259877,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1471876978/d1642487-4a57-43e5-90cc-a8b052b7b15a/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "chuye-n-chu-ng-ta-sau-na-y-hai",
+      "permalink_url": "https://soundcloud.com/nhuquynh291102/chuye-n-chu-ng-ta-sau-na-y-hai",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1471876978",
+      "station_urn": "soundcloud:system-playlists:track-stations:1471876978",
+      "title": "Chuyện chúng ta sau này  Hai Dang Doo ft Erik live at The Heroes 2022",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1471876978",
+      "urn": "soundcloud:tracks:1471876978",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-Y7ylomj4GUjj84P7-I2LgwA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "Như Quỳnh",
+        "followers_count": 1581,
+        "full_name": "Như Quỳnh Đoàn",
+        "id": 445149858,
+        "kind": "user",
+        "last_modified": "2024-06-20T11:50:11Z",
+        "last_name": "Đoàn",
+        "permalink": "nhuquynh291102",
+        "permalink_url": "https://soundcloud.com/nhuquynh291102",
+        "station_permalink": "artist-stations:445149858",
+        "station_urn": "soundcloud:system-playlists:artist-stations:445149858",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A445149858",
+        "urn": "soundcloud:users:445149858",
+        "username": "hihi",
+        "verified": false
+      },
+      "user_id": 445149858
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-yGieq1hm9pJbMrBA-h7nRCA-large.jpg",
+      "caption": null,
+      "display_date": "2024-03-01T04:31:34Z",
+      "duration": 475678,
+      "full_duration": 475664,
+      "id": 1761833526,
+      "kind": "track",
+      "last_modified": "2026-08-24T02:56:15Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 475678,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1761833526/d5917516-aafc-44f9-9fee-e4932657a602/stream/hls"
+          },
+          {
+            "duration": 475678,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1761833526/a856311d-e0ec-414d-8bff-458067fcdb77/stream/hls"
+          },
+          {
+            "duration": 475678,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1761833526/07cb248b-fc3e-4a7e-afe9-d44ce75feeac/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "24h-lyly-cofmashup",
+      "permalink_url": "https://soundcloud.com/cofmasters/24h-lyly-cofmashup",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1761833526",
+      "station_urn": "soundcloud:system-playlists:track-stations:1761833526",
+      "title": "(Mashup) 24h - LyLy x Magazine (ft. An x Looper Appears x Coolkid)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1761833526",
+      "urn": "soundcloud:tracks:1761833526",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000137255921-csnwv2-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hà Nội",
+        "country_code": "VN",
+        "first_name": "Lê",
+        "followers_count": 3386,
+        "full_name": "Lê Minh Chức",
+        "id": 65413654,
+        "kind": "user",
+        "last_modified": "2022-10-28T09:08:17Z",
+        "last_name": "Minh Chức",
+        "permalink": "cofmasters",
+        "permalink_url": "https://soundcloud.com/cofmasters",
+        "station_permalink": "artist-stations:65413654",
+        "station_urn": "soundcloud:system-playlists:artist-stations:65413654",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A65413654",
+        "urn": "soundcloud:users:65413654",
+        "username": "Cofm ♫",
+        "verified": false
+      },
+      "user_id": 65413654
+    },
+    {
+      "artwork_url": null,
+      "caption": null,
+      "display_date": "2017-02-07T02:08:30Z",
+      "duration": 239336,
+      "full_duration": 239381,
+      "id": 306478973,
+      "kind": "track",
+      "last_modified": "2017-02-07T02:08:31Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 239336,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:306478973/ac53ec99-2269-4541-a008-993ad7df3f65/stream/hls"
+          },
+          {
+            "duration": 239336,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:306478973/5fadd06c-3b5c-44e7-93d6-d1e8d00d7021/stream/hls"
+          },
+          {
+            "duration": 239336,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:306478973/20bd825a-53a1-4f33-b7c1-24fc94f3bd6e/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "yeu-5-rhymastic",
+      "permalink_url": "https://soundcloud.com/the-memory/yeu-5-rhymastic",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:306478973",
+      "station_urn": "soundcloud:system-playlists:track-stations:306478973",
+      "title": "Yêu 5 - Rhymastic",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A306478973",
+      "urn": "soundcloud:tracks:306478973",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000294584117-okeh7r-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "The",
+        "followers_count": 2078,
+        "full_name": "The Memory",
+        "id": 287313155,
+        "kind": "user",
+        "last_modified": "2017-02-07T01:56:53Z",
+        "last_name": "Memory",
+        "permalink": "the-memory",
+        "permalink_url": "https://soundcloud.com/the-memory",
+        "station_permalink": "artist-stations:287313155",
+        "station_urn": "soundcloud:system-playlists:artist-stations:287313155",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A287313155",
+        "urn": "soundcloud:users:287313155",
+        "username": "Nhạc R&B và Chất là Chính",
+        "verified": false
+      },
+      "user_id": 287313155
+    },
+    {
+      "artwork_url": null,
+      "caption": null,
+      "display_date": "2018-08-04T09:32:06Z",
+      "duration": 275926,
+      "full_duration": 275982,
+      "id": 480989823,
+      "kind": "track",
+      "last_modified": "2018-08-04T09:32:08Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 275926,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:480989823/c6b11fc1-7ed0-4d0f-9519-4bfd0c880125/stream/hls"
+          },
+          {
+            "duration": 275926,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:480989823/535756d6-b84b-42f7-a67a-371d13e047b9/stream/hls"
+          },
+          {
+            "duration": 275926,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:480989823/e9ffbc79-f320-441a-a9fe-2b37be2ebd7e/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "hom-nay-toi-buon",
+      "permalink_url": "https://soundcloud.com/n-c-t-730005779/hom-nay-toi-buon",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:480989823",
+      "station_urn": "soundcloud:system-playlists:track-stations:480989823",
+      "title": "Hôm Nay Tôi Buồn",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A480989823",
+      "urn": "soundcloud:tracks:480989823",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000414042174-ircr9r-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "N C",
+        "followers_count": 577,
+        "full_name": "N C T",
+        "id": 320434053,
+        "kind": "user",
+        "last_modified": "2018-06-11T11:42:36Z",
+        "last_name": "T",
+        "permalink": "n-c-t-730005779",
+        "permalink_url": "https://soundcloud.com/n-c-t-730005779",
+        "station_permalink": "artist-stations:320434053",
+        "station_urn": "soundcloud:system-playlists:artist-stations:320434053",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A320434053",
+        "urn": "soundcloud:users:320434053",
+        "username": "N C T",
+        "verified": false
+      },
+      "user_id": 320434053
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000504223254-vhgkq1-large.jpg",
+      "caption": null,
+      "display_date": "2019-03-15T00:44:36Z",
+      "duration": 231241,
+      "full_duration": 231282,
+      "id": 590269509,
+      "kind": "track",
+      "last_modified": "2019-03-15T00:44:52Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 231241,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:590269509/fa32857a-bd78-45a7-930d-79bcb138efc8/stream/hls"
+          },
+          {
+            "duration": 231241,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:590269509/47643c94-afdc-4832-ae4a-280164c1cf12/stream/hls"
+          },
+          {
+            "duration": 231241,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:590269509/5559ccdd-a06b-49f6-9288-5dcaa6245566/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ex-s-hate-me-b-ray-masew-amee",
+      "permalink_url": "https://soundcloud.com/qu-c-kh-i-529180479/ex-s-hate-me-b-ray-masew-amee",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:590269509",
+      "station_urn": "soundcloud:system-playlists:track-stations:590269509",
+      "title": "Ex S Hate Me - B Ray - Masew - AMee",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A590269509",
+      "urn": "soundcloud:tracks:590269509",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000585605994-4q8oih-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "Quốc",
+        "followers_count": 809,
+        "full_name": "Quốc Khởi",
+        "id": 395837409,
+        "kind": "user",
+        "last_modified": "2020-03-17T20:58:13Z",
+        "last_name": "Khởi",
+        "permalink": "qu-c-kh-i-529180479",
+        "permalink_url": "https://soundcloud.com/qu-c-kh-i-529180479",
+        "station_permalink": "artist-stations:395837409",
+        "station_urn": "soundcloud:system-playlists:artist-stations:395837409",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A395837409",
+        "urn": "soundcloud:users:395837409",
+        "username": "No Music - No Life",
+        "verified": false
+      },
+      "user_id": 395837409
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-djOZ6GXzaT28Dfpq-FAtUTw-large.jpg",
+      "caption": null,
+      "display_date": "2026-03-22T16:49:25Z",
+      "duration": 256918,
+      "full_duration": 256914,
+      "id": 2288547842,
+      "kind": "track",
+      "last_modified": "2026-11-18T17:14:04Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 256918,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2288547842/bafb61e4-ee85-4f34-95db-dfba75069123/stream/hls"
+          },
+          {
+            "duration": 256918,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2288547842/26c38d71-e0ba-4479-b1f5-bed17257a594/stream/hls"
+          },
+          {
+            "duration": 256918,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2288547842/e77b49f6-2698-4330-8a97-711879bb14da/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ng-y-r-i-chuy-n-bay-minh-huy",
+      "permalink_url": "https://soundcloud.com/trngannn/ng-y-r-i-chuy-n-bay-minh-huy",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2288547842",
+      "station_urn": "soundcloud:system-playlists:track-stations:2288547842",
+      "title": "Ngày Rời Chuyến Bay| Minh Huy ft Pinny",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2288547842",
+      "urn": "soundcloud:tracks:2288547842",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-vyjx7161FZCli8ti-65NVMw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ho Chi Minh City",
+        "country_code": "VN",
+        "first_name": "Tran",
+        "followers_count": 1638,
+        "full_name": "Tran Ngan",
+        "id": 1453526261,
+        "kind": "user",
+        "last_modified": "2026-12-03T17:20:20Z",
+        "last_name": "Ngan",
+        "permalink": "trngannn",
+        "permalink_url": "https://soundcloud.com/trngannn",
+        "station_permalink": "artist-stations:1453526261",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1453526261",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1453526261",
+        "urn": "soundcloud:users:1453526261",
+        "username": "TrNgan",
+        "verified": false
+      },
+      "user_id": 1453526261
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000464399421-d4mir2-large.jpg",
+      "caption": null,
+      "display_date": "2018-12-28T12:31:14Z",
+      "duration": 275742,
+      "full_duration": 275773,
+      "id": 551003973,
+      "kind": "track",
+      "last_modified": "2022-04-11T11:50:04Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 275742,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:551003973/00ac6ab5-2d04-4891-b13c-91b2bf88fae0/stream/hls"
+          },
+          {
+            "duration": 275742,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:551003973/bd33e305-e94a-4efb-8eb4-70260a43ffbb/stream/hls"
+          },
+          {
+            "duration": 275742,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:551003973/74de9eaa-f701-441b-954f-698b6103e126/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "24h-lyly-ft-magazine-arrix-x-luxofons-mix",
+      "permalink_url": "https://soundcloud.com/luxofons/24h-lyly-ft-magazine-arrix-x-luxofons-mix",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:551003973",
+      "station_urn": "soundcloud:system-playlists:track-stations:551003973",
+      "title": "24h - lyly ft. magazine (arrix & luxofons mix)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A551003973",
+      "urn": "soundcloud:tracks:551003973",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-yRD1AXNPsR8pxdRd-6AySuw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "h a n o i",
+        "country_code": null,
+        "first_name": "n g u y e n",
+        "followers_count": 4119,
+        "full_name": "n g u y e n v a n q u y e n",
+        "id": 558782892,
+        "kind": "user",
+        "last_modified": "2022-04-30T15:50:47Z",
+        "last_name": "v a n q u y e n",
+        "permalink": "luxofons",
+        "permalink_url": "https://soundcloud.com/luxofons",
+        "station_permalink": "artist-stations:558782892",
+        "station_urn": "soundcloud:system-playlists:artist-stations:558782892",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A558782892",
+        "urn": "soundcloud:users:558782892",
+        "username": "Luxøfons",
+        "verified": false
+      },
+      "user_id": 558782892
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-uyU6TBnJH12ld3y9-6OylgA-large.jpg",
+      "caption": null,
+      "display_date": "2022-01-11T17:48:57Z",
+      "duration": 276343,
+      "full_duration": 276323,
+      "id": 1194548791,
+      "kind": "track",
+      "last_modified": "2022-03-20T07:15:28Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 276343,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1194548791/30b12107-1660-47ba-ba44-4cb724e95ec3/stream/hls"
+          },
+          {
+            "duration": 276343,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1194548791/154c12fa-340f-4516-a7d6-c105fb9b92af/stream/hls"
+          },
+          {
+            "duration": 276343,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1194548791/a5957485-8805-409c-8cb8-8b9ec3d98e90/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "anh-se-que-n-em-ma-lofi-ver",
+      "permalink_url": "https://soundcloud.com/user-767433949/anh-se-que-n-em-ma-lofi-ver",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1194548791",
+      "station_urn": "soundcloud:system-playlists:track-stations:1194548791",
+      "title": "Anh Sẽ Quên Em Mà (Lofi Ver.) - Nit x Sing x Freak D",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1194548791",
+      "urn": "soundcloud:tracks:1194548791",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-d15zyW91BYeVUy5a-eBvSxg-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 280,
+        "full_name": "",
+        "id": 670588301,
+        "kind": "user",
+        "last_modified": "2021-10-25T01:44:20Z",
+        "last_name": "",
+        "permalink": "user-767433949",
+        "permalink_url": "https://soundcloud.com/user-767433949",
+        "station_permalink": "artist-stations:670588301",
+        "station_urn": "soundcloud:system-playlists:artist-stations:670588301",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A670588301",
+        "urn": "soundcloud:users:670588301",
+        "username": "Hoang Phan Quan",
+        "verified": false
+      },
+      "user_id": 670588301
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-nUCQu1yqtxbWkCTf-h3HuFQ-large.jpg",
+      "caption": null,
+      "display_date": "2022-12-02T05:11:40Z",
+      "duration": 283144,
+      "full_duration": 283141,
+      "id": 1394579485,
+      "kind": "track",
+      "last_modified": "2023-08-09T01:08:13Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 283144,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1394579485/ee4f6199-250c-4a91-adb9-664cad5f02cc/stream/hls"
+          },
+          {
+            "duration": 283144,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1394579485/09ddf084-0e97-46bc-ac51-efad21a261e8/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ai-u-hay-sean",
+      "permalink_url": "https://soundcloud.com/nghnahkie/ai-u-hay-sean",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1394579485",
+      "station_urn": "soundcloud:system-playlists:track-stations:1394579485",
+      "title": "Ai đâu hay - Sean",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1394579485",
+      "urn": "soundcloud:tracks:1394579485",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-zAWOhj8b1yXmjTJp-F5UP3Q-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": true,
+          "verified": false
+        },
+        "city": "Ha Noi",
+        "country_code": "VN",
+        "first_name": "Khánh",
+        "followers_count": 171,
+        "full_name": "Khánh Nguyễn",
+        "id": 1185608785,
+        "kind": "user",
+        "last_modified": "2026-10-08T04:37:21Z",
+        "last_name": "Nguyễn",
+        "permalink": "nghnahkie",
+        "permalink_url": "https://soundcloud.com/nghnahkie",
+        "station_permalink": "artist-stations:1185608785",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1185608785",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1185608785",
+        "urn": "soundcloud:users:1185608785",
+        "username": "Nguyễn Quốc Khánh",
+        "verified": false
+      },
+      "user_id": 1185608785
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-oKOXbdTkCFrcg0vR-niCI6A-large.jpg",
+      "caption": null,
+      "display_date": "2024-05-26T06:55:56Z",
+      "duration": 325715,
+      "full_duration": 325721,
+      "id": 1830453081,
+      "kind": "track",
+      "last_modified": "2026-04-11T18:22:56Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 325715,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1830453081/83e56c35-d781-4d8d-bdb0-5624f6f73d5c/stream/hls"
+          },
+          {
+            "duration": 325715,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1830453081/e9a1c315-63a5-42d7-8b47-e50bc7f5e642/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "hu-kho-ng",
+      "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max/hu-kho-ng",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1830453081",
+      "station_urn": "soundcloud:system-playlists:track-stations:1830453081",
+      "title": "Hư Không",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1830453081",
+      "urn": "soundcloud:tracks:1830453081",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-4z4WySTlXmyEnZ7s-8QIY2w-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Bình Phước",
+        "country_code": "VN",
+        "first_name": "Max",
+        "followers_count": 1829,
+        "full_name": "Max Siu",
+        "id": 1393674933,
+        "kind": "user",
+        "last_modified": "2026-04-11T18:22:34Z",
+        "last_name": "Siu",
+        "permalink": "playlist-lofi-chill-siu-max",
+        "permalink_url": "https://soundcloud.com/playlist-lofi-chill-siu-max",
+        "station_permalink": "artist-stations:1393674933",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1393674933",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1393674933",
+        "urn": "soundcloud:users:1393674933",
+        "username": "Lofi Chill",
+        "verified": false
+      },
+      "user_id": 1393674933
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-YRzxncDOynxzGNyR-k4ybzA-large.jpg",
+      "caption": null,
+      "display_date": "2024-04-01T18:08:02Z",
+      "duration": 271882,
+      "full_duration": 271882,
+      "id": 1790040364,
+      "kind": "track",
+      "last_modified": "2024-04-07T05:03:21Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 271882,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1790040364/84ef54fa-fc9f-4156-b4b7-b11758b56905/stream/hls"
+          },
+          {
+            "duration": 271882,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1790040364/79082649-4183-4f5f-a787-3fc965d90930/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ban-doi-karik-gducky-guitar-dem-tungtic",
+      "permalink_url": "https://soundcloud.com/nhacdao/ban-doi-karik-gducky-guitar-dem-tungtic",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1790040364",
+      "station_urn": "soundcloud:system-playlists:track-stations:1790040364",
+      "title": "Bạn đời - Karik, GDucky - Guitar đệm TungTic",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1790040364",
+      "urn": "soundcloud:tracks:1790040364",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-z5KH4yymOQynY1Wb-mfOC6A-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "Sapiens",
+        "followers_count": 158,
+        "full_name": "Sapiens Bobby",
+        "id": 1375759237,
+        "kind": "user",
+        "last_modified": "2025-03-30T08:06:29Z",
+        "last_name": "Bobby",
+        "permalink": "nhacdao",
+        "permalink_url": "https://soundcloud.com/nhacdao",
+        "station_permalink": "artist-stations:1375759237",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1375759237",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1375759237",
+        "urn": "soundcloud:users:1375759237",
+        "username": "kngtr",
+        "verified": false
+      },
+      "user_id": 1375759237
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-P98em4hCgb8mAazY-diSffQ-large.jpg",
+      "caption": null,
+      "display_date": "2022-06-13T04:31:35Z",
+      "duration": 127872,
+      "full_duration": 127869,
+      "id": 1286292439,
+      "kind": "track",
+      "last_modified": "2022-06-13T04:31:38Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 127872,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1286292439/4b8b9325-4c56-415a-bcd6-67b38076e8c6/stream/hls"
+          },
+          {
+            "duration": 127872,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1286292439/0494b6a5-8e85-4722-8bf7-d84fc75c756e/stream/hls"
+          },
+          {
+            "duration": 127872,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1286292439/2bbae77c-fe2d-4bf1-9170-62d829400142/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "2am-justatee-ft-big-daddy-dzus-remix",
+      "permalink_url": "https://soundcloud.com/dzus-school/2am-justatee-ft-big-daddy-dzus-remix",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1286292439",
+      "station_urn": "soundcloud:system-playlists:track-stations:1286292439",
+      "title": "2AM - JustaTee ft Big Daddy (DZUS Remix)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1286292439",
+      "urn": "soundcloud:tracks:1286292439",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-NblA17U3GVHgyK3R-3MkDHQ-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hanoi",
+        "country_code": "VN",
+        "first_name": "DZUS",
+        "followers_count": 98,
+        "full_name": "DZUS School",
+        "id": 1071156415,
+        "kind": "user",
+        "last_modified": "2022-06-13T04:13:47Z",
+        "last_name": "School",
+        "permalink": "dzus-school",
+        "permalink_url": "https://soundcloud.com/dzus-school",
+        "station_permalink": "artist-stations:1071156415",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1071156415",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1071156415",
+        "urn": "soundcloud:users:1071156415",
+        "username": "DZUS School Collective",
+        "verified": false
+      },
+      "user_id": 1071156415
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-oe0Y3w99T81CsOAl-zgQtrA-large.jpg",
+      "caption": null,
+      "display_date": "2024-03-06T02:04:16Z",
+      "duration": 189903,
+      "full_duration": 189884,
+      "id": 1766439501,
+      "kind": "track",
+      "last_modified": "2024-03-13T23:30:46Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 189903,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1766439501/44703c3a-785f-45c3-893f-8695369c7aa3/stream/hls"
+          },
+          {
+            "duration": 189903,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1766439501/8bb1c637-b6e6-48b0-8d8d-65cf576c6e80/stream/hls"
+          },
+          {
+            "duration": 189903,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1766439501/7b194066-8fba-40a4-8d4e-e256d1c96900/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "khong-sao-ma-em-day-roi-remix",
+      "permalink_url": "https://soundcloud.com/teddydoox/khong-sao-ma-em-day-roi-remix",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1766439501",
+      "station_urn": "soundcloud:system-playlists:track-stations:1766439501",
+      "title": "KHÔNG SAO MÀ EM ĐÂY RỒI",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1766439501",
+      "urn": "soundcloud:tracks:1766439501",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-apyQhJDdU82KEV8G-l1w4Tw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": true,
+          "verified": true
+        },
+        "city": "Hà Nội",
+        "country_code": "VN",
+        "first_name": "TEST ĐI",
+        "followers_count": 13033,
+        "full_name": "TEST ĐI",
+        "id": 9749972,
+        "kind": "user",
+        "last_modified": "2026-03-04T09:41:36Z",
+        "last_name": "",
+        "permalink": "teddydoox",
+        "permalink_url": "https://soundcloud.com/teddydoox",
+        "station_permalink": "artist-stations:9749972",
+        "station_urn": "soundcloud:system-playlists:artist-stations:9749972",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A9749972",
+        "urn": "soundcloud:users:9749972",
+        "username": "TEDDY DOOX",
+        "verified": true
+      },
+      "user_id": 9749972
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-000412548207-d9ip8d-large.jpg",
+      "caption": null,
+      "display_date": "2018-09-29T12:19:13Z",
+      "duration": 224790,
+      "full_duration": 224830,
+      "id": 506905140,
+      "kind": "track",
+      "last_modified": "2022-02-04T16:26:42Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 224790,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:506905140/5a14960a-fea0-4132-91bc-a79fa6ca0855/stream/hls"
+          },
+          {
+            "duration": 224790,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:506905140/94be3d46-582c-426a-a83f-ac6e04da5fcf/stream/hls"
+          },
+          {
+            "duration": 224790,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:506905140/dcea4652-36da-426a-9448-1afdfc88f97f/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "kem-duyen-rum-x-nit-x-masew",
+      "permalink_url": "https://soundcloud.com/rumrumne/kem-duyen-rum-x-nit-x-masew",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:506905140",
+      "station_urn": "soundcloud:system-playlists:track-stations:506905140",
+      "title": "KÉM DUYÊN | RUM X NIT X MASEW",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A506905140",
+      "urn": "soundcloud:tracks:506905140",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-ltfGVYmZllyL6C95-AAYUlA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": true
+        },
+        "city": "Hue",
+        "country_code": "VN",
+        "first_name": "Rum",
+        "followers_count": 18896,
+        "full_name": "Rum",
+        "id": 108936759,
+        "kind": "user",
+        "last_modified": "2021-11-30T21:00:47Z",
+        "last_name": "",
+        "permalink": "rumrumne",
+        "permalink_url": "https://soundcloud.com/rumrumne",
+        "station_permalink": "artist-stations:108936759",
+        "station_urn": "soundcloud:system-playlists:artist-stations:108936759",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A108936759",
+        "urn": "soundcloud:users:108936759",
+        "username": "Rum",
+        "verified": true
+      },
+      "user_id": 108936759
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-WFjcb9cbxTntQHor-hfUxYw-large.jpg",
+      "caption": null,
+      "display_date": "2020-03-15T00:29:33Z",
+      "duration": 236564,
+      "full_duration": 236565,
+      "id": 776259361,
+      "kind": "track",
+      "last_modified": "2020-03-15T00:29:34Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 236564,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:776259361/2fab2780-41e0-4f26-becc-457330f9ca82/stream/hls"
+          },
+          {
+            "duration": 236564,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:776259361/b57d6e60-4dd9-4291-ba11-f1b909add3cc/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ghe-qua-dick-tofu-pc",
+      "permalink_url": "https://soundcloud.com/taynguyensound/ghe-qua-dick-tofu-pc",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:776259361",
+      "station_urn": "soundcloud:system-playlists:track-stations:776259361",
+      "title": "Ghé Qua - Dick & Tofu & PC",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A776259361",
+      "urn": "soundcloud:tracks:776259361",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-H3FNHXx2bHrAJg3R-HACSTw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Tây Nguyên",
+        "country_code": "VN",
+        "first_name": "TaynguyenSound",
+        "followers_count": 28131,
+        "full_name": "TaynguyenSound",
+        "id": 587954460,
+        "kind": "user",
+        "last_modified": "2020-10-30T04:11:19Z",
+        "last_name": "",
+        "permalink": "taynguyensound",
+        "permalink_url": "https://soundcloud.com/taynguyensound",
+        "station_permalink": "artist-stations:587954460",
+        "station_urn": "soundcloud:system-playlists:artist-stations:587954460",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A587954460",
+        "urn": "soundcloud:users:587954460",
+        "username": "TaynguyenSound",
+        "verified": false
+      },
+      "user_id": 587954460
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-ZXS6yBAbTsRTtIwg-5YAtpg-large.jpg",
+      "caption": null,
+      "display_date": "2021-05-16T02:59:58Z",
+      "duration": 184470,
+      "full_duration": 184451,
+      "id": 1049547988,
+      "kind": "track",
+      "last_modified": "2022-07-02T04:49:31Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 184470,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1049547988/dc6b2ca2-d5bf-4ed1-b563-1463ad619be9/stream/hls"
+          },
+          {
+            "duration": 184470,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1049547988/8a76d8a3-bb20-4896-8410-d7c13adc809d/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "soobin-thang-nam-special-version-ft-slim-v",
+      "permalink_url": "https://soundcloud.com/cofmasters/soobin-thang-nam-special-version-ft-slim-v",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1049547988",
+      "station_urn": "soundcloud:system-playlists:track-stations:1049547988",
+      "title": "SOOBIN - THÁNG NĂM (SPECIAL VERSION) FT. SLIM V",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1049547988",
+      "urn": "soundcloud:tracks:1049547988",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000137255921-csnwv2-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hà Nội",
+        "country_code": "VN",
+        "first_name": "Lê",
+        "followers_count": 3386,
+        "full_name": "Lê Minh Chức",
+        "id": 65413654,
+        "kind": "user",
+        "last_modified": "2022-10-28T09:08:17Z",
+        "last_name": "Minh Chức",
+        "permalink": "cofmasters",
+        "permalink_url": "https://soundcloud.com/cofmasters",
+        "station_permalink": "artist-stations:65413654",
+        "station_urn": "soundcloud:system-playlists:artist-stations:65413654",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A65413654",
+        "urn": "soundcloud:users:65413654",
+        "username": "Cofm ♫",
+        "verified": false
+      },
+      "user_id": 65413654
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-5iHlXynnqTF4iRIW-iZm3nA-large.jpg",
+      "caption": null,
+      "display_date": "2021-04-23T13:30:50Z",
+      "duration": 199386,
+      "full_duration": 199367,
+      "id": 1035278236,
+      "kind": "track",
+      "last_modified": "2021-04-23T13:30:51Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 199386,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1035278236/48f2a336-7054-4b77-8a0c-acba523dbb9c/stream/hls"
+          },
+          {
+            "duration": 199386,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1035278236/7ae24780-6bee-4849-8674-50dd5ab26a05/stream/hls"
+          },
+          {
+            "duration": 199386,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1035278236/6b8d321a-e6ac-4637-9517-728a4cbe95cb/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "h-n-c-m-y-tr-i",
+      "permalink_url": "https://soundcloud.com/izvsnjpziy5m/h-n-c-m-y-tr-i",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1035278236",
+      "station_urn": "soundcloud:system-playlists:track-stations:1035278236",
+      "title": "Hơn Cả Mây Trời",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1035278236",
+      "urn": "soundcloud:tracks:1035278236",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-aIkJn4tgfz1j8zcd-dq9mog-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "エ",
+        "followers_count": 384,
+        "full_name": "エ ユ",
+        "id": 977247238,
+        "kind": "user",
+        "last_modified": "2025-09-29T14:41:39Z",
+        "last_name": "ユ",
+        "permalink": "izvsnjpziy5m",
+        "permalink_url": "https://soundcloud.com/izvsnjpziy5m",
+        "station_permalink": "artist-stations:977247238",
+        "station_urn": "soundcloud:system-playlists:artist-stations:977247238",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A977247238",
+        "urn": "soundcloud:users:977247238",
+        "username": "ユエ",
+        "verified": false
+      },
+      "user_id": 977247238
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-y8ChWxGyzcTDy9ST-hALusQ-large.jpg",
+      "caption": null,
+      "display_date": "2026-01-23T15:25:04Z",
+      "duration": 269351,
+      "full_duration": 269349,
+      "id": 2252837930,
+      "kind": "track",
+      "last_modified": "2026-01-23T15:25:08Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 269351,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2252837930/b27db7c3-ae47-4dc7-a48d-3abdca79234f/stream/hls"
+          },
+          {
+            "duration": 269351,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2252837930/27aab4cc-041c-405b-bad8-dfdf13899d8d/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "c-ai-th-ng-em-nh-anh-t-c-ti-n",
+      "permalink_url": "https://soundcloud.com/th-o-d-ng-ph-ng-725119441/c-ai-th-ng-em-nh-anh-t-c-ti-n",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2252837930",
+      "station_urn": "soundcloud:system-playlists:track-stations:2252837930",
+      "title": "Có ai thương em như anh - Tóc Tiên",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2252837930",
+      "urn": "soundcloud:tracks:2252837930",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-j7NIwjJGAZan0Yyt-J7yiFA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": null,
+        "first_name": "Thảo",
+        "followers_count": 28,
+        "full_name": "Thảo Dương Phương",
+        "id": 1319174076,
+        "kind": "user",
+        "last_modified": "2025-12-16T12:37:26Z",
+        "last_name": "Dương Phương ",
+        "permalink": "th-o-d-ng-ph-ng-725119441",
+        "permalink_url": "https://soundcloud.com/th-o-d-ng-ph-ng-725119441",
+        "station_permalink": "artist-stations:1319174076",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1319174076",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1319174076",
+        "urn": "soundcloud:users:1319174076",
+        "username": "Duong Phuong Thao",
+        "verified": false
+      },
+      "user_id": 1319174076
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-Bo4UXQyudTd4xj6n-JbY1YQ-large.jpg",
+      "caption": "...",
+      "display_date": "2023-04-25T15:23:51Z",
+      "duration": 260456,
+      "full_duration": 260441,
+      "id": 1500054388,
+      "kind": "track",
+      "last_modified": "2023-04-25T15:23:59Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 260456,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1500054388/f33c8d25-1a54-4abd-a5cc-00fd925f5743/stream/hls"
+          },
+          {
+            "duration": 260456,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1500054388/ddced79a-ded8-47d2-8a40-78c58d821002/stream/hls"
+          },
+          {
+            "duration": 260456,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1500054388/feeb65cc-dff8-4791-be7a-9db7b3b09950/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "thang-dien-1",
+      "permalink_url": "https://soundcloud.com/user-557351545/thang-dien-1",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1500054388",
+      "station_urn": "soundcloud:system-playlists:track-stations:1500054388",
+      "title": "thang dien",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1500054388",
+      "urn": "soundcloud:tracks:1500054388",
+      "user": {
+        "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": null,
+        "first_name": "",
+        "followers_count": 2874,
+        "full_name": "",
+        "id": 1154947435,
+        "kind": "user",
+        "last_modified": "2026-03-31T17:13:44Z",
+        "last_name": "",
+        "permalink": "user-557351545",
+        "permalink_url": "https://soundcloud.com/user-557351545",
+        "station_permalink": "artist-stations:1154947435",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1154947435",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1154947435",
+        "urn": "soundcloud:users:1154947435",
+        "username": "?",
+        "verified": false
+      },
+      "user_id": 1154947435
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-nJIzMeBbMLzP-0-large.jpg",
+      "caption": null,
+      "display_date": "2025-08-15T15:00:00Z",
+      "duration": 204046,
+      "full_duration": 204042,
+      "id": 2155107798,
+      "kind": "track",
+      "last_modified": "2025-08-18T11:21:03Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "cbc-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/59768b7d-ef7e-458a-9911-52f1f4a96aff/stream/cbc-encrypted-hls"
+          },
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "ctr-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/59768b7d-ef7e-458a-9911-52f1f4a96aff/stream/ctr-encrypted-hls"
+          },
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "cbc-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/8215e743-b7a3-4675-8d0b-075ec418bcf3/stream/cbc-encrypted-hls"
+          },
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "ctr-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/8215e743-b7a3-4675-8d0b-075ec418bcf3/stream/ctr-encrypted-hls"
+          },
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "cbc-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/056ee162-ba5e-40f9-ac3e-ad58dc020304/stream/cbc-encrypted-hls"
+          },
+          {
+            "duration": 204046,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "ctr-encrypted-hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2155107798/056ee162-ba5e-40f9-ac3e-ad58dc020304/stream/ctr-encrypted-hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "em-s-kh-ng-l-m-phi-n-anh-n-a",
+      "permalink_url": "https://soundcloud.com/viam68234/em-s-kh-ng-l-m-phi-n-anh-n-a",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2155107798",
+      "station_urn": "soundcloud:system-playlists:track-stations:2155107798",
+      "title": "Em Sẽ Không Làm Phiền Anh Nữa (Lofi Version)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2155107798",
+      "urn": "soundcloud:tracks:2155107798",
+      "user": {
+        "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": null,
+        "country_code": null,
+        "first_name": "",
+        "followers_count": 42,
+        "full_name": "",
+        "id": 1581932976,
+        "kind": "user",
+        "last_modified": "2025-07-24T10:43:44Z",
+        "last_name": "",
+        "permalink": "viam68234",
+        "permalink_url": "https://soundcloud.com/viam68234",
+        "station_permalink": "artist-stations:1581932976",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1581932976",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1581932976",
+        "urn": "soundcloud:users:1581932976",
+        "username": "ViAM",
+        "verified": false
+      },
+      "user_id": 1581932976
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-JeQRRM4UtH0UzKu0-7JHgZA-large.jpg",
+      "caption": null,
+      "display_date": "2022-12-01T12:13:30Z",
+      "duration": 246250,
+      "full_duration": 246230,
+      "id": 1393994668,
+      "kind": "track",
+      "last_modified": "2022-12-01T12:13:40Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 246250,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1393994668/5614732d-0dfc-4794-92a7-5c50edd3ad21/stream/hls"
+          },
+          {
+            "duration": 246250,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1393994668/571f2bd2-475d-4a9f-97ad-0ba128a4a8be/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "anh-ch-ng-th-lofi",
+      "permalink_url": "https://soundcloud.com/thanh-nh-227237344/anh-ch-ng-th-lofi",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1393994668",
+      "station_urn": "soundcloud:system-playlists:track-stations:1393994668",
+      "title": "Anh Chẳng Thể - Lofi",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1393994668",
+      "urn": "soundcloud:tracks:1393994668",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-nswALsK7GgfcIKSK-zwbrwQ-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Ben Tre",
+        "country_code": "VN",
+        "first_name": "Định",
+        "followers_count": 281,
+        "full_name": "Định Thanh",
+        "id": 959172046,
+        "kind": "user",
+        "last_modified": "2024-01-06T08:27:20Z",
+        "last_name": "Thanh",
+        "permalink": "thanh-nh-227237344",
+        "permalink_url": "https://soundcloud.com/thanh-nh-227237344",
+        "station_permalink": "artist-stations:959172046",
+        "station_urn": "soundcloud:system-playlists:artist-stations:959172046",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A959172046",
+        "urn": "soundcloud:users:959172046",
+        "username": "Thanh Định",
+        "verified": false
+      },
+      "user_id": 959172046
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-bA15iDVxZNDXm2AC-8K6zzA-large.jpg",
+      "caption": null,
+      "display_date": "2021-07-10T14:29:35Z",
+      "duration": 260969,
+      "full_duration": 260963,
+      "id": 1085167861,
+      "kind": "track",
+      "last_modified": "2021-07-10T14:29:36Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 260969,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1085167861/8461ebfb-4afa-4da0-9098-dd63bf3ab674/stream/hls"
+          },
+          {
+            "duration": 260969,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1085167861/63471c1e-05d3-478a-bba7-8a413e0724ce/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "lo-fi-version-by-1-9-6-7",
+      "permalink_url": "https://soundcloud.com/trataoxanh_thotho/lo-fi-version-by-1-9-6-7",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1085167861",
+      "station_urn": "soundcloud:system-playlists:track-stations:1085167861",
+      "title": "𝐧𝐚𝐨 𝐥𝐚𝐭 𝐥𝐚𝐢 𝐪𝐮𝐚 𝐤𝐡𝐮...- Lo - Fi Version by 1 9 6 7 - 𝙚𝙢 𝙠𝙝𝙤𝙣𝙜 𝙦𝙪𝙖𝙮 𝙫𝙚...",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1085167861",
+      "urn": "soundcloud:tracks:1085167861",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-NfIH9qmCWOll7wgo-dXtyhg-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": null,
+        "first_name": "Thư",
+        "followers_count": 164,
+        "full_name": "Thư Thư",
+        "id": 734215924,
+        "kind": "user",
+        "last_modified": "2026-10-15T02:48:01Z",
+        "last_name": "Thư",
+        "permalink": "trataoxanh_thotho",
+        "permalink_url": "https://soundcloud.com/trataoxanh_thotho",
+        "station_permalink": "artist-stations:734215924",
+        "station_urn": "soundcloud:system-playlists:artist-stations:734215924",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A734215924",
+        "urn": "soundcloud:users:734215924",
+        "username": "Cá Con tập bơi",
+        "verified": false
+      },
+      "user_id": 734215924
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-XpvrtB19ftlsP0u5-Q2BKhQ-large.jpg",
+      "caption": null,
+      "display_date": "2023-02-04T07:36:32Z",
+      "duration": 281727,
+      "full_duration": 281731,
+      "id": 1439517844,
+      "kind": "track",
+      "last_modified": "2023-02-16T22:53:09Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 281727,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1439517844/c66f9018-bfd2-4aac-9856-5736f710c464/stream/hls"
+          },
+          {
+            "duration": 281727,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1439517844/167fa1d6-4899-4786-8577-3fd39ef0c3ad/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ai-a-u-hay-sean-l-duhu",
+      "permalink_url": "https://soundcloud.com/duhu-nguy-n/ai-a-u-hay-sean-l-duhu",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1439517844",
+      "station_urn": "soundcloud:system-playlists:track-stations:1439517844",
+      "title": "Ai Đâu Hay",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1439517844",
+      "urn": "soundcloud:tracks:1439517844",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-000549925842-8p3u4f-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "HCM city",
+        "country_code": null,
+        "first_name": "",
+        "followers_count": 633,
+        "full_name": "",
+        "id": 49865754,
+        "kind": "user",
+        "last_modified": "2023-02-03T16:05:20Z",
+        "last_name": "",
+        "permalink": "duhu-nguy-n",
+        "permalink_url": "https://soundcloud.com/duhu-nguy-n",
+        "station_permalink": "artist-stations:49865754",
+        "station_urn": "soundcloud:system-playlists:artist-stations:49865754",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A49865754",
+        "urn": "soundcloud:users:49865754",
+        "username": "DuHu",
+        "verified": false
+      },
+      "user_id": 49865754
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-ZFVrksqV2Cmz7zKU-ZzeyKA-large.jpg",
+      "caption": "#ladymay\n#myratran\n#themaskedsingervietnam\n#anhchuathuongemdenvaydau\n#toklist",
+      "display_date": "2022-12-26T06:38:51Z",
+      "duration": 264846,
+      "full_duration": 264829,
+      "id": 1410288415,
+      "kind": "track",
+      "last_modified": "2023-03-17T13:05:51Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 264846,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1410288415/4db629ad-d14e-4b78-b55d-cc77fcaa064e/stream/hls"
+          },
+          {
+            "duration": 264846,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1410288415/6b6d00cb-28c2-47a1-84ab-ae57ffa88a9b/stream/hls"
+          },
+          {
+            "duration": 264846,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1410288415/b2d9c9f4-37cb-450b-a090-c67357c05093/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "anh-chu-a-thu-o-ng-em-e-n-va-y",
+      "permalink_url": "https://soundcloud.com/t-ok-217261831/anh-chu-a-thu-o-ng-em-e-n-va-y",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1410288415",
+      "station_urn": "soundcloud:system-playlists:track-stations:1410288415",
+      "title": "Anh Chưa Thương Em Đến Vậy Đâu - Lady Mây.mp3",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1410288415",
+      "urn": "soundcloud:tracks:1410288415",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-3ivKdz7GngkxbATj-y3GG1Q-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "T",
+        "followers_count": 530,
+        "full_name": "T OK",
+        "id": 236055469,
+        "kind": "user",
+        "last_modified": "2024-03-03T16:46:03Z",
+        "last_name": "OK",
+        "permalink": "t-ok-217261831",
+        "permalink_url": "https://soundcloud.com/t-ok-217261831",
+        "station_permalink": "artist-stations:236055469",
+        "station_urn": "soundcloud:system-playlists:artist-stations:236055469",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A236055469",
+        "urn": "soundcloud:users:236055469",
+        "username": "TOK",
+        "verified": false
+      },
+      "user_id": 236055469
+    },
+    {
+      "artwork_url": null,
+      "caption": null,
+      "display_date": "2024-08-27T08:02:56Z",
+      "duration": 259877,
+      "full_duration": 259866,
+      "id": 1904756756,
+      "kind": "track",
+      "last_modified": "2024-08-27T08:03:03Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 259877,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1904756756/858c73dc-93d4-43a2-bdc3-1c5260da218a/stream/hls"
+          },
+          {
+            "duration": 259877,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1904756756/3349a825-59cd-49ea-aad0-35cc9d5181c4/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "20-l-khi-m-ta-c-ng-trao-n-h-n",
+      "permalink_url": "https://soundcloud.com/djjd-djdj-852338514/20-l-khi-m-ta-c-ng-trao-n-h-n",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1904756756",
+      "station_urn": "soundcloud:system-playlists:track-stations:1904756756",
+      "title": "\"20 là khi mà ta cùng trao nụ hôn bằng sự non nớt...\"",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1904756756",
+      "urn": "soundcloud:tracks:1904756756",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-qNjzUN6rydgNv1xS-2zp4Nw-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "old enough to understand....!?",
+        "country_code": "VN",
+        "first_name": "Djjd",
+        "followers_count": 83,
+        "full_name": "Djjd Djdj",
+        "id": 1408534989,
+        "kind": "user",
+        "last_modified": "2024-12-03T13:57:15Z",
+        "last_name": "Djdj",
+        "permalink": "djjd-djdj-852338514",
+        "permalink_url": "https://soundcloud.com/djjd-djdj-852338514",
+        "station_permalink": "artist-stations:1408534989",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1408534989",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1408534989",
+        "urn": "soundcloud:users:1408534989",
+        "username": "broken heart",
+        "verified": false
+      },
+      "user_id": 1408534989
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-BJV3FcsmGyhcLaYI-nPNt4g-large.jpg",
+      "caption": null,
+      "display_date": "2025-12-30T14:09:42Z",
+      "duration": 198423,
+      "full_duration": 198426,
+      "id": 2238935216,
+      "kind": "track",
+      "last_modified": "2025-12-30T14:09:42Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 198423,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2238935216/72682794-5158-4048-a605-e849301b322b/stream/hls"
+          },
+          {
+            "duration": 198423,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2238935216/4ce70e15-8e28-44c6-975d-5903ea422725/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "ch-anh-v",
+      "permalink_url": "https://soundcloud.com/ng-khoa-746098725/ch-anh-v",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2238935216",
+      "station_urn": "soundcloud:system-playlists:track-stations:2238935216",
+      "title": "CHỜ ANH VỀ",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2238935216",
+      "urn": "soundcloud:tracks:2238935216",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-aU3NQg4CN079oJQ3-OVfmmA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Busan",
+        "country_code": "KR",
+        "first_name": "Khoa",
+        "followers_count": 396,
+        "full_name": "Khoa Đăng",
+        "id": 1359379962,
+        "kind": "user",
+        "last_modified": "2025-08-23T12:01:29Z",
+        "last_name": "Đăng",
+        "permalink": "ng-khoa-746098725",
+        "permalink_url": "https://soundcloud.com/ng-khoa-746098725",
+        "station_permalink": "artist-stations:1359379962",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1359379962",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1359379962",
+        "urn": "soundcloud:users:1359379962",
+        "username": "Dang Khoa",
+        "verified": false
+      },
+      "user_id": 1359379962
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-7QfoCuGfAnY657bk-RYtNkA-large.jpg",
+      "caption": null,
+      "display_date": "2025-09-12T07:12:10Z",
+      "duration": 229436,
+      "full_duration": 229433,
+      "id": 2169292704,
+      "kind": "track",
+      "last_modified": "2025-11-22T12:36:54Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 229436,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_160k",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2169292704/23cd1f60-bb74-4135-932c-4455cf4d6ce1/stream/hls"
+          },
+          {
+            "duration": 229436,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2169292704/b71fee40-3270-4a17-9c24-aafdb51b4df7/stream/hls"
+          },
+          {
+            "duration": 229436,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2169292704/4fcc8666-156f-4a0b-abe6-60de40777293/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "kho-ng-buo-ng-ft-ari-hngle-1",
+      "permalink_url": "https://soundcloud.com/s-n-th-i-362642867/kho-ng-buo-ng-ft-ari-hngle-1",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2169292704",
+      "station_urn": "soundcloud:system-playlists:track-stations:2169292704",
+      "title": "Không Buông - Hngle ft. Ari LAPHUOCTOAN (Cover Remake)",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2169292704",
+      "urn": "soundcloud:tracks:2169292704",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-Qp4NA7x6T7ErQ1i7-I6b0sA-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "Hanoi City",
+        "country_code": "VN",
+        "first_name": "Sơn",
+        "followers_count": 4352,
+        "full_name": "Sơn Thái",
+        "id": 1467773907,
+        "kind": "user",
+        "last_modified": "2026-12-02T17:44:20Z",
+        "last_name": "Thái",
+        "permalink": "s-n-th-i-362642867",
+        "permalink_url": "https://soundcloud.com/s-n-th-i-362642867",
+        "station_permalink": "artist-stations:1467773907",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1467773907",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1467773907",
+        "urn": "soundcloud:users:1467773907",
+        "username": "Nguyen Son ✪",
+        "verified": false
+      },
+      "user_id": 1467773907
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-CcBQyZ8zpYAOqjws-Wi6zGQ-large.jpg",
+      "caption": null,
+      "display_date": "2026-02-14T16:23:01Z",
+      "duration": 308150,
+      "full_duration": 308140,
+      "id": 2266571984,
+      "kind": "track",
+      "last_modified": "2026-02-16T13:07:58Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 308150,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2266571984/011e0f0d-cc70-40db-b45c-e9f42de58868/stream/hls"
+          },
+          {
+            "duration": 308150,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2266571984/e00ecd70-997c-4033-abc7-57e730f9e3db/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "24h-lyly",
+      "permalink_url": "https://soundcloud.com/thu-le-ha-315973035/24h-lyly",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:2266571984",
+      "station_urn": "soundcloud:system-playlists:track-stations:2266571984",
+      "title": "24h-LyLy",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2266571984",
+      "urn": "soundcloud:tracks:2266571984",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-FOpYPUxC2yfTv83K-wPZjSg-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "",
+        "followers_count": 1833,
+        "full_name": "",
+        "id": 1098784015,
+        "kind": "user",
+        "last_modified": "2026-06-01T10:05:48Z",
+        "last_name": "",
+        "permalink": "thu-le-ha-315973035",
+        "permalink_url": "https://soundcloud.com/thu-le-ha-315973035",
+        "station_permalink": "artist-stations:1098784015",
+        "station_urn": "soundcloud:system-playlists:artist-stations:1098784015",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1098784015",
+        "urn": "soundcloud:users:1098784015",
+        "username": "ㅤ",
+        "verified": false
+      },
+      "user_id": 1098784015
+    },
+    {
+      "artwork_url": "https://i1.sndcdn.com/artworks-2PbEVmPF67OYyf0x-ErFZxA-large.jpg",
+      "caption": null,
+      "display_date": "2021-04-19T03:41:09Z",
+      "duration": 3502706,
+      "full_duration": 3502707,
+      "id": 1032280363,
+      "kind": "track",
+      "last_modified": "2021-07-29T00:49:38Z",
+      "media": {
+        "transcodings": [
+          {
+            "duration": 3502706,
+            "format": {
+              "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "aac_96k",
+            "quality": "lq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1032280363/dff215b6-bb68-4bc3-89ef-7d7022054b07/stream/hls"
+          },
+          {
+            "duration": 3502706,
+            "format": {
+              "mime_type": "audio/mpegurl",
+              "protocol": "hls"
+            },
+            "is_legacy_transcoding": false,
+            "preset": "abr_sq",
+            "quality": "sq",
+            "snipped": false,
+            "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1032280363/66286032-cd93-4c7b-a8d7-e3870ab1b0b7/stream/hls"
+          }
+        ]
+      },
+      "monetization_model": "NOT_APPLICABLE",
+      "permalink": "du-cho-mai-ve-sau-phai-chang-em-da-yeu-lo-say-bye-la-bye-nhac-lofi-chill-hay-hot-nhat-hien-nay",
+      "permalink_url": "https://soundcloud.com/phuonghaing/du-cho-mai-ve-sau-phai-chang-em-da-yeu-lo-say-bye-la-bye-nhac-lofi-chill-hay-hot-nhat-hien-nay",
+      "policy": "ALLOW",
+      "public": true,
+      "secret_token": null,
+      "sharing": "public",
+      "station_permalink": "track-stations:1032280363",
+      "station_urn": "soundcloud:system-playlists:track-stations:1032280363",
+      "title": "Dù Cho Mai Về Sau, Phải Chăng Em Đã Yêu, Lỡ Say Bye Là Bye - Nhạc Lofi Chill Hay, Hot Nhất Hiện Nay",
+      "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1032280363",
+      "urn": "soundcloud:tracks:1032280363",
+      "user": {
+        "avatar_url": "https://i1.sndcdn.com/avatars-iHcC05TkNEEIyGL8-KT6XTg-large.jpg",
+        "badges": {
+          "creator_mid_tier": false,
+          "pro": false,
+          "pro_unlimited": false,
+          "verified": false
+        },
+        "city": "",
+        "country_code": "VN",
+        "first_name": "Babinonsweet",
+        "followers_count": 318,
+        "full_name": "Babinonsweet",
+        "id": 725638735,
+        "kind": "user",
+        "last_modified": "2026-01-14T09:09:22Z",
+        "last_name": "",
+        "permalink": "phuonghaing",
+        "permalink_url": "https://soundcloud.com/phuonghaing",
+        "station_permalink": "artist-stations:725638735",
+        "station_urn": "soundcloud:system-playlists:artist-stations:725638735",
+        "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A725638735",
+        "urn": "soundcloud:users:725638735",
+        "username": "phuong hai nguyen",
+        "verified": false
+      },
+      "user_id": 725638735
+    }
+  ]
+}

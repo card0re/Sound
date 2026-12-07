@@ -1,0 +1,2830 @@
+{
+  "collection": [
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-NbiTxz9fagemVHeq-nRlzxg-large.jpg",
+        "caption": null,
+        "comment_count": 56,
+        "commentable": true,
+        "created_at": "2022-12-07T06:14:58Z",
+        "display_date": "2022-12-07T06:14:58Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 290057,
+        "embeddable_by": "all",
+        "full_duration": 290038,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1397776639,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-12-07T06:15:09Z",
+        "license": "all-rights-reserved",
+        "likes_count": 7919,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 290057,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1397776639/fdf645a3-8e90-4e1f-ae5a-61e2ecccd25c/stream/hls"
+            },
+            {
+              "duration": 290057,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1397776639/ed3ef6b5-7c42-40f0-8f24-b7e64e0a1bd8/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "n-u-ng-y-y-lofi-soobin-ho-ng-s",
+        "permalink_url": "https://soundcloud.com/thanh-nh-227237344/n-u-ng-y-y-lofi-soobin-ho-ng-s",
+        "playback_count": 1619195,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 101,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1397776639",
+        "station_urn": "soundcloud:system-playlists:track-stations:1397776639",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Nếu Ngày Ấy ( Lofi ) - Soobin Hoàng Sơn",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1397776639",
+        "urn": "soundcloud:tracks:1397776639",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-nswALsK7GgfcIKSK-zwbrwQ-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Ben Tre",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Định",
+          "followers_count": 281,
+          "followings_count": 2,
+          "full_name": "Định Thanh",
+          "groups_count": 0,
+          "id": 959172046,
+          "kind": "user",
+          "last_modified": "2024-01-06T08:27:20Z",
+          "last_name": "Thanh",
+          "likes_count": 42,
+          "permalink": "thanh-nh-227237344",
+          "permalink_url": "https://soundcloud.com/thanh-nh-227237344",
+          "playlist_count": 5,
+          "playlist_likes_count": 1,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:959172046",
+          "station_urn": "soundcloud:system-playlists:artist-stations:959172046",
+          "track_count": 8,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A959172046",
+          "urn": "soundcloud:users:959172046",
+          "username": "Thanh Định",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:959172046",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:180931794",
+                "visual_url": "https://i1.sndcdn.com/visuals-1enxXoq8ZV57iIzr-Xhy7jQ-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 959172046,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/x1RJ0vuKeeym_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-kckNjj7XE8LiAfBT-lCpzzA-large.jpg",
+        "caption": null,
+        "comment_count": 5,
+        "commentable": true,
+        "created_at": "2026-11-25T07:52:29Z",
+        "display_date": "2026-11-25T07:52:29Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 268863,
+        "embeddable_by": "all",
+        "full_duration": 268817,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 2444399448,
+        "kind": "track",
+        "label_name": "",
+        "last_modified": "2026-11-28T14:25:16Z",
+        "license": "all-rights-reserved",
+        "likes_count": 2136,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 268863,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2444399448/1e0f5631-7be7-4f7c-bdde-c3135fdbd732/stream/hls"
+            },
+            {
+              "duration": 268863,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2444399448/0048c146-9a0c-4e78-9067-13c3f2e9de92/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "doa-tuong-vi-van-no-ost-trai-giam-hanh-phuc-lofi-remake-by-kelvin-pham",
+        "permalink_url": "https://soundcloud.com/ngnguyenanh/doa-tuong-vi-van-no-ost-trai-giam-hanh-phuc-lofi-remake-by-kelvin-pham",
+        "playback_count": 199990,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "artist": "DUY MẠNH, TRẠI GIAM HẠNH PHÚC OST",
+          "explicit": false,
+          "id": 2444399448,
+          "p_line": "",
+          "p_line_for_display": "℗ ",
+          "publisher": "",
+          "urn": "soundcloud:tracks:2444399448"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 45,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2444399448",
+        "station_urn": "soundcloud:system-playlists:track-stations:2444399448",
+        "streamable": true,
+        "tag_list": "",
+        "title": "ĐÓA TƯỜNG VI VẪN NỞ (OST TRẠI GIAM HẠNH PHÚC)  - LOFI REMAKE BY KELVIN PHAM",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2444399448",
+        "urn": "soundcloud:tracks:2444399448",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-zVyYffT5RJ5rH5mP-Draz9A-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Dalat",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Nguyen",
+          "followers_count": 2269,
+          "followings_count": 69,
+          "full_name": "Nguyen Nguyen Anh",
+          "groups_count": 0,
+          "id": 1647047558,
+          "kind": "user",
+          "last_modified": "2026-11-25T08:51:46Z",
+          "last_name": "Nguyen Anh",
+          "likes_count": 2158,
+          "permalink": "ngnguyenanh",
+          "permalink_url": "https://soundcloud.com/ngnguyenanh",
+          "playlist_count": 3,
+          "playlist_likes_count": 52,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1647047558",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1647047558",
+          "track_count": 4,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1647047558",
+          "urn": "soundcloud:users:1647047558",
+          "username": "ngnguyenanh",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:1647047558",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:279991026",
+                "visual_url": "https://i1.sndcdn.com/visuals-001647047558-LCqmwo-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 1647047558,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/UFkUwdKoatZW_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-Q6DOEbZ6HmKyhJPL-qiLKyQ-large.jpg",
+        "caption": null,
+        "comment_count": 27,
+        "commentable": true,
+        "created_at": "2026-09-10T16:11:42Z",
+        "display_date": "2026-09-10T16:11:42Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 216190,
+        "embeddable_by": "me",
+        "full_duration": 216144,
+        "genre": null,
+        "has_downloads_left": false,
+        "id": 2398021050,
+        "kind": "track",
+        "label_name": "",
+        "last_modified": "2026-09-11T12:11:50Z",
+        "license": "all-rights-reserved",
+        "likes_count": 8219,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 216190,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2398021050/6e3f518f-5ac1-49b4-80d8-a587837a5c35/stream/hls"
+            },
+            {
+              "duration": 216190,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2398021050/dc6112bf-0d2c-41a3-bded-61e9cdad2bcf/stream/hls"
+            },
+            {
+              "duration": 216190,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2398021050/d9727722-19ad-4e71-9ad3-2f498171442c/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "gi-nh-anh-l-em-lofi-hot-tiktok",
+        "permalink_url": "https://soundcloud.com/abcxyz16/gi-nh-anh-l-em-lofi-hot-tiktok",
+        "playback_count": 1096364,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "artist": "S",
+          "explicit": false,
+          "id": 2398021050,
+          "p_line": "℗ ",
+          "p_line_for_display": "℗ ",
+          "publisher": "",
+          "urn": "soundcloud:tracks:2398021050"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 79,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2398021050",
+        "station_urn": "soundcloud:system-playlists:track-stations:2398021050",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Giá Như Anh Là Em |Lofi .| - Lệ Quyên",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2398021050",
+        "urn": "soundcloud:tracks:2398021050",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-ZmmdgOxboM8N7EsD-De8xdw-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": null,
+          "comments_count": 0,
+          "country_code": null,
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Randy",
+          "followers_count": 506,
+          "followings_count": 0,
+          "full_name": "Randy 25555",
+          "groups_count": 0,
+          "id": 1210135090,
+          "kind": "user",
+          "last_modified": "2026-12-07T12:29:33Z",
+          "last_name": "25555",
+          "likes_count": 20,
+          "permalink": "abcxyz16",
+          "permalink_url": "https://soundcloud.com/abcxyz16",
+          "playlist_count": 0,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1210135090",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1210135090",
+          "track_count": 4,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1210135090",
+          "urn": "soundcloud:users:1210135090",
+          "username": "Olise",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:1210135090",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:271408089",
+                "visual_url": "https://i1.sndcdn.com/visuals-SpcyxgyoAIYz4pjb-zzWUpA-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 1210135090,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/Ec7SyRgVVffn_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-2sAZzlyoS5BihX2W-cfzNYA-large.jpg",
+        "caption": null,
+        "comment_count": 18,
+        "commentable": true,
+        "created_at": "2026-09-27T05:56:33Z",
+        "display_date": "2026-09-27T05:56:33Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 244108,
+        "embeddable_by": "all",
+        "full_duration": 244062,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 2408461857,
+        "kind": "track",
+        "label_name": "",
+        "last_modified": "2026-09-27T05:56:33Z",
+        "license": "all-rights-reserved",
+        "likes_count": 3297,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 244108,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2408461857/cd5984a5-8ee0-41c1-a154-8ec98eb8a213/stream/hls"
+            },
+            {
+              "duration": 244108,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2408461857/0bfc5172-d299-4fe0-8f3e-138f48df0c2d/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "dau-hao-mon-lofi",
+        "permalink_url": "https://soundcloud.com/y-b-nh-708353768/dau-hao-mon-lofi",
+        "playback_count": 456690,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "artist": "Đây Bình",
+          "explicit": false,
+          "id": 2408461857,
+          "urn": "soundcloud:tracks:2408461857"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 116,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2408461857",
+        "station_urn": "soundcloud:system-playlists:track-stations:2408461857",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Dâu Hào Môn Lofi",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2408461857",
+        "urn": "soundcloud:tracks:2408461857",
+        "user": {
+          "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": null,
+          "comments_count": 0,
+          "country_code": null,
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Đây",
+          "followers_count": 105,
+          "followings_count": 11,
+          "full_name": "Đây Bình",
+          "groups_count": 0,
+          "id": 1372911462,
+          "kind": "user",
+          "last_modified": "2024-03-24T12:52:30Z",
+          "last_name": "Bình",
+          "likes_count": 54,
+          "permalink": "y-b-nh-708353768",
+          "permalink_url": "https://soundcloud.com/y-b-nh-708353768",
+          "playlist_count": 1,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1372911462",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1372911462",
+          "track_count": 8,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1372911462",
+          "urn": "soundcloud:users:1372911462",
+          "username": "Đây Bình",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 1372911462,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/ZLraUMFwFUGz_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": null,
+        "caption": null,
+        "comment_count": 4,
+        "commentable": true,
+        "created_at": "2026-10-16T10:54:40Z",
+        "display_date": "2026-10-16T10:54:40Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 326936,
+        "embeddable_by": "all",
+        "full_duration": 326890,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 2420286348,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2026-10-16T10:54:40Z",
+        "license": "all-rights-reserved",
+        "likes_count": 1245,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 326936,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2420286348/37ef1060-a03e-4422-82e0-bde356a2c21f/stream/hls"
+            },
+            {
+              "duration": 326936,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2420286348/323b90c7-bd69-4b93-bc79-bcdd5418586a/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "ngh-o-th-ai-th-ng-th-nh-t-x",
+        "permalink_url": "https://soundcloud.com/bao-v-v-n/ngh-o-th-ai-th-ng-th-nh-t-x",
+        "playback_count": 218874,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "artist": "Bao Vũ văn",
+          "id": 2420286348,
+          "urn": "soundcloud:tracks:2420286348"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 9,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2420286348",
+        "station_urn": "soundcloud:system-playlists:track-stations:2420286348",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Nghèo Thì Ai Thương Thành Đạt x CaoTri Official Lofi Lyrics",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2420286348",
+        "urn": "soundcloud:tracks:2420286348",
+        "user": {
+          "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Hanoi",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Bao",
+          "followers_count": 18,
+          "followings_count": 1,
+          "full_name": "Bao Vũ văn",
+          "groups_count": 0,
+          "id": 1709552507,
+          "kind": "user",
+          "last_modified": "2026-10-31T07:09:25Z",
+          "last_name": "Vũ văn",
+          "likes_count": 5,
+          "permalink": "bao-v-v-n",
+          "permalink_url": "https://soundcloud.com/bao-v-v-n",
+          "playlist_count": 3,
+          "playlist_likes_count": 2,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1709552507",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1709552507",
+          "track_count": 5,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1709552507",
+          "urn": "soundcloud:users:1709552507",
+          "username": "dril",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 1709552507,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/D8uSGVW5g2EM_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-2NFzC1wpOvvhbL3h-9Hy3Kg-large.jpg",
+        "caption": null,
+        "comment_count": 4,
+        "commentable": true,
+        "created_at": "2021-07-18T10:34:28Z",
+        "display_date": "2021-07-18T10:34:28Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 257865,
+        "embeddable_by": "all",
+        "full_duration": 257855,
+        "genre": "Lofi Ver.",
+        "has_downloads_left": false,
+        "id": 1089670480,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-05-12T14:28:11Z",
+        "license": "all-rights-reserved",
+        "likes_count": 5484,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 257865,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1089670480/0c78e235-0f60-4eea-a8db-d429d1c689f1/stream/hls"
+            },
+            {
+              "duration": 257865,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1089670480/d5682431-d853-464a-88d6-239a9860e8ae/stream/hls"
+            },
+            {
+              "duration": 257865,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1089670480/39a94d3f-0517-41d2-a4da-7c89f13e5a58/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "tro-dua-lofi-ver-quang-dang-tran-x-zeaplee",
+        "permalink_url": "https://soundcloud.com/zeapleeprod/tro-dua-lofi-ver-quang-dang-tran-x-zeaplee",
+        "playback_count": 1731959,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 1089670480,
+          "urn": "soundcloud:tracks:1089670480"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 114,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1089670480",
+        "station_urn": "soundcloud:system-playlists:track-stations:1089670480",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Trò Đùa ( Lofi Ver. ) - Quang Đăng Trần X Zeaplee",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1089670480",
+        "urn": "soundcloud:tracks:1089670480",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-8fynTQu0ErAaLMI3-lMDDTQ-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Music Producer",
+          "followers_count": 2686,
+          "followings_count": 1,
+          "full_name": "Music Producer",
+          "groups_count": 0,
+          "id": 995461315,
+          "kind": "user",
+          "last_modified": "2026-02-04T04:08:30Z",
+          "last_name": "",
+          "likes_count": 59,
+          "permalink": "zeapleeprod",
+          "permalink_url": "https://soundcloud.com/zeapleeprod",
+          "playlist_count": 1,
+          "playlist_likes_count": 2,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:995461315",
+          "station_urn": "soundcloud:system-playlists:artist-stations:995461315",
+          "track_count": 41,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A995461315",
+          "urn": "soundcloud:users:995461315",
+          "username": "Zeaplee Official ✪",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:995461315",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:244134471",
+                "visual_url": "https://i1.sndcdn.com/visuals-000995461315-398s8Q-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 995461315,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/dZuCC6D1UR7x_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-tQwmzcjf7vZMGAsV-W2Tzzg-large.jpg",
+        "caption": null,
+        "comment_count": 370,
+        "commentable": true,
+        "created_at": "2020-09-21T16:57:55Z",
+        "display_date": "2020-09-21T16:57:55Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 322498,
+        "embeddable_by": "all",
+        "full_duration": 322482,
+        "genre": "Hip-hop & Rap",
+        "has_downloads_left": false,
+        "id": 897044245,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2025-04-19T12:02:58Z",
+        "license": "all-rights-reserved",
+        "likes_count": 20388,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 322498,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:897044245/65e5085e-1e64-4947-9ec3-97cb708aaed1/stream/hls"
+            },
+            {
+              "duration": 322498,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:897044245/30350f36-1ec5-46ac-a19a-99a603e933a2/stream/hls"
+            },
+            {
+              "duration": 322498,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:897044245/f66faf5d-e98e-4453-8a52-f87dda701c19/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "bong-hoa-dep-nhat-quan-ap-lofi-ver-prod-by-4kai",
+        "permalink_url": "https://soundcloud.com/akai-shuuichi/bong-hoa-dep-nhat-quan-ap-lofi-ver-prod-by-4kai",
+        "playback_count": 3172283,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 897044245,
+          "urn": "soundcloud:tracks:897044245"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 325,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:897044245",
+        "station_urn": "soundcloud:system-playlists:track-stations:897044245",
+        "streamable": true,
+        "tag_list": "\"bông hoa đẹp nhất\" \"quân ap\" 4KAI lofi lofi-hiphop lofi-chill \"bông hoa đẹp nhất lofi\" \"cm1x lofi\" \"vera madsen record\" \"dzus record\" \"orinn ballad\" \"Indie Pop\" bhdn \"cm1x remix\" \"nhạc lofi chill\" \"bông hoa đẹp nhất cover\" \"bông hoa đẹp nhất beat\" \"bong hoa dep nhat\" \"nhạc buồn tâm trạng\" \"sad music\" \"relax song\" \"relax lofi music\" binz \"cho mình em\" \"cho mình em binz\" \"cho mình em lofi\"",
+        "title": "bông hoa đẹp nhất // Quan AP | Lofi ver. | prod. by 4KAI",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A897044245",
+        "urn": "soundcloud:tracks:897044245",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-2CKg7VldW4Icw9kC-jyFllg-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Phu My, Binh Dinh",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Hoàng Nguyễn",
+          "followers_count": 537,
+          "followings_count": 2,
+          "full_name": "Hoàng Nguyễn Lệ Nam",
+          "groups_count": 0,
+          "id": 757832242,
+          "kind": "user",
+          "last_modified": "2025-04-26T11:44:18Z",
+          "last_name": "Lệ Nam",
+          "likes_count": 18,
+          "permalink": "akai-shuuichi",
+          "permalink_url": "https://soundcloud.com/akai-shuuichi",
+          "playlist_count": 0,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:757832242",
+          "station_urn": "soundcloud:system-playlists:artist-stations:757832242",
+          "track_count": 15,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A757832242",
+          "urn": "soundcloud:users:757832242",
+          "username": "4KAI",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:757832242",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:200765184",
+                "visual_url": "https://i1.sndcdn.com/visuals-000757832242-GzEe1G-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 757832242,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/433VBePZlXue_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": null,
+        "caption": null,
+        "comment_count": 174,
+        "commentable": true,
+        "created_at": "2023-09-06T13:01:56Z",
+        "display_date": "2023-09-06T13:01:56Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 267718,
+        "embeddable_by": "all",
+        "full_duration": 267703,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1609743192,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2023-09-06T13:02:08Z",
+        "license": "all-rights-reserved",
+        "likes_count": 12276,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 267718,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1609743192/150aa050-ae66-4c91-ae1d-9ea5c3f132b7/stream/hls"
+            },
+            {
+              "duration": 267718,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1609743192/6e6035e4-6f15-4e39-a061-fb1aad67cfb1/stream/hls"
+            },
+            {
+              "duration": 267718,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1609743192/ba37bc36-aab5-418a-acf5-7768c3c6ed61/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "nu-o-c-ma-t-em-lau-ba-ng-ti-nh",
+        "permalink_url": "https://soundcloud.com/phucc-thiien/nu-o-c-ma-t-em-lau-ba-ng-ti-nh",
+        "playback_count": 3266835,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 139,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1609743192",
+        "station_urn": "soundcloud:system-playlists:track-stations:1609743192",
+        "streamable": true,
+        "tag_list": "",
+        "title": "NƯỚC MẮT EM LAU BẰNG TÌNH YÊU MỚI' (CM1X LOFI VER.) - DA LAB ft. TÓC TIÊN",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1609743192",
+        "urn": "soundcloud:tracks:1609743192",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-82DLY6UV1hQZotK4-zWfxlw-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Hải Dương",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Phúcc",
+          "followers_count": 1043,
+          "followings_count": 7,
+          "full_name": "Phúcc Thiiên",
+          "groups_count": 0,
+          "id": 786917425,
+          "kind": "user",
+          "last_modified": "2026-09-17T21:33:00Z",
+          "last_name": "Thiiên",
+          "likes_count": 1005,
+          "permalink": "phucc-thiien",
+          "permalink_url": "https://soundcloud.com/phucc-thiien",
+          "playlist_count": 6,
+          "playlist_likes_count": 9,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:786917425",
+          "station_urn": "soundcloud:system-playlists:artist-stations:786917425",
+          "track_count": 43,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A786917425",
+          "urn": "soundcloud:users:786917425",
+          "username": "T.Phúc 0312",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:786917425",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:197672007",
+                "visual_url": "https://i1.sndcdn.com/visuals-7JyJY4B5slyIm4ez-0sWFbw-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 786917425,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/0IpWVFbqdj60_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-O8AhJWMdOPbZMEir-s5GdCA-large.jpg",
+        "caption": null,
+        "comment_count": 277,
+        "commentable": true,
+        "created_at": "2023-04-28T19:29:08Z",
+        "display_date": "2023-04-28T19:29:08Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 153853,
+        "embeddable_by": "all",
+        "full_duration": 153835,
+        "genre": "Indie",
+        "has_downloads_left": false,
+        "id": 1502359183,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2023-04-28T19:29:09Z",
+        "license": "all-rights-reserved",
+        "likes_count": 14969,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 153853,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1502359183/ba0367b1-11e6-4f2e-af56-f2d329410e7f/stream/hls"
+            },
+            {
+              "duration": 153853,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1502359183/b704bc7c-1034-4230-b8d7-b52259b51451/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "vaicaunoicokhiennguoithaydoi-cm1x-lofi-ver-grey-d-x-kuun-duc-nam",
+        "permalink_url": "https://soundcloud.com/user-335193849-539805648/vaicaunoicokhiennguoithaydoi-cm1x-lofi-ver-grey-d-x-kuun-duc-nam",
+        "playback_count": 2631507,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 1502359183,
+          "urn": "soundcloud:tracks:1502359183"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 250,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1502359183",
+        "station_urn": "soundcloud:system-playlists:track-stations:1502359183",
+        "streamable": true,
+        "tag_list": "",
+        "title": "vaicaunoicokhiennguoithaydoi (cm1x lofi ver.) - GREY D x Kuun Đức Nam",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1502359183",
+        "urn": "soundcloud:tracks:1502359183",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-zuw15M976DCGLEux-Z9hReg-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Lê Lợi, Hà Nam, Phủ Lý",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "",
+          "followers_count": 264,
+          "followings_count": 2,
+          "full_name": "",
+          "groups_count": 0,
+          "id": 1061145574,
+          "kind": "user",
+          "last_modified": "2026-08-23T20:38:33Z",
+          "last_name": "",
+          "likes_count": 52,
+          "permalink": "user-335193849-539805648",
+          "permalink_url": "https://soundcloud.com/user-335193849-539805648",
+          "playlist_count": 5,
+          "playlist_likes_count": 8,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1061145574",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1061145574",
+          "track_count": 2,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1061145574",
+          "urn": "soundcloud:users:1061145574",
+          "username": "Fist.M",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:1061145574",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:273238146",
+                "visual_url": "https://i1.sndcdn.com/visuals-y9CWqEUKcMruFzxP-39P0wg-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 1061145574,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/utHFGeIkwSNM_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-bDRqfby0su8CjoEQ-GHoG3g-large.jpg",
+        "caption": null,
+        "comment_count": 139,
+        "commentable": true,
+        "created_at": "2025-07-03T12:17:49Z",
+        "display_date": "2025-07-03T12:17:49Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 6552094,
+        "embeddable_by": "all",
+        "full_duration": 6552085,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 2123763336,
+        "kind": "track",
+        "label_name": "",
+        "last_modified": "2026-11-29T12:45:30Z",
+        "license": "all-rights-reserved",
+        "likes_count": 12405,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 6552094,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2123763336/d38e2473-b310-46e3-b81c-bc3a3c96cccf/stream/hls"
+            },
+            {
+              "duration": 6552094,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2123763336/b06c94d8-57aa-426d-89b4-50c75c08b8c0/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "nhacchill",
+        "permalink_url": "https://soundcloud.com/luongtuyen/nhacchill",
+        "playback_count": 1346641,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "explicit": false,
+          "id": 2123763336,
+          "p_line": "℗ ",
+          "p_line_for_display": "℗ ",
+          "publisher": "",
+          "urn": "soundcloud:tracks:2123763336"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 210,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2123763336",
+        "station_urn": "soundcloud:system-playlists:track-stations:2123763336",
+        "streamable": true,
+        "tag_list": "ngocyenn",
+        "title": "Nhạc Chill Dễ Ngủ 2025 📻 Nhạc Chill Nhẹ Nhàng Cực Suy - Lofi Chill Hay Nhất Hiện Nay",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123763336",
+        "urn": "soundcloud:tracks:2123763336",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-uYrVv2bp2MkjeKA6-Cr2y8g-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "",
+          "followers_count": 3410,
+          "followings_count": 31,
+          "full_name": "",
+          "groups_count": 0,
+          "id": 1379639053,
+          "kind": "user",
+          "last_modified": "2026-10-07T08:26:45Z",
+          "last_name": "",
+          "likes_count": 1299,
+          "permalink": "luongtuyen",
+          "permalink_url": "https://soundcloud.com/luongtuyen",
+          "playlist_count": 3,
+          "playlist_likes_count": 28,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1379639053",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1379639053",
+          "track_count": 5,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1379639053",
+          "urn": "soundcloud:users:1379639053",
+          "username": "𝘭𝘶̛𝘰̛𝘯𝘨 𝘵𝘶𝘺𝘦̂̀𝘯𓅸",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:1379639053",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:249321525",
+                "visual_url": "https://i1.sndcdn.com/visuals-Bc0NuK1MSDHhF2p1-30ACNw-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 1379639053,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/2LVyA2OaWjof_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-HjX4mBZ2am30Xfyo-PSTCdQ-large.jpg",
+        "caption": null,
+        "comment_count": 24,
+        "commentable": true,
+        "created_at": "2022-10-23T09:05:19Z",
+        "display_date": "2022-10-23T09:05:19Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 235798,
+        "embeddable_by": "all",
+        "full_duration": 235781,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1368505285,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-10-23T09:05:28Z",
+        "license": "all-rights-reserved",
+        "likes_count": 6139,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 235798,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1368505285/eef72756-eee3-4eef-a8f0-ecdce82b26c1/stream/hls"
+            },
+            {
+              "duration": 235798,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1368505285/28159481-050e-4248-a696-b2f1b71f8198/stream/hls"
+            },
+            {
+              "duration": 235798,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1368505285/6dfe9246-d555-4708-b23c-1023543a3f3b/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "t-ng-l-c-a-nhau-b-o-anh-ft-t-o",
+        "permalink_url": "https://soundcloud.com/nguyen-gia-le/t-ng-l-c-a-nhau-b-o-anh-ft-t-o",
+        "playback_count": 1343049,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 72,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1368505285",
+        "station_urn": "soundcloud:system-playlists:track-stations:1368505285",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Từng Là Của Nhau - Bảo Anh ft Táo | Lofi ver Anh Luc x ChillDong",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1368505285",
+        "urn": "soundcloud:tracks:1368505285",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-Im4jF6ThitNP9qMY-UWhE4Q-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Nguyen",
+          "followers_count": 212,
+          "followings_count": 5,
+          "full_name": "Nguyen Le",
+          "groups_count": 0,
+          "id": 315480219,
+          "kind": "user",
+          "last_modified": "2022-06-13T07:25:28Z",
+          "last_name": "Le",
+          "likes_count": 171,
+          "permalink": "nguyen-gia-le",
+          "permalink_url": "https://soundcloud.com/nguyen-gia-le",
+          "playlist_count": 0,
+          "playlist_likes_count": 5,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:315480219",
+          "station_urn": "soundcloud:system-playlists:artist-stations:315480219",
+          "track_count": 13,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A315480219",
+          "urn": "soundcloud:users:315480219",
+          "username": "gialecute",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 315480219,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/HlJj901sM4kf_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-4RdK0VCyN1g0enmV-QvSdHA-large.jpg",
+        "caption": null,
+        "comment_count": 40,
+        "commentable": true,
+        "created_at": "2025-08-01T05:17:40Z",
+        "display_date": "2025-08-01T05:17:40Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 239470,
+        "embeddable_by": "all",
+        "full_duration": 239464,
+        "genre": "Jazz & Blues",
+        "has_downloads_left": false,
+        "id": 2140075140,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2025-08-01T05:17:49Z",
+        "license": "all-rights-reserved",
+        "likes_count": 10354,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 239470,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2140075140/98d0f5a6-ee0d-40e6-86a0-392570d18a72/stream/hls"
+            },
+            {
+              "duration": 239470,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2140075140/49f95ada-75c4-401d-8b00-64e5be3a97f7/stream/hls"
+            },
+            {
+              "duration": 239470,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2140075140/5a27dff1-c8a1-4c6a-a090-e9b31726d705/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "ng-n-n-m-nh-s-ng-ng-v-nh-th-nh",
+        "permalink_url": "https://soundcloud.com/thanh-vinh-le-784774209/ng-n-n-m-nh-s-ng-ng-v-nh-th-nh",
+        "playback_count": 2116456,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 120,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2140075140",
+        "station_urn": "soundcloud:system-playlists:track-stations:2140075140",
+        "streamable": true,
+        "tag_list": "",
+        "title": "NGÀN NĂM ÁNH SÁNG - ĐẶNG VĨNH THỊNH ( lofi by mihle )",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2140075140",
+        "urn": "soundcloud:tracks:2140075140",
+        "user": {
+          "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Thành Vinh",
+          "followers_count": 302,
+          "followings_count": 99,
+          "full_name": "Thành Vinh Lê",
+          "groups_count": 0,
+          "id": 1226709469,
+          "kind": "user",
+          "last_modified": "2025-09-07T15:10:55Z",
+          "last_name": "Lê",
+          "likes_count": 719,
+          "permalink": "thanh-vinh-le-784774209",
+          "permalink_url": "https://soundcloud.com/thanh-vinh-le-784774209",
+          "playlist_count": 0,
+          "playlist_likes_count": 2,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1226709469",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1226709469",
+          "track_count": 17,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1226709469",
+          "urn": "soundcloud:users:1226709469",
+          "username": "undetected user",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 1226709469,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/MaPqo1ZCv4KM_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-lE9V5UV1FO4megYH-XWlxfQ-large.jpg",
+        "caption": null,
+        "comment_count": 384,
+        "commentable": true,
+        "created_at": "2020-08-10T00:49:13Z",
+        "display_date": "2020-08-10T00:49:13Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 256743,
+        "embeddable_by": "all",
+        "full_duration": 256731,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 873098812,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-03-17T10:05:50Z",
+        "license": "all-rights-reserved",
+        "likes_count": 25745,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 256743,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:873098812/faefa2ad-7a09-43a1-8222-aca83fe6a90b/stream/hls"
+            },
+            {
+              "duration": 256743,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:873098812/5948a303-bc37-49c2-9f48-b40654d9bfb4/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "tu-em-ma-ra-whisky-x-freak-d",
+        "permalink_url": "https://soundcloud.com/tr-n-cho-tui/tu-em-ma-ra-whisky-x-freak-d",
+        "playback_count": 4286961,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 536,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:873098812",
+        "station_urn": "soundcloud:system-playlists:track-stations:873098812",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Từ Em Mà Ra (Whisky x Freak D Lofi Ver.) | Lil Z Poet ft Đức Anh.mp3",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A873098812",
+        "urn": "soundcloud:tracks:873098812",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-ikaVT52SojYk4c7D-BFYfuw-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Tui",
+          "followers_count": 3359,
+          "followings_count": 35,
+          "full_name": "Tui Trả",
+          "groups_count": 0,
+          "id": 428825211,
+          "kind": "user",
+          "last_modified": "2025-08-27T23:01:53Z",
+          "last_name": "Trả",
+          "likes_count": 397,
+          "permalink": "tr-n-cho-tui",
+          "permalink_url": "https://soundcloud.com/tr-n-cho-tui",
+          "playlist_count": 2,
+          "playlist_likes_count": 9,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:428825211",
+          "station_urn": "soundcloud:system-playlists:artist-stations:428825211",
+          "track_count": 11,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A428825211",
+          "urn": "soundcloud:users:428825211",
+          "username": "Anh Minh",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 428825211,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/uuBvdUSsf9cy_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-0ljHO6lNVPp3dJPy-CTOtGw-large.jpg",
+        "caption": "chilling",
+        "comment_count": 357,
+        "commentable": true,
+        "created_at": "2021-12-05T02:55:01Z",
+        "display_date": "2021-12-05T02:55:01Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 210776,
+        "embeddable_by": "all",
+        "full_duration": 210756,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1172136256,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-01-18T14:56:51Z",
+        "license": "all-rights-reserved",
+        "likes_count": 30681,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 210776,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/6eb44287-9c0e-42c9-ab77-53745fd3131e/stream/hls"
+            },
+            {
+              "duration": 210776,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/0d550d14-46cf-42a4-9b62-ad7f651bc0ca/stream/hls"
+            },
+            {
+              "duration": 210776,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1172136256/686cc901-c6b3-4f95-af97-36e129826b4d/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "chuyen-doi-ta-emcee-l-ft-muoii-lofi-ver",
+        "permalink_url": "https://soundcloud.com/minh-ph-789763242/chuyen-doi-ta-emcee-l-ft-muoii-lofi-ver",
+        "playback_count": 5953625,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 1172136256,
+          "urn": "soundcloud:tracks:1172136256"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 554,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1172136256",
+        "station_urn": "soundcloud:system-playlists:track-stations:1172136256",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Chuyện Đôi Ta  - Emcee L Ft Muộii (lofi ver.)",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1172136256",
+        "urn": "soundcloud:tracks:1172136256",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-000966168841-jtxi5g-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Hai Phong",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Phú",
+          "followers_count": 540,
+          "followings_count": 1,
+          "full_name": "Phú Đỗ Minh",
+          "groups_count": 0,
+          "id": 948916771,
+          "kind": "user",
+          "last_modified": "2023-12-26T11:20:13Z",
+          "last_name": "Đỗ Minh",
+          "likes_count": 16,
+          "permalink": "minh-ph-789763242",
+          "permalink_url": "https://soundcloud.com/minh-ph-789763242",
+          "playlist_count": 0,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:948916771",
+          "station_urn": "soundcloud:system-playlists:artist-stations:948916771",
+          "track_count": 5,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A948916771",
+          "urn": "soundcloud:users:948916771",
+          "username": "aga1n",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 948916771,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/ftk0Nbu7QQpd_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-0szq2r3cyyoNhUim-xxuqfA-large.jpg",
+        "caption": null,
+        "comment_count": 293,
+        "commentable": true,
+        "created_at": "2022-12-09T18:11:37Z",
+        "display_date": "2022-12-09T18:11:37Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 224302,
+        "embeddable_by": "all",
+        "full_duration": 224287,
+        "genre": "R&B & Soul",
+        "has_downloads_left": false,
+        "id": 1399494271,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2023-02-02T18:36:31Z",
+        "license": "all-rights-reserved",
+        "likes_count": 27446,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 224302,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1399494271/3c7d48bf-3db7-4cc0-a16c-5c5a6b9f7d14/stream/hls"
+            },
+            {
+              "duration": 224302,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1399494271/3c13e025-3d78-475e-a609-5798e46d76b2/stream/hls"
+            },
+            {
+              "duration": 224302,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1399494271/d4df6f7c-f234-4b31-a2e6-3453c87b6c13/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "anh-chang-the-pham-ky-lofi-by-jayzi-vi-anh-chang-muon-thay-em-khoc",
+        "permalink_url": "https://soundcloud.com/hoangjayzi/anh-chang-the-pham-ky-lofi-by-jayzi-vi-anh-chang-muon-thay-em-khoc",
+        "playback_count": 6482243,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "artist": "Jayzi",
+          "contains_music": true,
+          "id": 1399494271,
+          "isrc": "QZS632294667",
+          "urn": "soundcloud:tracks:1399494271"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 649,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1399494271",
+        "station_urn": "soundcloud:system-playlists:track-stations:1399494271",
+        "streamable": true,
+        "tag_list": "R&B Lo-Fi",
+        "title": "Anh Chẳng Thể | Phạm Kỳ ( Lofi by Jayzi ) Vì anh chẳng muốn thấy em khóc ,...",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1399494271",
+        "urn": "soundcloud:tracks:1399494271",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-cgqfFH6abhEpxtcm-QGtHUQ-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Đà Nẵng",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Tạ",
+          "followers_count": 2992,
+          "followings_count": 16,
+          "full_name": "Tạ Duy Hoàng",
+          "groups_count": 0,
+          "id": 1016806765,
+          "kind": "user",
+          "last_modified": "2025-04-05T16:23:52Z",
+          "last_name": "Duy Hoàng",
+          "likes_count": 79,
+          "permalink": "hoangjayzi",
+          "permalink_url": "https://soundcloud.com/hoangjayzi",
+          "playlist_count": 1,
+          "playlist_likes_count": 3,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1016806765",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1016806765",
+          "track_count": 34,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1016806765",
+          "urn": "soundcloud:users:1016806765",
+          "username": "zji",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:1016806765",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:178500714",
+                "visual_url": "https://i1.sndcdn.com/visuals-dyOIrRdNmhkBoyWi-eVvBlA-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 1016806765,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/bkMyteE9TfkM_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-KZ1CIrkWeyFVTJNE-U13O1w-large.jpg",
+        "caption": null,
+        "comment_count": 327,
+        "commentable": true,
+        "created_at": "2022-03-21T07:04:14Z",
+        "display_date": "2022-03-21T07:04:14Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 6505999,
+        "embeddable_by": "all",
+        "full_duration": 6506005,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1236009064,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2025-07-02T03:06:41Z",
+        "license": "all-rights-reserved",
+        "likes_count": 36279,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 6505999,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1236009064/92348cb1-5175-40cb-8895-7c4a3b4c2d30/stream/hls"
+            },
+            {
+              "duration": 6505999,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1236009064/d6c24e91-f9d5-4672-8a95-995ea05e33ba/stream/hls"
+            },
+            {
+              "duration": 6505999,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1236009064/b9da8c73-3ba7-467c-9494-58cb85b1da47/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "nhac-chill-tiktok-nhac-lofi-buon-hot-nhat-hien-nay-nhung-ban-nhac-lofi-chill-nhe-nhang-2022",
+        "permalink_url": "https://soundcloud.com/xmusics/nhac-chill-tiktok-nhac-lofi-buon-hot-nhat-hien-nay-nhung-ban-nhac-lofi-chill-nhe-nhang-2022",
+        "playback_count": 4540269,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 1236009064,
+          "urn": "soundcloud:tracks:1236009064"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 915,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1236009064",
+        "station_urn": "soundcloud:system-playlists:track-stations:1236009064",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Nhạc Chill TikTok - Nhạc Lofi Buồn Hot Nhất Hiện Nay - Những Bản Nhạc Lofi Chill Nhẹ Nhàng 2022",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1236009064",
+        "urn": "soundcloud:tracks:1236009064",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-gDleh1YCGqFf0Cd9-Rt9vzQ-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": true,
+            "verified": false
+          },
+          "city": "Ha Noi",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "creator-pro-unlimited"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "creator-pro-unlimited"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "",
+          "followers_count": 11960,
+          "followings_count": 0,
+          "full_name": "",
+          "groups_count": 0,
+          "id": 264234354,
+          "kind": "user",
+          "last_modified": "2025-12-17T00:19:52Z",
+          "last_name": "",
+          "likes_count": 5,
+          "permalink": "xmusics",
+          "permalink_url": "https://soundcloud.com/xmusics",
+          "playlist_count": 0,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:264234354",
+          "station_urn": "soundcloud:system-playlists:artist-stations:264234354",
+          "track_count": 39,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A264234354",
+          "urn": "soundcloud:users:264234354",
+          "username": "xMusics",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 264234354,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/WQK4Ngt0iEe8_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-9BNAUw25RbctDmNH-ifVz0g-large.jpg",
+        "caption": "Lofi music",
+        "comment_count": 27,
+        "commentable": true,
+        "created_at": "2022-05-25T08:48:55Z",
+        "display_date": "2022-05-25T08:48:55Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 249509,
+        "embeddable_by": "all",
+        "full_duration": 249496,
+        "genre": "Pop",
+        "has_downloads_left": false,
+        "id": 1274808823,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-05-25T08:49:37Z",
+        "license": "all-rights-reserved",
+        "likes_count": 3753,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 249509,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/7fe1bef3-4819-4c79-a3f6-79cc01ee859e/stream/hls"
+            },
+            {
+              "duration": 249509,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/8635d792-677a-45b8-9bcd-8ebbdaf3c266/stream/hls"
+            },
+            {
+              "duration": 249509,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1274808823/dceccf1b-164f-45a7-8f3c-b488ebcde36b/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "y-u-t-u-m-ra-lil-z-poet-lofi",
+        "permalink_url": "https://soundcloud.com/ekidprodr/y-u-t-u-m-ra-lil-z-poet-lofi",
+        "playback_count": 799857,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 45,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1274808823",
+        "station_urn": "soundcloud:system-playlists:track-stations:1274808823",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Yêu Từ Đâu Mà Ra - Lil Z Poet (Lofi ver. by Ekid) | Lofi Vietnam",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1274808823",
+        "urn": "soundcloud:tracks:1274808823",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-4OeLpEp6AoLpwLY5-Vf5BEw-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "",
+          "followers_count": 1061,
+          "followings_count": 71,
+          "full_name": "",
+          "groups_count": 0,
+          "id": 286496684,
+          "kind": "user",
+          "last_modified": "2026-02-16T08:51:21Z",
+          "last_name": "",
+          "likes_count": 198,
+          "permalink": "ekidprodr",
+          "permalink_url": "https://soundcloud.com/ekidprodr",
+          "playlist_count": 5,
+          "playlist_likes_count": 8,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:286496684",
+          "station_urn": "soundcloud:system-playlists:artist-stations:286496684",
+          "track_count": 59,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A286496684",
+          "urn": "soundcloud:users:286496684",
+          "username": "Ekid",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:286496684",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:197762718",
+                "visual_url": "https://i1.sndcdn.com/visuals-000286496684-n2tyDB-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 286496684,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/lnB6UuLQEIPs_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-o7zzuNbzjLr6CIDz-D6gXsQ-large.jpg",
+        "caption": null,
+        "comment_count": 65,
+        "commentable": true,
+        "created_at": "2022-02-09T12:58:01Z",
+        "display_date": "2022-02-09T12:58:01Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 225419,
+        "embeddable_by": "all",
+        "full_duration": 225411,
+        "genre": "Pop",
+        "has_downloads_left": false,
+        "id": 1212669337,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2022-03-23T07:28:28Z",
+        "license": "all-rights-reserved",
+        "likes_count": 9315,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 225419,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/2dfee5f5-65fc-4d38-9181-88e594d5968c/stream/hls"
+            },
+            {
+              "duration": 225419,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/7c8dbf01-5693-4cb0-9787-d64eec698e62/stream/hls"
+            },
+            {
+              "duration": 225419,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1212669337/1c72be4f-658b-4b54-808a-d2cdc2c84f5e/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "ke-dien-tin-vao-tinh-yeu-lil-z-poetchill-out-ver-by-ekid-x-t-bin-lofi-vietnam",
+        "permalink_url": "https://soundcloud.com/ekidprodr/ke-dien-tin-vao-tinh-yeu-lil-z-poetchill-out-ver-by-ekid-x-t-bin-lofi-vietnam",
+        "playback_count": 1699559,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "contains_music": true,
+          "id": 1212669337,
+          "urn": "soundcloud:tracks:1212669337"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 117,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1212669337",
+        "station_urn": "soundcloud:system-playlists:track-stations:1212669337",
+        "streamable": true,
+        "tag_list": "lofi lil_z_poet ke_dien_tin_vao_tinh_yeu ekid t-bin",
+        "title": "Kẻ Điên Tin Vào Tình Yêu - Lil Z Poet (Chill Out Ver. By Ekid x T - Bin) / Lofi Vietnam",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1212669337",
+        "urn": "soundcloud:tracks:1212669337",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-4OeLpEp6AoLpwLY5-Vf5BEw-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "",
+          "followers_count": 1061,
+          "followings_count": 71,
+          "full_name": "",
+          "groups_count": 0,
+          "id": 286496684,
+          "kind": "user",
+          "last_modified": "2026-02-16T08:51:21Z",
+          "last_name": "",
+          "likes_count": 198,
+          "permalink": "ekidprodr",
+          "permalink_url": "https://soundcloud.com/ekidprodr",
+          "playlist_count": 5,
+          "playlist_likes_count": 8,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:286496684",
+          "station_urn": "soundcloud:system-playlists:artist-stations:286496684",
+          "track_count": 59,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A286496684",
+          "urn": "soundcloud:users:286496684",
+          "username": "Ekid",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:286496684",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:197762718",
+                "visual_url": "https://i1.sndcdn.com/visuals-000286496684-n2tyDB-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 286496684,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/PXKz5sZGQDo2_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-yS7cKvvOxXRh5dnk-3z4jvA-large.jpg",
+        "caption": null,
+        "comment_count": 1,
+        "commentable": true,
+        "created_at": "2026-10-21T14:25:49Z",
+        "display_date": "2026-10-21T14:25:49Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 338918,
+        "embeddable_by": "me",
+        "full_duration": 338872,
+        "genre": null,
+        "has_downloads_left": false,
+        "id": 2423292213,
+        "kind": "track",
+        "label_name": "",
+        "last_modified": "2026-10-21T14:25:57Z",
+        "license": "all-rights-reserved",
+        "likes_count": 1373,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 338918,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2423292213/50b78c6c-0894-4824-bcb5-cc8e0bf20e3a/stream/hls"
+            },
+            {
+              "duration": 338918,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2423292213/0c7fd718-1016-4c79-b116-dfeb7d35a97c/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "ngh-o-th-ai-th-ng-th-nh-t-x",
+        "permalink_url": "https://soundcloud.com/thanh-xuan-550665393/ngh-o-th-ai-th-ng-th-nh-t-x",
+        "playback_count": 197800,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": {
+          "explicit": false,
+          "id": 2423292213,
+          "p_line": "",
+          "p_line_for_display": "℗ ",
+          "publisher": "",
+          "urn": "soundcloud:tracks:2423292213"
+        },
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 19,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:2423292213",
+        "station_urn": "soundcloud:system-playlists:track-stations:2423292213",
+        "streamable": true,
+        "tag_list": "",
+        "title": "♬ Nghèo Thì Ai Thương - Thành Đạt x CaoTri | Lofi Lyrics | Vì Nếu Anh Nghèo Thì AI Lo Lắng Cho Anh",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A2423292213",
+        "urn": "soundcloud:tracks:2423292213",
+        "user": {
+          "avatar_url": "https://a1.sndcdn.com/images/default_avatar_large.png",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": null,
+          "comments_count": 0,
+          "country_code": null,
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Thanh",
+          "followers_count": 28,
+          "followings_count": 0,
+          "full_name": "Thanh Xuan",
+          "groups_count": 0,
+          "id": 1484877035,
+          "kind": "user",
+          "last_modified": "2024-12-22T16:20:27Z",
+          "last_name": "Xuan",
+          "likes_count": 15,
+          "permalink": "thanh-xuan-550665393",
+          "permalink_url": "https://soundcloud.com/thanh-xuan-550665393",
+          "playlist_count": 0,
+          "playlist_likes_count": 2,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:1484877035",
+          "station_urn": "soundcloud:system-playlists:artist-stations:1484877035",
+          "track_count": 1,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A1484877035",
+          "urn": "soundcloud:users:1484877035",
+          "username": "Thanh Xuan",
+          "verified": false,
+          "visuals": null
+        },
+        "user_id": 1484877035,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/aUGfJXtgZhdY_m.json"
+      }
+    },
+    {
+      "track": {
+        "artwork_url": "https://i1.sndcdn.com/artworks-S7E4e5ecudsoXwna-4dNtUw-large.jpg",
+        "caption": null,
+        "comment_count": 32,
+        "commentable": true,
+        "created_at": "2021-08-27T14:28:46Z",
+        "display_date": "2021-08-28T06:13:02Z",
+        "download_count": 0,
+        "downloadable": false,
+        "duration": 263244,
+        "embeddable_by": "all",
+        "full_duration": 263236,
+        "genre": "",
+        "has_downloads_left": false,
+        "id": 1114040251,
+        "kind": "track",
+        "label_name": null,
+        "last_modified": "2021-08-28T06:13:02Z",
+        "license": "all-rights-reserved",
+        "likes_count": 12373,
+        "media": {
+          "transcodings": [
+            {
+              "duration": 263244,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_160k",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1114040251/89917fa9-7a70-4fba-84ba-c298cdfed263/stream/hls"
+            },
+            {
+              "duration": 263244,
+              "format": {
+                "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "aac_96k",
+              "quality": "lq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1114040251/64ae2351-ddda-4387-86a5-593e511c9b97/stream/hls"
+            },
+            {
+              "duration": 263244,
+              "format": {
+                "mime_type": "audio/mpegurl",
+                "protocol": "hls"
+              },
+              "is_legacy_transcoding": false,
+              "preset": "abr_sq",
+              "quality": "sq",
+              "snipped": false,
+              "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1114040251/1fca40d7-1906-436e-9b4e-d95a391ca5cc/stream/hls"
+            }
+          ]
+        },
+        "monetization_model": "NOT_APPLICABLE",
+        "permalink": "ngu-o-i-thu-a-lofi-ver-vu-duy",
+        "permalink_url": "https://soundcloud.com/user-990812159/ngu-o-i-thu-a-lofi-ver-vu-duy",
+        "playback_count": 2319036,
+        "policy": "ALLOW",
+        "public": true,
+        "publisher_metadata": null,
+        "purchase_title": null,
+        "purchase_url": null,
+        "release_date": null,
+        "reposts_count": 276,
+        "secret_token": null,
+        "sharing": "public",
+        "state": "finished",
+        "station_permalink": "track-stations:1114040251",
+        "station_urn": "soundcloud:system-playlists:track-stations:1114040251",
+        "streamable": true,
+        "tag_list": "",
+        "title": "Người Thừa  lofi ver   Vũ Duy Khánh",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A1114040251",
+        "urn": "soundcloud:tracks:1114040251",
+        "user": {
+          "avatar_url": "https://i1.sndcdn.com/avatars-hyt4aNptpDHGkPsN-mzB9jA-large.jpg",
+          "badges": {
+            "creator_mid_tier": false,
+            "pro": false,
+            "pro_unlimited": false,
+            "verified": false
+          },
+          "city": "Thanh Hoá",
+          "comments_count": 0,
+          "country_code": "VN",
+          "created_at": null,
+          "creator_subscription": {
+            "product": {
+              "id": "free"
+            }
+          },
+          "creator_subscriptions": [
+            {
+              "product": {
+                "id": "free"
+              }
+            }
+          ],
+          "date_of_birth": null,
+          "first_name": "Thiết",
+          "followers_count": 587,
+          "followings_count": 5,
+          "full_name": "Thiết Nguyễn",
+          "groups_count": 0,
+          "id": 896986543,
+          "kind": "user",
+          "last_modified": "2021-08-27T12:43:31Z",
+          "last_name": "Nguyễn",
+          "likes_count": 59,
+          "permalink": "user-990812159",
+          "permalink_url": "https://soundcloud.com/user-990812159",
+          "playlist_count": 0,
+          "playlist_likes_count": 0,
+          "reposts_count": null,
+          "station_permalink": "artist-stations:896986543",
+          "station_urn": "soundcloud:system-playlists:artist-stations:896986543",
+          "track_count": 38,
+          "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A896986543",
+          "urn": "soundcloud:users:896986543",
+          "username": "❦𝖁ă𝖓↭𝕿𝖍𝖎ế𝖙 ❦¹⁹⁹⁹",
+          "verified": false,
+          "visuals": {
+            "enabled": true,
+            "tracking": null,
+            "urn": "soundcloud:users:896986543",
+            "visuals": [
+              {
+                "entry_time": 0,
+                "urn": "soundcloud:visuals:144377094",
+                "visual_url": "https://i1.sndcdn.com/visuals-vo8MPyGItSnDf6Wy-6JV0xQ-original.jpg"
+              }
+            ]
+          }
+        },
+        "user_id": 896986543,
+        "visuals": null,
+        "waveform_url": "https://wave.sndcdn.com/5kRz4pvgOMUj_m.json"
+      }
+    }
+  ],
+  "next_href": null
+}

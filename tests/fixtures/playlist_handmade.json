@@ -1,0 +1,9 @@
+{
+  "id": 77, "title": "Mix", "track_count": 3, "artwork_url": null, "permalink_url": "https://x/sets/mix",
+  "user": {"id": 5, "username": "dj"},
+  "tracks": [
+    {"id": 1, "title": "Full one", "user": {"id": 9, "username": "a"}, "duration": 1000, "permalink_url": "https://x/1", "media": {"transcodings": []}},
+    {"id": 2, "kind": "track", "monetization_model": "NOT_APPLICABLE", "policy": "ALLOW"},
+    {"id": 3, "kind": "track", "monetization_model": "NOT_APPLICABLE", "policy": "ALLOW"}
+  ]
+}

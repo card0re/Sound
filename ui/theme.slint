@@ -1,0 +1,15 @@
+import { Palette as StdPalette } from "std-widgets.slint";
+
+// Цвета приложения. mode: 0 — как в системе, 1 — тёмная, 2 — светлая (ставит Rust из настроек).
+export global Palette {
+    in-out property <int> mode: 0;
+    out property <bool> dark: mode == 1 || (mode == 0 && StdPalette.color-scheme != ColorScheme.light);
+    out property <color> bg: dark ? #1F2633 : #F3F5F9;
+    out property <color> panel: dark ? #272F3E : #E6EAF1;
+    out property <color> hover: dark ? #2E3748 : #DCE2EC;
+    out property <color> text: dark ? #E4E8F0 : #1C2230;
+    out property <color> muted: dark ? #8C95A8 : #5E6880;
+    out property <color> accent: dark ? #4FC2B8 : #1F9C92;
+    out property <color> heart: dark ? #EF6F84 : #D94E66;
+    out property <length> base: 13px;
+}
