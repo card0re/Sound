@@ -1,5 +1,3 @@
-//! Поток плеера: HLS → rodio Decoder (symphonia: fMP4 + AAC) → звуковая карта.
-
 use crate::api::{Api, ApiError};
 use crate::hls::{HlsReader, Playlist, decoder_hint, parse_m3u8, segment_for_time};
 use crate::model::{Track, pick_transcoding};
@@ -29,8 +27,6 @@ pub enum PlayerEvent {
     Error { generation: u64, msg: String },
 }
 
-/// Трек → готовый к игре плейлист (только незашифрованный HLS).
-/// Ошибку API отдаём как есть: протухший токен должен вести к экрану входа, а не к следующему треку.
 pub fn resolve_source(api: &Api, t: &Track) -> Result<Playlist, ApiError> {
     let unsupported = || ApiError::Parse("unsupported format".into());
     let tr = pick_transcoding(t).ok_or_else(unsupported)?;
@@ -46,7 +42,6 @@ pub fn resolve_source(api: &Api, t: &Track) -> Result<Playlist, ApiError> {
     parse_m3u8(&text).map_err(ApiError::Parse)
 }
 
-/// rodio требует Seek и Sync; наш поток не перематывается — перемотка = перезапуск с нужного сегмента.
 struct Stream {
     inner: Mutex<HlsReader>,
     failed: Arc<AtomicBool>,
@@ -74,17 +69,13 @@ pub fn spawn_player(agent: ureq::Agent, on_event: impl Fn(PlayerEvent) + Send + 
     tx
 }
 
-/// Перемотка перезапускает поток; если до неё стояла пауза — новый поток тоже на паузе.
 pub fn should_autoplay_after_seek(was_paused: bool) -> bool {
     !was_paused
 }
 
-/// Столько секунд без движения позиции (после того как она уже шла) — считаем, что устройство пропало.
-// shortcut: долгий сетевой затык тоже выглядит как «встал»; тогда просто перезапросим с той же позиции
 const STALL_SECS: u32 = 6;
 
 struct Current {
-    /// Свой Player на каждый трек: старый просто бросаем (drop не ждёт звуковой поток, в отличие от clear()).
     player: rodio::Player,
     cancel: Arc<AtomicBool>,
     generation: u64,
@@ -159,7 +150,6 @@ fn run(agent: ureq::Agent, rx: Receiver<PlayerCmd>, on_event: impl Fn(PlayerEven
             stalled: 0,
         })
     };
-    // открыть устройство при необходимости (его могли выдернуть и вернуть) и загрузить
     let start = |sink: &mut Option<rodio::MixerDeviceSink>, generation: u64, playlist: Playlist, secs: f64, autoplay: bool, volume: f32| {
         if sink.is_none() {
             *sink = Some(open_sink()?);

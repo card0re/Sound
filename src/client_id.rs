@@ -1,5 +1,3 @@
-//! Достаём публичный client_id веб-клиента SoundCloud из его JS-бандлов.
-
 const SCRIPT_PREFIX: &str = "https://a-v2.sndcdn.com/assets/";
 
 pub fn extract_script_urls(html: &str) -> Vec<String> {
@@ -44,7 +42,6 @@ pub fn fetch_client_id(agent: &ureq::Agent) -> Result<String, String> {
             .map_err(|e| e.to_string())
     };
     let html = get("https://soundcloud.com")?;
-    // client_id обычно лежит в одном из последних бандлов
     for url in extract_script_urls(&html).iter().rev() {
         if let Some(id) = extract_client_id(&get(url)?) {
             return Ok(id);

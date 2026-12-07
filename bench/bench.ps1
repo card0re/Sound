@@ -1,12 +1,3 @@
-# Benchmark: samples memory and CPU of a whole process tree once per second.
-#
-#   Sound:        .\bench\bench.ps1 -App sound -Minutes 10
-#   Official app: start the official SoundCloud app, start playing your likes, then
-#                 .\bench\bench.ps1 -App official -Minutes 10
-#
-# The official app is a web app hosted by Microsoft Edge / WebView2, so it runs as many
-# processes: the script finds the window titled "*SoundCloud*" and sums its whole process tree.
-# Close other Edge windows first, otherwise they share processes and inflate the numbers.
 param(
     [ValidateSet("sound", "official")] [string]$App = "sound",
     [double]$Minutes = 10,
@@ -17,7 +8,6 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-# точка как десятичный разделитель — иначе CSV ломается на русской локали
 [System.Threading.Thread]::CurrentThread.CurrentCulture = [Globalization.CultureInfo]::InvariantCulture
 
 function Get-Tree([int]$rootId) {
@@ -39,7 +29,7 @@ if ($App -eq "sound") {
     $root = Start-Process -FilePath $Exe -ArgumentList $AppArgs -PassThru
     while ($root.MainWindowHandle -eq 0 -and $sw.ElapsedMilliseconds -lt 30000) { Start-Sleep -Milliseconds 20; $root.Refresh() }
     $coldStartMs = $sw.ElapsedMilliseconds
-    Start-Sleep -Seconds 10 # дать загрузиться лайкам и начать играть
+    Start-Sleep -Seconds 10
 } else {
     $root = Get-Process | Where-Object { $_.MainWindowTitle -like "*$WindowTitle*" -and $_.ProcessName -ne "sound" } | Select-Object -First 1
     if (-not $root) { throw "No window titled '*$WindowTitle*' found. Start the official app first." }
@@ -47,7 +37,6 @@ if ($App -eq "sound") {
 
 if (-not $Out) { $Out = "bench\results\$App-$(Get-Date -Format yyyyMMdd-HHmmss).csv" }
 New-Item -ItemType Directory -Force (Split-Path $Out) | Out-Null
-# строки копим в памяти и пишем один раз: файл в процессе замера может держать антивирус или индексатор
 $csv = [System.Collections.Generic.List[string]]::new()
 $csv.Add("seconds,processes,private_mb,working_set_mb,cpu_pct_one_core")
 

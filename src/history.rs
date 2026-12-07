@@ -1,5 +1,3 @@
-//! Локальная история прослушивания: новые сверху, до 1000 записей.
-
 use std::collections::VecDeque;
 use std::path::Path;
 
@@ -14,7 +12,6 @@ pub struct Entry {
     pub permalink_url: String,
     #[serde(default)]
     pub artwork_url: Option<String>,
-    /// unix-время, сек.
     pub played_at: u64,
 }
 
@@ -36,7 +33,6 @@ impl Entry {
         }
     }
 
-    /// Для показа в списке: трек без потоков (полный догрузится по id при игре).
     pub fn to_track(&self) -> crate::model::Track {
         crate::model::Track {
             id: self.id,

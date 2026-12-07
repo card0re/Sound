@@ -1,4 +1,3 @@
-# Быстрый замер: запускает release-сборку, ждёт N секунд, печатает память и CPU.
 param([int]$Seconds = 20, [string]$Exe = ".\target\release\sound.exe", [string]$AppArgs = "")
 $p = if ($AppArgs) { Start-Process -FilePath $Exe -ArgumentList $AppArgs -PassThru } else { Start-Process -FilePath $Exe -PassThru }
 Start-Sleep -Seconds ([math]::Max(1, $Seconds - 10))

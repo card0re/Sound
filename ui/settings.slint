@@ -1,7 +1,6 @@
 import { Switch, Button, ScrollView, AboutSlint } from "std-widgets.slint";
 import { Palette } from "theme.slint";
 
-// Переключатель из нескольких вариантов (язык, тема).
 component Segmented inherits HorizontalLayout {
     in property <[string]> options;
     in property <int> selected;
@@ -33,7 +32,6 @@ component Row inherits HorizontalLayout {
     @children
 }
 
-// Данные экрана настроек: заполняет и слушает Rust (app/settings.rs).
 export global SettingsData {
     in-out property <int> theme;
     in-out property <bool> autostation;

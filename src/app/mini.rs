@@ -1,5 +1,3 @@
-//! Мини-плеер (заменяет главное окно) и режимы показа: главное / мини / только трей.
-
 use super::playback;
 use super::state::{subscribe, with_state};
 use super::{AppWindow, MiniWindow};
@@ -20,7 +18,6 @@ fn with_mini<R>(f: impl FnOnce(&MiniWindow) -> R) -> Option<R> {
     MINI.with(|m| m.borrow().as_ref().map(f))
 }
 
-/// Мини-окно создаётся при первом показе (пока его нет — ни памяти, ни подписок).
 fn ensure() {
     if MINI.with(|m| m.borrow().is_some()) {
         return;
@@ -73,7 +70,6 @@ fn ensure() {
     sync_from_main();
 }
 
-/// Обложка и ♥ текущего трека (обложка могла догрузиться позже, лайк — смениться в Chrome).
 fn sync_track_state(m: &MiniWindow) {
     with_state(|st| {
         let Some(t) = st.queue.as_ref().and_then(|q| q.current()) else {
@@ -143,7 +139,6 @@ pub fn toggle() {
     if MINI_MODE.with(Cell::get) { show_main() } else { show_mini() }
 }
 
-/// Спрятать всё: музыка играет, остаётся только значок в трее.
 pub fn hide_all() {
     save_position();
     let _ = with_mini(|m| m.hide());
@@ -152,7 +147,6 @@ pub fn hide_all() {
     }
 }
 
-/// Клик по значку трея: вернуть то окно, которое было последним.
 pub fn restore() {
     if MINI_MODE.with(Cell::get) { show_mini() } else { show_main() }
 }

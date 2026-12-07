@@ -58,7 +58,6 @@ export component TrackItem inherits Rectangle {
     callback like;
     callback station;
     height: 52px;
-    // строка показана (ListView создаёт только видимые) — попросить обложку
     init => { root.need-cover(root.idx); }
     changed idx => { root.need-cover(root.idx); }
     background: ta.has-hover ? Palette.hover : transparent;
@@ -127,8 +126,6 @@ export component TrackItem inherits Rectangle {
     }
 }
 
-
-// Волна трека: сыгранная часть — акцентом, клик — перемотка (0..1).
 export component Waveform inherits Rectangle {
     in property <[float]> bars;
     in property <float> progress;
@@ -145,7 +142,6 @@ export component Waveform inherits Rectangle {
     }
 }
 
-// Поле поиска: крупное, скруглённое, с лупой и кнопкой «очистить».
 export component SearchBox inherits Rectangle {
     in-out property <string> text <=> input.text;
     out property <bool> typing: input.has-focus;
@@ -202,7 +198,6 @@ export component SearchBox inherits Rectangle {
     }
 }
 
-// Строка недавнего запроса / подсказки: клик — искать, ✕ (для недавних) — убрать.
 export component QueryRow inherits Rectangle {
     in property <string> query;
     in property <bool> removable;

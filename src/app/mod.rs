@@ -1,5 +1,3 @@
-//! Склейка UI: создаёт окно, потоки и состояние, раздаёт колбэки модулям.
-
 mod integrations;
 mod jobs;
 mod media;
@@ -159,7 +157,6 @@ pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
     ui.on_key(|key, shift, ctrl, typing| playback::hotkey(&key, shift, ctrl, typing));
 
     ui.on_quit(quit);
-    // крестик: в трей (по настройке) или выход
     ui.window().on_close_requested(|| {
         if sound::config::Config::load_from(&config_path()).close_to_tray {
             mini::hide_all();
@@ -177,13 +174,11 @@ pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
         }
     });
 
-    // окна могут быть все спрятаны (только трей) — цикл живёт до явного выхода
     ui.show().expect("окно");
     slint::run_event_loop_until_quit().expect("цикл окна");
     persist();
 }
 
-/// Сохранить то, что меняется во время работы (громкость, client_id, позиция мини-плеера).
 fn persist() {
     mini::save_position();
     let (volume, client_id) = with_state(|st| (st.volume, st.api.client_id()));
@@ -193,18 +188,16 @@ fn persist() {
     });
 }
 
-/// Полный выход: остановить звук, сохранить состояние, закрыть цикл (остальные потоки умрут с процессом).
 pub fn quit() {
     with_state(|st| {
         let _ = st.player.send(PlayerCmd::Stop);
-        st.finish_current(); // недослушанный трек тоже попадает в историю
+        st.finish_current();
     });
     state::flush_events();
     mini::hide_all();
     let _ = slint::quit_event_loop();
 }
 
-/// `--autoplay`: лайки стартуют сами после загрузки; ленту и станцию запрашиваем сразу.
 fn start_autoplay(ui: &AppWindow, autoplay: Result<Option<sound::cli::Autoplay>, String>) {
     use sound::cli::Autoplay;
     use state::{FEED, STATION};

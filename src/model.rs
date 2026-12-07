@@ -1,5 +1,3 @@
-//! Типы ответов api-v2 и решение, можно ли трек играть.
-
 use serde::Deserialize;
 
 #[derive(Deserialize, Clone, Debug, Default)]
@@ -8,7 +6,6 @@ pub struct Track {
     pub id: u64,
     pub title: String,
     pub user: User,
-    /// миллисекунды
     pub duration: u64,
     pub permalink_url: String,
     pub waveform_url: Option<String>,
@@ -70,7 +67,6 @@ pub struct Playlist {
     pub track_count: u32,
     pub artwork_url: Option<String>,
     pub permalink_url: String,
-    /// В ответе `/playlists/{id}` первые треки полные, остальные — заглушки только с id.
     pub tracks: Vec<Track>,
 }
 
@@ -80,12 +76,10 @@ pub struct PlaylistLike {
     pub playlist: Option<Playlist>,
 }
 
-/// Заглушка трека из плейлиста: есть id, нет названия и потоков — догружать через `/tracks?ids=`.
 pub fn is_stub(t: &Track) -> bool {
     t.title.is_empty() && t.media.transcodings.is_empty()
 }
 
-/// Элемент ленты `/stream`: трек, репост трека, плейлист и т.п.
 #[derive(Deserialize, Clone, Debug, Default)]
 #[serde(default)]
 pub struct StreamItem {
@@ -94,7 +88,6 @@ pub struct StreamItem {
     pub track: Option<Track>,
 }
 
-/// Из ленты берём треки и репосты треков (плейлисты пропускаем), без повторов.
 pub fn tracks_from_stream(items: Vec<StreamItem>) -> Vec<Track> {
     let mut seen = std::collections::HashSet::new();
     items
@@ -118,12 +111,9 @@ fn is_encrypted(tr: &Transcoding) -> bool {
     tr.format.protocol.contains("encrypted")
 }
 
-/// Чем меньше, тем лучше; None — не умеем играть (Opus, неизвестное).
 fn rank(tr: &Transcoding) -> Option<u8> {
-    // "audio/mpegurl" — ABR-плейлист, не mp3: сравниваем MIME без параметров целиком
     let mime = tr.format.mime_type.split(';').next().unwrap_or("").trim();
     let base = match (tr.format.protocol.as_str(), mime) {
-        // progressive не берём: плеер умеет только HLS
         ("hls", "audio/mpeg") => 1,
         ("hls", "audio/mp4") => 2,
         _ => return None,
@@ -192,7 +182,6 @@ mod tests {
             vec![tr("hls", "audio/mpeg", false), tr("progressive", "audio/mpeg", false)],
         );
         assert_eq!(pick_transcoding(&t).unwrap().format.protocol, "hls");
-        // плеер умеет только HLS: трек лишь с progressive — неиграбельный, а не «играет другой»
         assert_eq!(
             classify(&track("ALLOW", vec![tr("progressive", "audio/mpeg", false)])),
             Playability::Unsupported

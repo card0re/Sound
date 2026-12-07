@@ -1,5 +1,3 @@
-//! HLS (fMP4): начальный сегмент (#EXT-X-MAP) + куски .m4s, качаем по очереди в фоне.
-
 use std::io::{self, Read};
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
@@ -18,7 +16,6 @@ pub struct Playlist {
     pub segments: Vec<Segment>,
 }
 
-// shortcut: ссылки в плейлисте считаются абсолютными (у SoundCloud так); относительные — если появятся
 pub fn parse_m3u8(text: &str) -> Result<Playlist, String> {
     let mut init = None;
     let mut segments = Vec::new();
@@ -65,7 +62,6 @@ pub fn segment_for_time(segs: &[Segment], secs: f64) -> (usize, f64) {
     (segs.len().saturating_sub(1), 0.0)
 }
 
-/// fMP4 (есть #EXT-X-MAP) → "mp4", иначе сегменты — mp3.
 pub fn decoder_hint(p: &Playlist) -> &'static str {
     if p.init.is_some() { "mp4" } else { "mp3" }
 }
@@ -102,7 +98,6 @@ impl HlsReader {
         )
     }
 
-    /// Фоновый поток качает init + сегменты с `start`, держа впереди не больше 3 кусков.
     pub fn with_fetcher(
         mut fetch: impl FnMut(&str) -> io::Result<Vec<u8>> + Send + 'static,
         playlist: Playlist,
@@ -130,7 +125,7 @@ impl HlsReader {
                 }
                 let failed = result.is_err();
                 if tx.send(result).is_err() || failed {
-                    return; // читатель ушёл или сеть умерла
+                    return;
                 }
             }
         });
@@ -142,7 +137,6 @@ impl HlsReader {
         }
     }
 
-    /// Выставить true — чтение сразу закончится (нужно, чтобы смена трека не ждала сеть).
     pub fn cancel_handle(&self) -> Arc<AtomicBool> {
         self.cancel.clone()
     }
@@ -150,7 +144,6 @@ impl HlsReader {
 
 impl Read for HlsReader {
     fn read(&mut self, out: &mut [u8]) -> io::Result<usize> {
-        // читаем из звукового потока rodio: никогда не ждём сеть дольше 100 мс без проверки отмены
         while self.pos >= self.buf.len() {
             if self.cancel.load(Ordering::SeqCst) {
                 return Ok(0);
@@ -161,7 +154,7 @@ impl Read for HlsReader {
                     self.pos = 0;
                 }
                 Err(RecvTimeoutError::Timeout) => {}
-                Err(RecvTimeoutError::Disconnected) => return Ok(0), // всё скачано
+                Err(RecvTimeoutError::Disconnected) => return Ok(0),
             }
         }
         let n = out.len().min(self.buf.len() - self.pos);

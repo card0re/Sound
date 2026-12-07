@@ -1,5 +1,3 @@
-//! Очередь воспроизведения: текущий список, позиция, поколение (чтобы игнорировать события старых треков).
-
 use crate::model::{Playability, Track, classify};
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -12,7 +10,6 @@ pub enum QueueSource {
     History,
 }
 
-/// Место в очереди: трек уже загружен, известен только id (догрузим), или его больше нет на сайте.
 #[derive(Clone, Debug)]
 pub enum Slot {
     Loaded(Box<Track>),
@@ -73,8 +70,6 @@ pub fn click_action(p: Playability) -> ClickAction {
     }
 }
 
-/// Как следить за ♥ после клика в Chrome: новый лайк виден на первой странице id (новые сверху),
-/// снятый — только полным обходом, поэтому реже. (интервал, сколько раз, полный обход)
 pub fn like_poll_plan(was_liked: bool) -> (std::time::Duration, u32, bool) {
     use std::time::Duration;
     if was_liked {
@@ -91,7 +86,6 @@ pub enum AfterFailure {
     AskToken,
 }
 
-/// Что делать после ошибки трека: протухший токен — к экрану входа, 3 ошибки подряд — стоп.
 pub fn after_failure(consecutive: u32, token_invalid: bool) -> AfterFailure {
     match (token_invalid, consecutive) {
         (true, _) => AfterFailure::AskToken,
@@ -101,7 +95,6 @@ pub fn after_failure(consecutive: u32, token_invalid: bool) -> AfterFailure {
 }
 
 impl Queue {
-    /// Новая очередь продолжает счёт поколений старой, чтобы её поздние события не совпали с новыми.
     pub fn replacing(prev: Option<&Queue>, tracks: Vec<Track>, source: QueueSource) -> Queue {
         Queue {
             generation: prev.map_or(0, |q| q.generation),
@@ -118,7 +111,6 @@ impl Queue {
         }
     }
 
-    /// Очередь из id (перемешанные лайки, плейлист, история): треки догружаются пачками по мере игры.
     pub fn from_ids(ids: Vec<u64>, source: QueueSource) -> Queue {
         Queue {
             slots: ids.into_iter().map(Slot::Pending).collect(),
@@ -134,7 +126,6 @@ impl Queue {
         self.generation
     }
 
-    /// Следующий играбельный трек после текущего или первый незагруженный (тогда его надо догрузить).
     pub fn next_index(&self) -> Next {
         let from = self.pos.map_or(0, |p| p + 1);
         for i in from..self.slots.len() {
@@ -147,7 +138,6 @@ impl Queue {
         Next::End
     }
 
-    /// Совместимость: следующий уже загруженный играбельный.
     pub fn next_playable(&self) -> Option<usize> {
         match self.next_index() {
             Next::Play(i) => Some(i),
@@ -159,7 +149,6 @@ impl Queue {
         (0..self.pos?).rev().find(|&i| self.playable(i))
     }
 
-    /// До 50 незагруженных id начиная с позиции `from`.
     pub fn pending_batch(&self, from: usize) -> Vec<u64> {
         self.slots[from.min(self.slots.len())..]
             .iter()
@@ -171,7 +160,6 @@ impl Queue {
             .collect()
     }
 
-    /// Подставить догруженные треки; запрошенные, но не вернувшиеся (удалены) — помечаются пропавшими.
     pub fn fill(&mut self, requested: &[u64], tracks: Vec<Track>) {
         let mut by_id: std::collections::HashMap<u64, Track> = tracks.into_iter().map(|t| (t.id, t)).collect();
         for slot in &mut self.slots {
@@ -185,7 +173,6 @@ impl Queue {
         }
     }
 
-    /// Перемешать (Фишер–Йейтс): текущий трек — первым, остальные в случайном порядке.
     pub fn shuffle(&mut self, rng: &mut impl FnMut(usize) -> usize) {
         let start = match self.pos {
             Some(p) if p < self.slots.len() => {
@@ -201,7 +188,6 @@ impl Queue {
         }
     }
 
-    /// Повтор всей очереди: начать сначала (с перемешиванием — новая перестановка).
     pub fn restart(&mut self, rng: Option<&mut dyn FnMut(usize) -> usize>) {
         self.pos = None;
         if let Some(rng) = rng {
@@ -223,7 +209,6 @@ impl Queue {
         }
     }
 
-    /// Догрузка станции приходит асинхронно: добавляем, только если очередь всё ещё та же.
     pub fn append_if_source(&mut self, source: QueueSource, more: Vec<Track>) -> bool {
         if self.source != source {
             return false;
@@ -256,7 +241,6 @@ impl Queue {
     }
 }
 
-/// Генератор случайных индексов без крейта rand: xorshift от времени. `rng(n)` → 0..n.
 pub fn time_rng() -> impl FnMut(usize) -> usize {
     let mut x = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
@@ -416,7 +400,7 @@ mod tests {
     #[test]
     fn shuffle_keeps_current_first_and_all_tracks() {
         let mut q = Queue::new((1..=20).map(full).collect(), QueueSource::Likes);
-        q.start_at(5); // играет id 6
+        q.start_at(5);
         q.shuffle(&mut seq_rng());
         assert_eq!(q.pos, Some(0));
         assert_eq!(q.current().unwrap().id, 6);
@@ -437,7 +421,6 @@ mod tests {
     fn repeat_one_replays() {
         let mut q = Queue::new(vec![full(1), full(2)], QueueSource::Likes);
         q.start_at(1);
-        // повтор одного — играть текущую позицию ещё раз
         assert_eq!(q.pos, Some(1));
         assert!(q.current().is_some());
     }
@@ -460,7 +443,6 @@ mod tests {
         assert_eq!(q.pos, None);
         assert_ne!(q.ids(), before);
         assert_eq!(q.next_index(), Next::Play(0));
-        // без перемешивания — просто сначала, порядок тот же
         let mut plain = Queue::new((1..=3).map(full).collect(), QueueSource::Likes);
         plain.start_at(2);
         plain.restart(None);
@@ -487,7 +469,6 @@ mod tests {
     #[test]
     fn pending_tracks_skipped_when_unplayable_or_gone() {
         let mut q = Queue::from_ids(vec![1, 2, 3], QueueSource::Likes);
-        // 1 — превью, 2 — удалён с сайта (не вернулся), 3 — играет
         q.fill(&[1, 2, 3], vec![t(1, "SNIP", false), full(3)]);
         assert!(matches!(q.slots[1], Slot::Gone(2)));
         assert_eq!(q.next_index(), Next::Play(2));

@@ -1,5 +1,3 @@
-//! Аргументы командной строки: `--autoplay likes|feed|station:<track_id>` — начать играть без кликов.
-
 #[derive(Debug, PartialEq, Clone, Copy)]
 pub enum Autoplay {
     Likes,

@@ -2,7 +2,6 @@ import { Palette as StdPalette } from "std-widgets.slint";
 import { Palette } from "theme.slint";
 import { IconButton, Waveform } from "widgets.slint";
 
-// Мини-плеер: маленькое окно поверх остальных, без рамки. Таскается за фон.
 export component MiniWindow inherits Window {
     title: "Sound";
     icon: @image-url("../assets/icon.png");
@@ -22,7 +21,6 @@ export component MiniWindow inherits Window {
     in property <float> position;
     in property <float> duration;
     in property <[float]> wave;
-    // тема из настроек: наши цвета и стандартные виджеты (ползунок, поля) — в одном режиме
     in property <int> theme-mode;
     changed theme-mode => { root.apply-theme(); }
     init => {
@@ -33,7 +31,6 @@ export component MiniWindow inherits Window {
         Palette.mode = root.theme-mode;
         StdPalette.color-scheme = root.theme-mode == 1 ? ColorScheme.dark : root.theme-mode == 2 ? ColorScheme.light : ColorScheme.unknown;
     }
-
 
     callback play-pause();
     callback next();

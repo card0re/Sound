@@ -1,5 +1,3 @@
-//! Рабочие потоки: API (страницы, id, станции), разрешение потока трека, обложки.
-
 use super::AppWindow;
 use super::playback::after_change;
 use super::state::{FEED, LIKES, List, OpenPlaylist, PLAYLIST, SEARCH, STATION, State, with_state};
@@ -19,14 +17,8 @@ pub enum Job {
     Feed(Option<String>),
     Likes(Option<String>),
     Search(String, Option<String>),
-    /// `for_queue`: продолжение станции для этой очереди (а не открытие вкладки «Станция»).
-    Station {
-        seed: u64,
-        for_queue: Option<QueueSource>,
-    },
-    LikedIds {
-        full: bool,
-    },
+    Station { seed: u64, for_queue: Option<QueueSource> },
+    LikedIds { full: bool },
     TracksByIds(Vec<u64>),
     LikedPlaylists(Option<String>),
     OpenPlaylist(u64),
@@ -67,7 +59,7 @@ pub enum Done {
 pub fn spawn_api_worker(api: Arc<Api>, ui: slint::Weak<AppWindow>) -> Sender<Job> {
     let (tx, rx) = std::sync::mpsc::channel::<Job>();
     std::thread::spawn(move || {
-        api.ensure_client_id(); // первый запуск: client_id достаём здесь, а не в UI-потоке
+        api.ensure_client_id();
         let mut user_id = None;
         for job in rx {
             let done = match job {
@@ -147,13 +139,12 @@ pub fn spawn_api_worker(api: Arc<Api>, ui: slint::Weak<AppWindow>) -> Sender<Job
     tx
 }
 
-/// Отдельный поток, чтобы старт трека не ждал за пагинацией. Из пачки запросов берём только последний.
 pub fn spawn_resolve_worker(api: Arc<Api>, ui: slint::Weak<AppWindow>) -> Sender<(u64, Box<Track>)> {
     let (tx, rx) = std::sync::mpsc::channel::<(u64, Box<Track>)>();
     std::thread::spawn(move || {
         while let Ok(mut job) = rx.recv() {
             while let Ok(newer) = rx.try_recv() {
-                job = newer; // быстрые ⏭: старые запросы уже неактуальны
+                job = newer;
             }
             let (generation, track) = job;
             let res = resolve_source(&api, &track);
@@ -165,13 +156,11 @@ pub fn spawn_resolve_worker(api: Arc<Api>, ui: slint::Weak<AppWindow>) -> Sender
     tx
 }
 
-/// Мелкие картинки и волна трека: отдельный поток, чтобы не задерживать API и плеер.
 pub enum MediaJob {
     Cover(u64, String),
     Wave(u64, String),
 }
 
-/// Сколько столбиков у волны (под ширину окна хватает, перерисовка дешёвая).
 const WAVE_BARS: usize = 160;
 
 pub fn spawn_cover_worker(agent: ureq::Agent, ui: slint::Weak<AppWindow>) -> Sender<MediaJob> {
@@ -230,7 +219,7 @@ pub fn on_done(done: Done) {
         }
         Done::Me(Err(e)) => {
             st.lists[LIKES].loading = false;
-            st.lists[LIKES].fetched = false; // при следующем открытии «Likes» попробуем снова
+            st.lists[LIKES].fetched = false;
             st.report(&e);
         }
         Done::Page { view, append, res } => {
@@ -270,7 +259,6 @@ pub fn on_done(done: Done) {
                         st.pending_play_row = st.lists[view].tracks.iter().position(|t| classify(t) == Playability::Full);
                     }
                     if view == STATION && !append {
-                        // станцию открыли кнопкой — сразу играем
                         let first = st.lists[STATION].tracks.iter().position(|t| classify(t) == Playability::Full);
                         let autostation = std::mem::take(&mut st.autostation_pending);
                         if let Some(i) = first.filter(|_| autostation || st.current_view() == STATION) {
@@ -303,7 +291,7 @@ pub fn on_done(done: Done) {
                         .as_mut()
                         .is_some_and(|q| q.append_if_source(source, page.collection.clone()));
                     if appended && std::mem::take(&mut st.continue_after_page) {
-                        st.pending_next = true; // очередь ждала продолжения станции
+                        st.pending_next = true;
                     }
                     if appended && matches!(source, QueueSource::Station(seed) if st.station_seed == Some(seed)) {
                         let list = &mut st.lists[STATION];
@@ -326,11 +314,10 @@ pub fn on_done(done: Done) {
         Done::Liked { full, res: Ok(ids) } => {
             if full {
                 st.liked = ids;
-            } else if let Some(w) = st.like_watch.as_ref() {
-                // первая страница: годится только чтобы заметить новый лайк
-                if ids.contains(&w.id) {
-                    st.liked.insert(w.id);
-                }
+            } else if let Some(w) = st.like_watch.as_ref()
+                && ids.contains(&w.id)
+            {
+                st.liked.insert(w.id);
             }
             if let Some(w) = st.like_watch.as_ref()
                 && st.liked.contains(&w.id) != w.was_liked
@@ -415,7 +402,7 @@ pub fn on_done(done: Done) {
                         q.fill(&ids, tracks);
                     }
                     if std::mem::take(&mut st.continue_after_page) {
-                        st.pending_next = true; // догрузили — идём дальше по очереди
+                        st.pending_next = true;
                     }
                 }
                 Err(e) => super::playback::track_failed(st, &e),
@@ -440,7 +427,6 @@ pub fn on_done(done: Done) {
     after_change();
 }
 
-/// Треки открытого плейлиста в его порядке (из уже известных).
 fn rebuild_playlist_list(st: &mut State) {
     let Some(o) = st.open_playlist.as_ref() else { return };
     let tracks = o.ids.iter().filter_map(|id| o.known.get(id).cloned()).collect();
@@ -449,7 +435,6 @@ fn rebuild_playlist_list(st: &mut State) {
     list.fetched = true;
 }
 
-/// Следующая пачка заглушек плейлиста (по 50); всё догружено — снять «Загрузка…».
 fn request_playlist_batch(st: &mut State) {
     let Some(o) = st.open_playlist.as_mut() else { return };
     let mut batch = Vec::new();
@@ -467,7 +452,6 @@ fn request_playlist_batch(st: &mut State) {
     }
 }
 
-/// Открыть плейлист `i` из списка лайкнутых.
 pub fn open_playlist(st: &mut State, i: usize) {
     let Some(p) = st.playlists.get(i) else { return };
     st.open_playlist = Some(OpenPlaylist {

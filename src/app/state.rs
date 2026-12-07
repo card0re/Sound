@@ -1,5 +1,3 @@
-//! Состояние UI-потока и шина событий. Всё живёт в thread_local и трогается только из цикла Slint.
-
 use super::jobs::Job;
 use super::{AppWindow, TrackRow};
 use slint::VecModel;
@@ -15,7 +13,6 @@ use std::rc::Rc;
 use std::sync::Arc;
 use std::sync::mpsc::Sender;
 
-// Номера экранов — как `view` в ui/app.slint: 3 плейлисты, 5 история, 6 настройки, 7 плейлист (добавляются своими задачами).
 pub const SEARCH: usize = 0;
 pub const FEED: usize = 1;
 pub const LIKES: usize = 2;
@@ -30,11 +27,9 @@ pub struct List {
     pub tracks: Vec<Track>,
     pub next: Option<String>,
     pub loading: bool,
-    /// Первая страница уже запрашивалась (пустой ответ — не повод спрашивать снова).
     pub fetched: bool,
 }
 
-/// Слежка за ♥ после клика в Chrome.
 pub struct LikeWatch {
     pub id: u64,
     pub was_liked: bool,
@@ -43,16 +38,13 @@ pub struct LikeWatch {
     pub full_scan: bool,
 }
 
-/// Открытый плейлист: все id по порядку и уже догруженные треки.
 pub struct OpenPlaylist {
     pub id: u64,
     pub ids: Vec<u64>,
     pub known: std::collections::HashMap<u64, Track>,
-    /// Сколько id (с начала списка) уже запрошено.
     pub requested: usize,
 }
 
-/// Что сейчас играет и сколько реально прослушано (для истории и скробблинга).
 pub struct NowPlaying {
     pub track: Track,
     pub played_secs: f64,
@@ -75,7 +67,6 @@ pub struct State {
     pub liked: HashSet<u64>,
     pub queue: Option<Queue>,
     pub playing: bool,
-    /// Очередь доиграла до конца — «play» начинает её заново.
     pub ended: bool,
     pub volume: f32,
     pub like_watch: Option<LikeWatch>,
@@ -87,14 +78,11 @@ pub struct State {
     pub covers: CoverCache<slint::Image>,
     pub cover_inflight: HashSet<u64>,
     pub now: Option<NowPlaying>,
-    /// События копятся здесь и раздаются подписчикам вне заимствования состояния (см. flush_events).
     pub events: Vec<PlaybackEvent>,
     pub shuffle: bool,
     pub repeat: Repeat,
     pub autostation: bool,
-    /// Идёт догрузка пачки треков очереди по id.
     pub ids_loading: bool,
-    /// Очередь кончилась и запрошена автостанция — её надо сразу играть, на каком бы экране ни был.
     pub autostation_pending: bool,
     pub playlists: Vec<sound::model::Playlist>,
     pub playlists_next: Option<String>,
@@ -103,12 +91,9 @@ pub struct State {
     pub open_playlist: Option<OpenPlaylist>,
     pub search_history: sound::search_history::History,
     pub history: sound::history::History,
-    /// Подсказки запрашиваются через 250 мс после последнего нажатия; ответы старых запросов отбрасываются.
     pub suggest_timer: slint::Timer,
     pub suggest_seq: u64,
-    /// `--autoplay`: начать играть, как только загрузится нужный список.
     pub autoplay: Option<sound::cli::Autoplay>,
-    /// Строка текущего списка, которую надо запустить (после выхода из заимствования состояния).
     pub pending_play_row: Option<usize>,
 }
 
@@ -129,7 +114,6 @@ pub fn subscribe(f: impl FnMut(&PlaybackEvent) + 'static) {
     BUS.with(|b| b.borrow_mut().subscribe(f));
 }
 
-/// Раздать накопленные события. Подписчики могут вызывать with_state, но не publish.
 pub fn flush_events() {
     let events = with_state(|st| std::mem::take(&mut st.events));
     BUS.with(|b| {
@@ -151,7 +135,6 @@ impl State {
         }
     }
 
-    /// Общая реакция на ошибки API: протухший токен — экран входа, остальное — строка статуса.
     pub fn report(&self, e: &ApiError) {
         let Some(ui) = self.ui.upgrade() else { return };
         match e {
@@ -163,7 +146,6 @@ impl State {
         }
     }
 
-    /// Задание «следующая страница» для экрана со страницами (поиск, лента, лайки).
     pub fn page_job(&self, view: usize, next: Option<String>) -> Option<Job> {
         match view {
             SEARCH => Some(Job::Search(self.query.clone(), next)),
@@ -173,7 +155,6 @@ impl State {
         }
     }
 
-    /// Закрыть «сейчас играет»: в шину уходит Finished с реально прослушанным временем.
     pub fn finish_current(&mut self) {
         if let Some(n) = self.now.take() {
             self.events.push(PlaybackEvent::Finished {

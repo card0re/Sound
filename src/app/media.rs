@@ -1,12 +1,9 @@
-//! Медиаклавиши и плашка Windows (SMTC) — подписчик шины событий.
-
 use super::AppWindow;
 use super::state::subscribe;
 use slint::ComponentHandle;
 use sound::bus::PlaybackEvent;
 use souvlaki::{MediaControlEvent, MediaControls, MediaMetadata, MediaPlayback, PlatformConfig};
 
-/// Нужен HWND, а он есть только у показанного окна — вызывать после показа.
 pub fn attach(ui: &AppWindow) {
     use raw_window_handle::{HasWindowHandle, RawWindowHandle};
     let handle = ui.window().window_handle();

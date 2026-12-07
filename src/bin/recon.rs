@@ -1,10 +1,3 @@
-//! Developer tool for the SoundCloud API.
-//!   recon token <OAUTH_TOKEN> [REFRESH_TOKEN]  save tokens to the config
-//!   recon play <TRACK_ID>                       play 10 s, seek to 60 s, play 5 s more
-//!   recon fixtures                              regenerate tests/fixtures from public search results
-//!   recon icon                                  regenerate assets/icon.png
-//!   recon                                       report formats of your first 50 likes (raw replies go to %APPDATA%/Sound/recon)
-
 use serde_json::Value;
 use sound::api::{Api, BASE};
 use sound::client_id::fetch_client_id;
@@ -16,7 +9,6 @@ fn main() {
     let path = config_path();
     let mut cfg = Config::load_from(&path);
     if args.first().map(String::as_str) == Some("icon") {
-        // assets/icon.png из той же функции, что рисует значок трея
         std::fs::create_dir_all("assets").unwrap_or_else(|e| die(&e.to_string()));
         image::save_buffer(
             "assets/icon.png",
@@ -71,7 +63,6 @@ fn main() {
         }
         s
     };
-    // сырые ответы с вашего аккаунта — в папку конфига, не в репозиторий (фикстуры: `recon fixtures`)
     let dump = sound::config::config_dir().join("recon");
     std::fs::create_dir_all(&dump).unwrap_or_else(|e| die(&e.to_string()));
     let save = |name: &str, text: String| {
@@ -187,7 +178,6 @@ fn main() {
     }
 }
 
-/// Убирает track_authorization и подписи CDN из ссылок.
 fn strip(v: Value) -> Value {
     match v {
         Value::Object(m) => Value::Object(
@@ -202,7 +192,6 @@ fn strip(v: Value) -> Value {
     }
 }
 
-/// Убирает подписи CDN из ссылок плейлиста, включая URI="…" в тегах.
 fn strip_query_lines(text: &str) -> String {
     let mut out = String::new();
     for line in text.lines() {
@@ -217,7 +206,6 @@ fn strip_query_lines(text: &str) -> String {
     out
 }
 
-/// Фикстуры для тестов только из публичных данных (без аккаунта): поиск «lofi», станция и поток первого трека.
 fn public_fixtures() {
     let client_id = fetch_client_id(&sc_agent()).unwrap_or_else(|e| die(&e));
     let api = Api::new(client_id.clone(), None);
@@ -229,7 +217,6 @@ fn public_fixtures() {
         .unwrap_or_else(|e| die(&e.to_string()));
     save("search.json", redact(search.clone()));
     let mut tracks: Vec<Value> = search["collection"].as_array().cloned().unwrap_or_default();
-    // играбельные — первыми: тест разбора лайков ждёт, что первый трек играется
     tracks.sort_by_key(|t| {
         let parsed: Option<sound::model::Track> = serde_json::from_value(t.clone()).ok();
         parsed.map_or(1, |t| (classify(&t) != Playability::Full) as u8)

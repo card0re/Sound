@@ -1,11 +1,7 @@
-//! Иконка приложения, нарисованная кодом: столбики волны (бирюза) на скруглённом сланцевом квадрате.
-
 const BG: [u8; 4] = [0x1F, 0x26, 0x33, 0xFF];
 const BAR: [u8; 4] = [0x4F, 0xC2, 0xB8, 0xFF];
-/// Высоты столбиков в долях стороны.
 const BARS: [f32; 5] = [0.26, 0.48, 0.68, 0.42, 0.30];
 
-/// RGBA `size×size` (без внешних файлов: годится для трея, окна и генерации .ico/.png).
 pub fn rgba(size: u32) -> Vec<u8> {
     let n = size as f32;
     let radius = n * 0.22;
@@ -15,7 +11,6 @@ pub fn rgba(size: u32) -> Vec<u8> {
     for y in 0..size {
         for x in 0..size {
             let (fx, fy) = (x as f32 + 0.5, y as f32 + 0.5);
-            // скруглённый квадрат: точка вне скругления угла — прозрачная
             let cx = fx.clamp(radius, n - radius);
             let cy = fy.clamp(radius, n - radius);
             if (fx - cx).powi(2) + (fy - cy).powi(2) > radius * radius {

@@ -1,5 +1,3 @@
-//! Экран настроек: значения из конфига в окно и обратно. Тема применяется сразу к обоим окнам.
-
 use super::state::with_state;
 use super::{AppWindow, SettingsData};
 use slint::ComponentHandle;
@@ -48,7 +46,6 @@ pub fn install(ui: &AppWindow, cfg: &Config) {
     });
 }
 
-/// Выйти из аккаунта SoundCloud: стереть токены, остановить музыку, показать экран входа.
 fn logout() {
     update(|c| {
         c.oauth_token = None;

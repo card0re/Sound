@@ -1,8 +1,5 @@
-//! Маленькие обложки (50×50) и LRU-кэш на ограниченное число штук.
-
 use std::collections::{HashMap, VecDeque};
 
-/// `…/artworks-abc-large.jpg` → `…/artworks-abc-t50x50.jpg`
 pub fn art_url_50(url: &str) -> String {
     let file_start = url.rfind('/').map_or(0, |i| i + 1);
     let (Some(dot), Some(dash)) = (url.rfind('.'), url.rfind('-')) else {
@@ -41,7 +38,6 @@ impl<V> CoverCache<V> {
         self.map.get(&id)
     }
 
-    /// Без отметки об использовании — для перерисовки списка, чтобы не путать LRU.
     pub fn peek(&self, id: u64) -> Option<&V> {
         self.map.get(&id)
     }
@@ -57,7 +53,6 @@ impl<V> CoverCache<V> {
     }
 }
 
-/// JPEG/PNG → (RGBA, ширина, высота).
 pub fn decode_rgba(bytes: &[u8]) -> Option<(Vec<u8>, u32, u32)> {
     let img = image::load_from_memory(bytes).ok()?.into_rgba8();
     let (w, h) = img.dimensions();

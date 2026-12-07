@@ -1,5 +1,3 @@
-//! Подписчики шины событий: локальная история прослушивания.
-
 use super::state::{HISTORY, subscribe, with_state};
 use sound::bus::PlaybackEvent;
 use sound::history::Entry;

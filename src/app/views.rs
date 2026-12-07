@@ -1,5 +1,3 @@
-//! Списки треков на экране: строки, обложки, переключение видов, поиск, станция, ♥.
-
 use super::TrackRow;
 use super::jobs::Job;
 use super::state::{FEED, HISTORY, LIKES, LikeWatch, List, PLAYLIST, PLAYLISTS, SEARCH, STATION, with_state};
@@ -22,7 +20,6 @@ fn badge(p: Playability) -> String {
     }
 }
 
-/// Перестраивает строки текущего вида; неизменённые строки не трогаем.
 pub fn refresh_rows() {
     with_state(|st| {
         let Some(ui) = st.ui.upgrade() else { return };
@@ -49,7 +46,6 @@ pub fn refresh_rows() {
                     artist: t.user.username.as_str().into(),
                     duration: fmt_duration(t.duration).into(),
                     liked: st.liked.contains(&t.id),
-                    // в истории треки без потоков (догружаются при игре) — метку не показываем
                     badge: if view == HISTORY { String::new() } else { badge(classify(t)) }.into(),
                     cover: st.covers.peek(t.id).cloned().unwrap_or_default(),
                     playing: playing_id == Some(t.id),
@@ -82,8 +78,6 @@ pub fn refresh_rows() {
     });
 }
 
-/// Строка появилась на экране — нужна её обложка (если её нет в кэше и она ещё не качается).
-/// Обложки плейлистов и треков в одном кэше: у плейлистов свой диапазон ключей.
 fn playlist_key(id: u64) -> u64 {
     id | (1 << 63)
 }
@@ -119,7 +113,6 @@ pub fn select_view(v: i32) {
         if let Some(ui) = st.ui.upgrade() {
             ui.set_view(v);
         }
-        // ленту и плейлисты грузим при первом открытии, а не на старте
         let view = v as usize;
         if st.user_id.is_none() && (view == LIKES || view == PLAYLISTS) && !st.lists[LIKES].loading && !st.lists[LIKES].fetched {
             st.lists[LIKES].loading = true;
@@ -149,7 +142,6 @@ pub fn load_search_history() -> sound::search_history::History {
     sound::search_history::History::load(&history_path())
 }
 
-/// Обновить «Недавние запросы» в окне и на диске.
 fn publish_history(st: &super::state::State) {
     let _ = st.search_history.save(&history_path());
     if let Some(ui) = st.ui.upgrade() {
@@ -199,7 +191,7 @@ pub fn search(q: &str) {
     with_state(|st| {
         st.search_history.push(&q);
         publish_history(st);
-        st.suggest_seq += 1; // поздние подсказки уже не нужны
+        st.suggest_seq += 1;
         st.query = q.clone();
         st.lists[SEARCH] = List {
             loading: true,
@@ -221,7 +213,7 @@ pub fn load_more() {
             return;
         }
         if view == STATION || view == PLAYLIST || view == HISTORY {
-            return; // у станции нет страниц, плейлист догружается сам
+            return;
         }
         let list = &st.lists[view];
         let Some(next) = list.next.clone().filter(|_| !list.loading) else {
@@ -253,7 +245,6 @@ pub fn start_station(i: usize) {
     refresh_rows();
 }
 
-/// ♥: лайк ставится в Chrome (API закрыт капчей), а мы следим, когда он появится/исчезнет.
 pub fn toggle_like(i: usize) {
     let track = with_state(|st| {
         let view = st.current_view();
@@ -264,7 +255,6 @@ pub fn toggle_like(i: usize) {
     }
 }
 
-/// ♥ у текущего трека (мини-плеер).
 pub fn toggle_like_current() {
     if let Some(t) = with_state(|st| st.queue.as_ref().and_then(|q| q.current().cloned())) {
         toggle_like_track(&t);
@@ -303,7 +293,6 @@ fn toggle_like_track(t: &sound::model::Track) {
     });
 }
 
-/// Страница трека в Google Chrome; если Chrome не найден — браузер по умолчанию.
 pub fn open_in_chrome(url: &str) {
     let chrome = ["ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA"]
         .into_iter()

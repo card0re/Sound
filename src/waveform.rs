@@ -1,5 +1,3 @@
-//! Волна трека: SoundCloud отдаёт `{width, height, samples[]}` (обычно 1800 значений 0..height).
-
 #[derive(serde::Deserialize)]
 pub struct Waveform {
     pub height: u32,
@@ -10,7 +8,6 @@ pub fn parse(json: &[u8]) -> Option<Waveform> {
     serde_json::from_slice(json).ok()
 }
 
-/// Ровно `n` столбиков 0..1: максимум по каждому окну (короткий вход растягивается).
 pub fn bars(samples: &[u32], max: u32, n: usize) -> Vec<f32> {
     if samples.is_empty() || max == 0 || n == 0 {
         return Vec::new();

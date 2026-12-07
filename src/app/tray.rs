@@ -1,5 +1,3 @@
-//! Значок в трее: меню управления и подсказка с текущим треком. События приходят обработчиком, без опроса.
-
 use super::state::subscribe;
 use super::{mini, playback};
 use sound::bus::PlaybackEvent;
@@ -63,7 +61,6 @@ pub fn create() {
         if let PlaybackEvent::Started(t) = e {
             TRAY.with(|tray| {
                 if let Some(tray) = tray.borrow().as_ref() {
-                    // подсказка трея ограничена ~127 символами
                     let tip: String = format!("{} — {}", t.title, t.user.username).chars().take(120).collect();
                     let _ = tray.set_tooltip(Some(tip));
                 }

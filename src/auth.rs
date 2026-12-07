@@ -1,5 +1,3 @@
-//! oauth_token — JWT на 24 часа; читаем из него client_id и срок, чтобы вовремя обновить.
-
 pub struct JwtClaims {
     pub client_id: String,
     pub exp: u64,
@@ -20,7 +18,6 @@ pub fn jwt_claims(token: &str) -> Option<JwtClaims> {
     })
 }
 
-/// Обновлять заранее — за минуту до истечения.
 pub fn needs_refresh(exp: u64, now: u64) -> bool {
     now + 60 >= exp
 }

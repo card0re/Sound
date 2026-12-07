@@ -1,5 +1,3 @@
-//! Что играет, что дальше, реакции на события плеера. События — в шину через st.events.
-
 use super::jobs::Job;
 use super::state::{
     FEED, HISTORY, LIKES, List, NowPlaying, PLAYLIST, PLAYLISTS, SEARCH, STATION, State, clear_status, flush_events, with_state,
@@ -29,7 +27,7 @@ pub fn on_player(ev: PlayerEvent) {
                 if let Some(n) = st.now.as_mut() {
                     let delta = secs - n.last_pos;
                     if delta > 0.0 && delta <= 2.5 {
-                        n.played_secs += delta; // перемотки не считаются прослушиванием
+                        n.played_secs += delta;
                     }
                     n.last_pos = secs;
                 }
@@ -56,11 +54,10 @@ pub fn on_player(ev: PlayerEvent) {
     if need_change {
         after_change();
     } else {
-        flush_events(); // тик позиции: строки списка не трогаем
+        flush_events();
     }
 }
 
-/// Отложенные переходы: выполняем вне заимствования состояния.
 pub fn after_change() {
     if let Some(i) = with_state(|st| st.pending_play_row.take()) {
         play_row(i);
@@ -84,13 +81,12 @@ pub fn after_change() {
 
 enum Step {
     Start(usize),
-    /// Что-то догружается; когда придёт — переход случится сам (pending_next / continue_after_page).
     Wait,
     Stop,
 }
 
 fn load_ids(st: &mut State, ids: Vec<u64>) -> Step {
-    st.continue_after_page = true; // когда пачка придёт — идти дальше
+    st.continue_after_page = true;
     if !st.ids_loading {
         st.ids_loading = true;
         let _ = st.jobs.send(Job::TracksByIds(ids));
@@ -98,7 +94,6 @@ fn load_ids(st: &mut State, ids: Vec<u64>) -> Step {
     Step::Wait
 }
 
-/// Следующий шаг по очереди: трек; догрузка; конец → ещё страницы / повтор / автостанция / стоп.
 fn advance_step(st: &mut State) -> Step {
     let Some(q) = st.queue.as_ref() else { return Step::Stop };
     let source = q.source;
@@ -111,7 +106,7 @@ fn advance_step(st: &mut State) -> Step {
         return Step::Wait;
     }
     if matches!(source, QueueSource::Station(_)) && st.station_more_loading {
-        st.continue_after_page = true; // станция ещё догружается
+        st.continue_after_page = true;
         return Step::Wait;
     }
     if st.repeat == Repeat::All {
@@ -161,7 +156,6 @@ pub fn play_row(i: usize) {
         return;
     }
     if with_state(|st| st.current_view() == HISTORY) {
-        // в истории только id: очередь с кликнутого трека дальше, треки догружаются пачками
         with_state(|st| {
             let ids: Vec<u64> = st.history.entries.iter().skip(i).map(|e| e.id).collect();
             let mut q = Queue::from_ids(ids, QueueSource::History);
@@ -214,14 +208,11 @@ fn source_of(st: &State, view: usize) -> QueueSource {
     }
 }
 
-/// Очередь для клика по строке `i` вида `view`. С перемешиванием лайки берутся всей коллекцией (по id),
-/// кликнутый трек — первым. Возвращает очередь и позицию, с которой играть.
 fn build_queue(st: &State, view: usize, i: usize) -> (Queue, usize) {
     let source = source_of(st, view);
     let tracks = st.lists[view].tracks.clone();
     let clicked = tracks[i].id;
     let (mut q, pos) = if let Some(o) = st.open_playlist.as_ref().filter(|o| view == PLAYLIST && o.ids.len() > tracks.len()) {
-        // плейлист ещё догружается: очередь по всем id, известные треки сразу на месте
         let mut q = Queue::from_ids(o.ids.clone(), source);
         q.fill(&[], tracks);
         (q, o.ids.iter().position(|&id| id == clicked).unwrap_or(0))
@@ -245,12 +236,10 @@ fn build_queue(st: &State, view: usize, i: usize) -> (Queue, usize) {
     (q, pos)
 }
 
-/// Играть трек `i` текущей очереди.
 pub fn start(i: usize) {
     with_state(|st| {
         let Some(q) = st.queue.as_mut() else { return };
         let generation = q.start_at(i);
-        // пользователь выбрал трек сам: поздние догрузки уже не должны листать очередь
         st.continue_after_page = false;
         let Some(t) = q.current().cloned() else { return };
         let _ = st.player.send(PlayerCmd::Stop);
@@ -281,7 +270,7 @@ pub fn start(i: usize) {
             ui.set_now_playing(format!("{} — {}", t.title, t.user.username).into());
             ui.set_duration(t.duration as f32 / 1000.0);
             ui.set_position(0.0);
-            ui.set_wave(Default::default()); // до загрузки волны — тонкая линия
+            ui.set_wave(Default::default());
             ui.set_playing(true);
         }
     });
@@ -304,7 +293,6 @@ pub fn play_pause() {
                 .map_or(Then::Nothing, Then::PlayRow);
         };
         if st.ended {
-            // очередь доиграла — начинаем её заново
             q.restart(None);
             return q.next_playable().map_or(Then::Nothing, Then::Restart);
         }
@@ -343,7 +331,6 @@ pub fn toggle_shuffle() {
             let current = st.queue.as_ref().and_then(|q| q.current().cloned());
             if let (Some(q), Some(cur)) = (st.queue.as_mut(), current) {
                 if q.source == QueueSource::Likes && st.liked.len() > q.slots.len() {
-                    // лайки играли постранично — теперь вся коллекция, текущий трек остаётся первым
                     let ids = std::iter::once(cur.id)
                         .chain(st.liked.iter().copied().filter(|&id| id != cur.id))
                         .collect();
@@ -413,7 +400,6 @@ pub fn set_volume(v: f32) {
     });
 }
 
-/// Очередь из лайков/поиска кончилась, а страниц ещё есть — догружаем и играем дальше.
 pub fn load_next_page_for_queue(st: &mut State) -> bool {
     if st
         .queue
@@ -436,7 +422,6 @@ pub fn load_next_page_for_queue(st: &mut State) -> bool {
     true
 }
 
-/// Ошибка трека: протухший токен — экран входа; три подряд — стоп; иначе следующий трек.
 pub fn track_failed(st: &mut State, e: &ApiError) {
     st.failures += 1;
     match after_failure(st.failures, matches!(e, ApiError::TokenInvalid)) {
@@ -455,7 +440,6 @@ pub fn track_failed(st: &mut State, e: &ApiError) {
     }
 }
 
-/// Горячая клавиша окна → действие. false — нажатие не наше (пусть обработает окно).
 pub fn hotkey(key: &str, shift: bool, ctrl: bool, typing: bool) -> bool {
     use sound::hotkeys::{Action, action};
     let Some(a) = action(key, shift, ctrl, typing) else { return false };
@@ -481,7 +465,6 @@ pub fn hotkey(key: &str, shift: bool, ctrl: bool, typing: bool) -> bool {
     true
 }
 
-/// Волна пришла: показываем, только если это всё ещё текущий трек.
 pub fn set_wave(generation: u64, bars: Vec<f32>) {
     with_state(|st| {
         if st.queue.as_ref().is_some_and(|q| q.is_current(generation))

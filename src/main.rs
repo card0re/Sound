@@ -3,7 +3,6 @@
 mod app;
 
 fn main() {
-    // программный рендерер: ~12 МБ против ~87 МБ у OpenGL (docs/benchmark.md); SLINT_BACKEND переопределяет
     if std::env::var_os("SLINT_BACKEND").is_none() {
         let _ = slint::BackendSelector::new()
             .backend_name("winit".into())

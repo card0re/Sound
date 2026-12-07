@@ -17,9 +17,7 @@ export component AppWindow inherits Window {
     default-font-family: "Segoe UI Variable Text";
     default-font-size: Palette.base;
 
-    // 0 поиск, 1 лента, 2 лайки, 3 плейлисты, 4 станция, 5 история, 6 настройки, 7 плейлист
     in-out property <int> view: 2;
-    // тема из настроек: наши цвета и стандартные виджеты (ползунок, поля) — в одном режиме
     in property <int> theme-mode;
     changed theme-mode => { root.apply-theme(); }
     function apply-theme() {
@@ -43,7 +41,6 @@ export component AppWindow inherits Window {
     in property <string> list-title;
     in property <[string]> recent;
     in property <[string]> suggestions;
-    // 0 — выкл, 1 — вся очередь, 2 — один трек
     in property <int> repeat;
 
     callback search(string);
@@ -65,7 +62,6 @@ export component AppWindow inherits Window {
     callback clear-recent();
     callback toggle-shuffle();
     callback cycle-repeat();
-    // горячие клавиши: true — нажатие обработано
     callback key(string, bool, bool, bool) -> bool;
 
     public function focus-search() {
@@ -127,11 +123,10 @@ export component AppWindow inherits Window {
                     height: root.view == 0 ? 42px : 0px;
                     accepted(text) => {
                         root.search(text);
-                        keys.focus(); // после Enter пробел снова управляет плеером
+                        keys.focus();
                     }
                     edited(text) => { root.search-edited(text); }
                 }
-                // как в оригинале: пустое поле — недавние запросы, ввод — подсказки
                 if root.query-panel: VerticalLayout {
                     padding-top: 4px;
                     spacing: 2px;
@@ -197,7 +192,6 @@ export component AppWindow inherits Window {
                 }
             }
         }
-        // волна трека (или тонкая линия, пока её нет); клик — перемотка
         if root.wave.length > 0: Waveform {
             height: 34px;
             bars: root.wave;
@@ -276,7 +270,7 @@ export component AppWindow inherits Window {
 
     if root.need-token: Rectangle {
         background: Palette.bg;
-        TouchArea { } // поверх основного окна: клики под экран входа не проходят
+        TouchArea { }
         VerticalLayout {
             alignment: center;
             padding: 48px;

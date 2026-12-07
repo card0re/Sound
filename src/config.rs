@@ -19,7 +19,6 @@ pub struct Config {
     pub shuffle: bool,
     pub repeat: crate::queue::Repeat,
     pub autostation: bool,
-    /// Крестик главного окна прячет его в трей (иначе — выход).
     pub close_to_tray: bool,
     pub mini_pos: Option<(i32, i32)>,
     pub theme: Theme,
@@ -56,8 +55,6 @@ impl std::fmt::Debug for Config {
     }
 }
 
-/// Прочитать-изменить-записать конфиг под общим замком: продление токена (рабочий поток) и настройки
-/// (UI) пишут один файл, без замка одно изменение могло затереть другое (например, новый refresh-токен).
 pub fn update_at(path: &Path, f: impl FnOnce(&mut Config)) {
     static LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
     let _guard = LOCK.lock().unwrap_or_else(|e| e.into_inner());
@@ -70,7 +67,6 @@ pub fn update(f: impl FnOnce(&mut Config)) {
     update_at(&config_path(), f)
 }
 
-/// Сначала во временный файл, потом rename: упадём посередине — старый файл цел.
 pub fn write_atomic(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
     if let Some(dir) = path.parent() {
         std::fs::create_dir_all(dir)?;
@@ -84,7 +80,6 @@ fn appdata() -> PathBuf {
     std::env::var_os("APPDATA").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("."))
 }
 
-/// `%APPDATA%\Sound` — конфиг, история, очередь скробблов. `SOUND_CONFIG_DIR` — своя папка (тесты, второй профиль).
 pub fn config_dir() -> PathBuf {
     std::env::var_os("SOUND_CONFIG_DIR")
         .map(PathBuf::from)
@@ -103,7 +98,6 @@ impl Config {
             .unwrap_or_default()
     }
 
-    /// Конфиг из нового места; при первом запуске после переименования — переносит старый `sc-lite`.
     pub fn load_migrating() -> Config {
         Self::load_migrating_from(&config_path(), &appdata().join("sc-lite").join("config.json"))
     }
@@ -215,7 +209,6 @@ mod tests {
         .unwrap();
         assert_eq!(Config::load_migrating_from(&new, &old).oauth_token.as_deref(), Some("t"));
         assert!(new.exists());
-        // новый уже есть — старый не трогаем и не читаем
         Config {
             oauth_token: Some("new".into()),
             ..Default::default()

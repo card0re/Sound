@@ -1,5 +1,3 @@
-//! Клиент внутреннего API сайта (api-v2.soundcloud.com).
-
 use crate::model::{LikeItem, Page, Track, Transcoding};
 use serde::de::DeserializeOwned;
 use std::sync::RwLock;
@@ -37,7 +35,6 @@ pub fn map_status(status: u16, authed: bool) -> ApiError {
     }
 }
 
-/// Ответ secure.soundcloud.com/oauth/token: только 400/401 значат «refresh-токен мёртв».
 pub fn classify_refresh_status(status: u16) -> ApiError {
     match status {
         400 | 401 => ApiError::TokenInvalid,
@@ -45,7 +42,6 @@ pub fn classify_refresh_status(status: u16) -> ApiError {
     }
 }
 
-/// Подсказки `/search/queries`: тексты запросов из поля `output`.
 pub fn parse_suggestions(json: &str) -> Vec<String> {
     #[derive(serde::Deserialize)]
     struct Item {
@@ -76,7 +72,6 @@ pub struct Api {
     client_id: RwLock<String>,
     token: RwLock<Option<String>>,
     refresh: RwLock<Option<String>>,
-    /// Refresh-токен одноразовый: обновляет один поток, остальные ждут и берут результат.
     refresh_lock: std::sync::Mutex<()>,
     on_tokens: Option<OnTokens>,
 }
@@ -93,7 +88,6 @@ impl Api {
         }
     }
 
-    /// Включает автопродление: `on_tokens(access, refresh)` вызывается с новой парой, чтобы её сохранить.
     pub fn with_refresh(mut self, refresh: Option<String>, on_tokens: impl Fn(&str, &str) + Send + Sync + 'static) -> Api {
         self.refresh = RwLock::new(refresh);
         self.on_tokens = Some(Box::new(on_tokens));
@@ -113,7 +107,6 @@ impl Api {
         *self.refresh.write().unwrap() = refresh;
     }
 
-    /// Всегда текущий client_id: старый (из next_href или после смены) выкидываем.
     fn with_client_id(&self, url: &str) -> String {
         let (base, query) = url.split_once('?').unwrap_or((url, ""));
         let mut params: Vec<&str> = query.split('&').filter(|p| !p.is_empty() && !p.starts_with("client_id=")).collect();
@@ -122,8 +115,6 @@ impl Api {
         format!("{base}?{}", params.join("&"))
     }
 
-    /// POST secure.soundcloud.com/oauth/token с client_id из самого JWT.
-    /// Обновить токен, если его ещё не обновил другой поток, пока мы ждали замок.
     fn refresh_if_unchanged(&self, seen: &Option<String>) -> Result<(), ApiError> {
         let _guard = self.refresh_lock.lock().unwrap_or_else(|e| e.into_inner());
         if *self.token.read().unwrap() != *seen {
@@ -175,7 +166,7 @@ impl Api {
                 .map(|c| c.exp);
             if exp.is_some_and(|e| crate::auth::needs_refresh(e, crate::auth::now_secs())) {
                 let seen = self.token.read().unwrap().clone();
-                let _ = self.refresh_if_unchanged(&seen); // не вышло — пусть решит ответ сервера
+                let _ = self.refresh_if_unchanged(&seen);
             }
         }
         let mut retried_auth = false;
@@ -217,7 +208,6 @@ impl Api {
             .map_err(|e| ApiError::Parse(e.to_string()))
     }
 
-    /// Сырой JSON — для утилиты разведки.
     pub fn get_raw(&self, url: &str, authed: bool) -> Result<serde_json::Value, ApiError> {
         self.get_json(url, authed)
     }
@@ -241,7 +231,6 @@ impl Api {
         })
     }
 
-    /// Лента подписок: треки и репосты треков от тех, на кого подписан пользователь.
     pub fn feed(&self, next: Option<&str>) -> Result<Page<Track>, ApiError> {
         let url = next.map(str::to_string).unwrap_or_else(|| format!("{BASE}/stream?limit=50"));
         let page: Page<crate::model::StreamItem> = self.get_json(&url, true)?;
@@ -277,7 +266,6 @@ impl Api {
         self.get_json(&url, false)
     }
 
-    /// Станция отдаёт ~50 треков без next_href; продолжение — станция от последнего трека (решает очередь).
     pub fn station(&self, track_id: u64, next: Option<&str>) -> Result<Page<Track>, ApiError> {
         let url = next
             .map(str::to_string)
@@ -288,13 +276,11 @@ impl Api {
         }
     }
 
-    /// Только первая страница id лайков (новые сверху) — хватает, чтобы заметить новый лайк.
     pub fn liked_ids_first_page(&self) -> Result<std::collections::HashSet<u64>, ApiError> {
         let page: Page<u64> = self.get_json(&format!("{BASE}/me/track_likes/ids?limit=200"), true)?;
         Ok(page.collection.into_iter().collect())
     }
 
-    /// client_id ещё не известен (первый запуск) — достать с сайта. Вызывается из рабочего потока.
     pub fn ensure_client_id(&self) {
         if self.client_id().is_empty()
             && let Ok(id) = crate::client_id::fetch_client_id(&self.agent)
@@ -317,7 +303,6 @@ impl Api {
         }
     }
 
-    /// До 50 треков по id (порядок ответа не гарантирован; удалённых в ответе нет).
     pub fn tracks_by_ids(&self, ids: &[u64]) -> Result<Vec<Track>, ApiError> {
         let list = ids.iter().map(u64::to_string).collect::<Vec<_>>().join(",");
         self.get_json(&format!("{BASE}/tracks?ids={list}"), true)
