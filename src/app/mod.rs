@@ -1,5 +1,6 @@
 mod integrations;
 mod jobs;
+mod login;
 mod media;
 mod mini;
 mod playback;
@@ -20,7 +21,7 @@ use std::sync::Arc;
 
 slint::include_modules!();
 
-pub const TOKEN_HELP: &str = "Open soundcloud.com in your browser (preferably in a private window) → F12 → Application → Cookies → https://soundcloud.com and copy the oauth_token and oauth_refresh_token values. Then close the private window without signing out.";
+pub const TOKEN_HELP: &str = "Sign in once with your SoundCloud account. Sound keeps you signed in.";
 
 pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
     let cfg = Config::load_migrating();
@@ -115,28 +116,10 @@ pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
     views::refresh_rows();
 
     ui.on_submit_token(|access, refresh| {
-        let access = access.trim().to_string();
-        if access.is_empty() {
-            return;
-        }
         let refresh = Some(refresh.trim().to_string()).filter(|r| !r.is_empty());
-        sound::config::update(|c| {
-            c.oauth_token = Some(access.clone());
-            c.refresh_token = refresh.clone();
-        });
-        with_state(|st| {
-            st.api.set_token(access, refresh);
-            st.lists[LIKES] = List {
-                loading: true,
-                ..Default::default()
-            };
-            let _ = st.jobs.send(jobs::Job::Me);
-            if let Some(ui) = st.ui.upgrade() {
-                ui.set_need_token(false);
-            }
-        });
-        views::refresh_rows();
+        sign_in(access.trim().to_string(), refresh);
     });
+    ui.on_login(login::open);
     ui.on_select_view(views::select_view);
     ui.on_search(|q| views::search(&q));
     ui.on_search_edited(|q| views::search_edited(&q));
@@ -217,4 +200,26 @@ fn start_autoplay(ui: &AppWindow, autoplay: Result<Option<sound::cli::Autoplay>,
         }),
         Ok(Some(Autoplay::Likes)) | Ok(None) => {}
     }
+}
+
+pub fn sign_in(access: String, refresh: Option<String>) {
+    if access.is_empty() {
+        return;
+    }
+    sound::config::update(|c| {
+        c.oauth_token = Some(access.clone());
+        c.refresh_token = refresh.clone();
+    });
+    with_state(|st| {
+        st.api.set_token(access, refresh);
+        st.lists[LIKES] = List {
+            loading: true,
+            ..Default::default()
+        };
+        let _ = st.jobs.send(jobs::Job::Me);
+        if let Some(ui) = st.ui.upgrade() {
+            ui.set_need_token(false);
+        }
+    });
+    views::refresh_rows();
 }

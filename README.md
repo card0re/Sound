@@ -47,14 +47,11 @@ target\release\sound.exe
 
 ## Sign in
 
-Sound uses your existing browser session; it never sees your password.
+Click **Sign in with SoundCloud** and sign in as usual (email, Google, Apple or Facebook) in the window that opens. That's it: Sound picks up the session, closes the window and keeps you signed in.
 
-1. Open soundcloud.com in a **private window** and sign in. (A separate session keeps Sound and your browser from logging each other out.)
-2. Press F12 → **Application** → **Cookies** → `https://soundcloud.com`.
-3. Copy the values of `oauth_token` and `oauth_refresh_token` into Sound's sign-in screen.
-4. Close the private window **without signing out**.
+The sign-in window is a Microsoft Edge WebView2 view (built into Windows 11). It only runs while that window is open; after it closes Sound is back to its usual footprint. Tokens are stored in `%APPDATA%\Sound\config.json`.
 
-`oauth_token` lives for 24 hours; Sound renews it with `oauth_refresh_token` automatically. Tokens are stored in `%APPDATA%\Sound\config.json`.
+If the sign-in window doesn't work for you, the same screen accepts the `oauth_token` and `oauth_refresh_token` cookies from soundcloud.com (F12 → Application → Cookies).
 
 ## Keyboard shortcuts
 

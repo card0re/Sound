@@ -5,6 +5,7 @@ import { TrackRow, NavItem, IconButton, TrackItem, Waveform, SearchBox, QueryRow
 
 export { TrackRow, SettingsData }
 export { MiniWindow } from "mini.slint";
+export { LoginWindow } from "login.slint";
 
 export component AppWindow inherits Window {
     title: "Sound";
@@ -55,6 +56,7 @@ export component AppWindow inherits Window {
     callback seek(float);
     callback set-volume(float);
     callback submit-token(string, string);
+    callback login();
     callback need-cover(int);
     callback quit();
     callback search-edited(string);
@@ -286,14 +288,28 @@ export component AppWindow inherits Window {
                 color: Palette.muted;
                 wrap: word-wrap;
             }
-            access := LineEdit { placeholder-text: "oauth_token"; input-type: password; }
-            refresh := LineEdit { input-type: password; placeholder-text: "oauth_refresh_token (optional, without it you stay signed in for a day)"; }
             Rectangle {
-                height: 36px;
+                height: 44px;
+                width: 220px;
+                border-radius: 22px;
+                background: login-ta.has-hover ? Palette.text : Palette.accent;
+                Text { text: "Sign in with SoundCloud"; color: Palette.bg; font-weight: 600; font-size: 14px; }
+                login-ta := TouchArea { clicked => { root.login(); } }
+            }
+            Text {
+                text: "Or paste the oauth_token and oauth_refresh_token cookies from soundcloud.com:";
+                color: Palette.muted;
+                font-size: 12px;
+                wrap: word-wrap;
+            }
+            access := LineEdit { placeholder-text: "oauth_token"; input-type: password; }
+            refresh := LineEdit { input-type: password; placeholder-text: "oauth_refresh_token"; }
+            Rectangle {
+                height: 32px;
                 width: 120px;
                 border-radius: 6px;
-                background: Palette.accent;
-                Text { text: "Sign in"; color: Palette.bg; font-weight: 600; }
+                background: Palette.panel;
+                Text { text: "Use cookies"; color: Palette.text; }
                 TouchArea { clicked => { root.submit-token(access.text, refresh.text); } }
             }
         }

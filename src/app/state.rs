@@ -138,10 +138,7 @@ impl State {
     pub fn report(&self, e: &ApiError) {
         let Some(ui) = self.ui.upgrade() else { return };
         match e {
-            ApiError::TokenInvalid => ask_token(
-                &ui,
-                "Your session expired: paste a new oauth_token and oauth_refresh_token from the soundcloud.com cookies.",
-            ),
+            ApiError::TokenInvalid => ask_token(&ui, "Your session expired. Sign in again."),
             e => ui.set_status(format!("Error: {e}").into()),
         }
     }

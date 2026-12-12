@@ -1,0 +1,13 @@
+import { Palette } from "theme.slint";
+
+export component LoginWindow inherits Window {
+    title: "Sign in to SoundCloud";
+    icon: @image-url("../assets/icon.png");
+    width: 1000px;
+    height: 760px;
+    background: Palette.bg;
+    Text {
+        text: "Loading…";
+        color: Palette.muted;
+    }
+}

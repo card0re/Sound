@@ -47,6 +47,10 @@ fn b64url_decode(s: &str) -> Option<Vec<u8>> {
     Some(out)
 }
 
+pub fn is_fresh(token: &str, now: u64) -> bool {
+    !token.is_empty() && jwt_claims(token).is_none_or(|c| !needs_refresh(c.exp, now))
+}
+
 pub fn now_secs() -> u64 {
     std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
@@ -76,5 +80,14 @@ mod tests {
         assert!(!needs_refresh(1000, 900));
         assert!(needs_refresh(1000, 940));
         assert!(needs_refresh(1000, 2000));
+    }
+
+    #[test]
+    fn fresh_token_check() {
+        let t = "eyJhbGciOiJSUzI1NiJ9.eyJjbGllbnRfaWQiOiJBYkMiLCJleHAiOjE3OTY3MjU1NzYsIngiOiJcdTAwZTk_In0.sig";
+        assert!(is_fresh(t, 1796725576 - 3600));
+        assert!(!is_fresh(t, 1796725576 - 30));
+        assert!(is_fresh("2-123456-7890-AbCdEf", 0));
+        assert!(!is_fresh("", 0));
     }
 }

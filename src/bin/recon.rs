@@ -18,7 +18,8 @@ fn main() {
             image::ExtendedColorType::Rgba8,
         )
         .unwrap_or_else(|e| die(&e.to_string()));
-        println!("assets/icon.png");
+        std::fs::write("assets/icon.ico", ico(&[16, 24, 32, 48, 64, 256])).unwrap_or_else(|e| die(&e.to_string()));
+        println!("assets/icon.png, assets/icon.ico");
         return;
     }
     if args.first().map(String::as_str) == Some("fixtures") {
@@ -256,6 +257,38 @@ fn public_fixtures() {
 
 fn sc_agent() -> ureq::Agent {
     sound::api::new_agent()
+}
+
+fn ico(sizes: &[u32]) -> Vec<u8> {
+    let pngs: Vec<Vec<u8>> = sizes
+        .iter()
+        .map(|&n| {
+            let mut png = Vec::new();
+            image::ImageEncoder::write_image(
+                image::codecs::png::PngEncoder::new(&mut png),
+                &sound::icon::rgba(n),
+                n,
+                n,
+                image::ExtendedColorType::Rgba8,
+            )
+            .unwrap_or_else(|e| die(&e.to_string()));
+            png
+        })
+        .collect();
+    let mut out = Vec::new();
+    out.extend([0u16, 1, sizes.len() as u16].iter().flat_map(|v| v.to_le_bytes()));
+    let mut offset = 6 + 16 * sizes.len() as u32;
+    for (&n, png) in sizes.iter().zip(&pngs) {
+        let side = if n >= 256 { 0 } else { n as u8 };
+        out.extend([side, side, 0, 0]);
+        out.extend(1u16.to_le_bytes());
+        out.extend(32u16.to_le_bytes());
+        out.extend((png.len() as u32).to_le_bytes());
+        out.extend(offset.to_le_bytes());
+        offset += png.len() as u32;
+    }
+    pngs.iter().for_each(|png| out.extend(png));
+    out
 }
 
 fn die(msg: &str) -> ! {
