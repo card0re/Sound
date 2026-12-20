@@ -28,7 +28,7 @@ impl Entry {
             artist: t.user.username.clone(),
             duration_ms: t.duration,
             permalink_url: t.permalink_url.clone(),
-            artwork_url: t.artwork_url.clone().or_else(|| t.user.avatar_url.clone()),
+            artwork_url: t.cover_url().cloned(),
             played_at,
         }
     }

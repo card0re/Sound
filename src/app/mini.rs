@@ -76,18 +76,8 @@ fn sync_track_state(m: &MiniWindow) {
             return;
         };
         m.set_liked(st.liked.contains(&t.id));
-        match st.covers.peek(t.id) {
-            Some(img) => m.set_cover(img.clone()),
-            None => {
-                if !st.cover_inflight.contains(&t.id)
-                    && let Some(url) = t.artwork_url.as_ref().or(t.user.avatar_url.as_ref())
-                {
-                    st.cover_inflight.insert(t.id);
-                    let _ = st
-                        .cover_jobs
-                        .send(super::jobs::MediaJob::Cover(t.id, sound::covers::art_url_50(url)));
-                }
-            }
+        if let Some(img) = st.covers.peek(super::views::large_cover_key(t.id)).or_else(|| st.covers.peek(t.id)) {
+            m.set_cover(img.clone());
         }
     });
 }

@@ -1,6 +1,6 @@
 import { Palette as StdPalette } from "std-widgets.slint";
 import { Palette } from "theme.slint";
-import { IconButton, Waveform } from "widgets.slint";
+import { IconButton, Waveform, PlayButton, Cover } from "widgets.slint";
 
 export component MiniWindow inherits Window {
     title: "Sound";
@@ -69,11 +69,9 @@ export component MiniWindow inherits Window {
     HorizontalLayout {
         padding: 10px;
         spacing: 12px;
-        Image {
+        Cover {
             width: 88px;
-            height: 88px;
             source: root.cover;
-            image-fit: ImageFit.cover;
         }
         VerticalLayout {
             horizontal-stretch: 1;
@@ -109,16 +107,16 @@ export component MiniWindow inherits Window {
             }
             HorizontalLayout {
                 spacing: 2px;
-                IconButton { width: 30px; height: 30px; icon: "\u{E892}"; size: 13px; clicked => { root.prev(); } }
-                IconButton { width: 30px; height: 30px; icon: root.playing ? "\u{E769}" : "\u{E768}"; size: 15px; clicked => { root.play-pause(); } }
-                IconButton { width: 30px; height: 30px; icon: "\u{E893}"; size: 13px; clicked => { root.next(); } }
+                IconButton { width: 30px; height: 30px; icon: "\u{F8AC}"; size: 13px; clicked => { root.prev(); } }
+                PlayButton { width: 30px; playing: root.playing; clicked => { root.play-pause(); } }
+                IconButton { width: 30px; height: 30px; icon: "\u{F8AD}"; size: 13px; clicked => { root.next(); } }
                 Rectangle { horizontal-stretch: 1; }
                 IconButton {
                     width: 30px;
                     height: 30px;
                     icon: root.liked ? "\u{EB52}" : "\u{EB51}";
                     size: 14px;
-                    tint: root.liked ? Palette.heart : Palette.muted;
+                    tint: root.liked ? Palette.accent : Palette.muted;
                     clicked => { root.like(); }
                 }
             }

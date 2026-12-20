@@ -70,6 +70,7 @@ fn logout() {
         if let Some(ui) = st.ui.upgrade() {
             ui.set_playing(false);
             ui.set_now_playing("".into());
+            ui.set_now_artist("".into());
             ui.set_duration(0.0);
             super::state::ask_token(&ui, super::TOKEN_HELP);
         }

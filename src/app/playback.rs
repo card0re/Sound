@@ -267,12 +267,17 @@ pub fn start(i: usize) {
             last_pos: 0.0,
         });
         if let Some(ui) = st.ui.upgrade() {
-            ui.set_now_playing(format!("{} — {}", t.title, t.user.username).into());
+            ui.set_now_playing(t.title.as_str().into());
+            ui.set_now_artist(t.user.username.as_str().into());
             ui.set_duration(t.duration as f32 / 1000.0);
             ui.set_position(0.0);
             ui.set_wave(Default::default());
             ui.set_playing(true);
         }
+        let small = t.cover_url().map(|u| sound::covers::art_url_50(u));
+        let large = small.as_ref().map(|u| u.replace("-t50x50", "-t120x120"));
+        super::views::request_cover(st, t.id, small);
+        super::views::request_cover(st, super::views::large_cover_key(t.id), large);
     });
     refresh_rows();
 }

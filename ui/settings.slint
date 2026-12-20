@@ -1,5 +1,6 @@
-import { Switch, Button, ScrollView, AboutSlint } from "std-widgets.slint";
+import { Button, ScrollView, AboutSlint } from "std-widgets.slint";
 import { Palette } from "theme.slint";
+import { Toggle } from "widgets.slint";
 
 component Segmented inherits HorizontalLayout {
     in property <[string]> options;
@@ -62,11 +63,11 @@ export component SettingsView inherits ScrollView {
             title: "Playback";
             Row {
                 label: "When the queue ends, start a station from the last track";
-                Switch { checked: SettingsData.autostation; toggled => { SettingsData.set-autostation(self.checked); } }
+                Toggle { y: (parent.height - self.height) / 2; checked: SettingsData.autostation; toggled(on) => { SettingsData.set-autostation(on); } }
             }
             Row {
-                label: "Closing the window hides it to the tray (turn off to quit on close)";
-                Switch { checked: SettingsData.close-to-tray; toggled => { SettingsData.set-close-to-tray(self.checked); } }
+                label: "Keep playing in the tray when the window is closed";
+                Toggle { y: (parent.height - self.height) / 2; checked: SettingsData.close-to-tray; toggled(on) => { SettingsData.set-close-to-tray(on); } }
             }
         }
 

@@ -32,11 +32,7 @@ pub fn attach(ui: &AppWindow) {
     subscribe(move |e| {
         let _ = match e {
             PlaybackEvent::Started(t) => {
-                let cover = t
-                    .artwork_url
-                    .as_ref()
-                    .or(t.user.avatar_url.as_ref())
-                    .map(|u| sound::covers::art_url_50(u).replace("-t50x50", "-t500x500"));
+                let cover = t.cover_url().map(|u| sound::covers::art_url_50(u).replace("-t50x50", "-t500x500"));
                 let _ = controls.set_metadata(MediaMetadata {
                     title: Some(&t.title),
                     artist: Some(&t.user.username),

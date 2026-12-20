@@ -1,7 +1,7 @@
-import { ListView, LineEdit, Slider, Palette as StdPalette } from "std-widgets.slint";
+import { ListView, LineEdit, Palette as StdPalette } from "std-widgets.slint";
 import { Palette } from "theme.slint";
 import { SettingsView, SettingsData } from "settings.slint";
-import { TrackRow, NavItem, IconButton, TrackItem, Waveform, SearchBox, QueryRow } from "widgets.slint";
+import { TrackRow, NavItem, IconButton, TrackItem, Waveform, SearchBox, QueryRow, PlayButton, Cover, VolumeBar } from "widgets.slint";
 
 export { TrackRow, SettingsData }
 export { MiniWindow } from "mini.slint";
@@ -12,7 +12,7 @@ export component AppWindow inherits Window {
     icon: @image-url("../assets/icon.png");
     preferred-width: 960px;
     preferred-height: 640px;
-    min-width: 560px;
+    min-width: 640px;
     min-height: 360px;
     background: Palette.bg;
     default-font-family: "Segoe UI Variable Text";
@@ -28,6 +28,8 @@ export component AppWindow inherits Window {
 
     in property <[TrackRow]> rows;
     in property <string> now-playing;
+    in property <string> now-artist;
+    in property <image> now-cover;
     in property <float> position;
     in property <float> duration;
     in property <bool> playing;
@@ -93,224 +95,274 @@ export component AppWindow inherits Window {
         key-pressed(e) => {
             if (root.key(
                     e.text == Key.LeftArrow ? "Left" : e.text == Key.RightArrow ? "Right"
-                    : e.text == Key.UpArrow ? "Up" : e.text == Key.DownArrow ? "Down"
-                    : e.text == Key.Escape ? "Escape" : e.text,
+                        : e.text == Key.UpArrow ? "Up" : e.text == Key.DownArrow ? "Down"
+                        : e.text == Key.Escape ? "Escape" : e.text,
                     e.modifiers.shift, e.modifiers.control, search-box.typing)) {
                 return accept;
             }
             return reject;
         }
-    VerticalLayout {
-        HorizontalLayout {
-            VerticalLayout {
-                width: 168px;
-                padding: 12px;
-                spacing: 4px;
-                NavItem { label: "Search"; active: root.view == 0; clicked => { root.select-view(0); } }
-                NavItem { label: "Feed"; active: root.view == 1; clicked => { root.select-view(1); } }
-                NavItem { label: "Likes"; active: root.view == 2; clicked => { root.select-view(2); } }
-                NavItem { label: "Playlists"; active: root.view == 3 || root.view == 7; clicked => { root.select-view(3); } }
-                NavItem { label: "Station"; active: root.view == 4; clicked => { root.select-view(4); } }
-                NavItem { label: "History"; active: root.view == 5; clicked => { root.select-view(5); } }
-                NavItem { label: "Settings"; active: root.view == 6; clicked => { root.select-view(6); } }
-                Rectangle {}
-                NavItem { label: "Quit"; active: false; clicked => { root.quit(); } }
-            }
-            VerticalLayout {
-                padding-top: 12px;
-                padding-right: 12px;
-                spacing: 8px;
-                search-box := SearchBox {
-                    visible: root.view == 0;
-                    height: root.view == 0 ? 42px : 0px;
-                    accepted(text) => {
-                        root.search(text);
-                        keys.focus();
-                    }
-                    edited(text) => { root.search-edited(text); }
+        VerticalLayout {
+            HorizontalLayout {
+                VerticalLayout {
+                    width: 168px;
+                    padding: 12px;
+                    spacing: 4px;
+                    NavItem { label: "Search"; icon: "\u{E721}"; active: root.view == 0; clicked => { root.select-view(0); } }
+                    NavItem { label: "Feed"; icon: "\u{E80F}"; active: root.view == 1; clicked => { root.select-view(1); } }
+                    NavItem { label: "Likes"; icon: "\u{EB51}"; active: root.view == 2; clicked => { root.select-view(2); } }
+                    NavItem { label: "Playlists"; icon: "\u{E90B}"; active: root.view == 3 || root.view == 7; clicked => { root.select-view(3); } }
+                    NavItem { label: "Station"; icon: "\u{EC05}"; active: root.view == 4; clicked => { root.select-view(4); } }
+                    NavItem { label: "History"; icon: "\u{E81C}"; active: root.view == 5; clicked => { root.select-view(5); } }
+                    NavItem { label: "Settings"; icon: "\u{E713}"; active: root.view == 6; clicked => { root.select-view(6); } }
+                    Rectangle {}
+                    NavItem { label: "Quit"; icon: "\u{E7E8}"; active: false; clicked => { root.quit(); } }
                 }
-                if root.query-panel: VerticalLayout {
-                    padding-top: 4px;
-                    spacing: 2px;
-                    if search-box.text == "": HorizontalLayout {
-                        height: 28px;
-                        padding-left: 14px;
-                        Text { text: "Recent searches"; color: Palette.muted; font-size: 12px; vertical-alignment: center; }
-                        Rectangle { horizontal-stretch: 1; }
-                        Rectangle {
-                            width: clear-text.preferred-width + 16px;
-                            clear-text := Text { text: "Clear"; color: clear-ta.has-hover ? Palette.text : Palette.muted; font-size: 12px; }
-                            clear-ta := TouchArea { clicked => { root.clear-recent(); } }
-                        }
-                    }
-                    for q in (search-box.text == "" ? root.recent : root.suggestions): QueryRow {
-                        query: q;
-                        removable: search-box.text == "";
-                        pick => {
-                            search-box.text = q;
-                            root.search(q);
+                VerticalLayout {
+                    padding-top: 12px;
+                    padding-right: 12px;
+                    spacing: 8px;
+                    search-box := SearchBox {
+                        visible: root.view == 0;
+                        height: root.view == 0 ? 42px : 0px;
+                        accepted(text) => {
+                            root.search(text);
                             keys.focus();
                         }
-                        remove => { root.remove-recent(q); }
+                        edited(text) => { root.search-edited(text); }
                     }
-                    Rectangle { vertical-stretch: 1; }
-                }
-                if root.view == 7: HorizontalLayout {
-                    height: 36px;
-                    spacing: 6px;
-                    IconButton { y: (parent.height - self.height) / 2; icon: "\u{E72B}"; clicked => { root.select-view(3); } }
-                    Text {
-                        text: root.list-title;
-                        color: Palette.text;
-                        font-size: 16px;
-                        font-weight: 600;
-                        vertical-alignment: center;
-                        overflow: elide;
-                    }
-                }
-                if root.view == 6: SettingsView { }
-                if !root.query-panel && root.view != 6: Rectangle {
-                    list := ListView {
-                        for row[i] in root.rows: TrackItem {
-                            track: row;
-                            idx: i;
-                            need-cover(k) => { root.need-cover(k); }
-                            play => { root.play-row(i); }
-                            like => { root.toggle-like(i); }
-                            station => { root.start-station(i); }
+                    if root.query-panel: VerticalLayout {
+                        padding-top: 4px;
+                        spacing: 2px;
+                        if search-box.text == "": HorizontalLayout {
+                            height: 28px;
+                            padding-left: 14px;
+                            Text { text: "Recent searches"; color: Palette.muted; font-size: 12px; vertical-alignment: center; }
+                            Rectangle { horizontal-stretch: 1; }
+                            Rectangle {
+                                width: clear-text.preferred-width + 16px;
+                                clear-text := Text { text: "Clear"; color: clear-ta.has-hover ? Palette.text : Palette.muted; font-size: 12px; }
+                                clear-ta := TouchArea { clicked => { root.clear-recent(); } }
+                            }
                         }
-                        changed content-y => {
-                            if (-self.content-y + self.visible-height >= self.content-height - 160px) {
-                                root.load-more();
+                        for q in (search-box.text == "" ? root.recent : root.suggestions): QueryRow {
+                            query: q;
+                            removable: search-box.text == "";
+                            pick => {
+                                search-box.text = q;
+                                root.search(q);
+                                keys.focus();
+                            }
+                            remove => { root.remove-recent(q); }
+                        }
+                        Rectangle { vertical-stretch: 1; }
+                    }
+                    if root.view == 7: HorizontalLayout {
+                        height: 36px;
+                        spacing: 6px;
+                        IconButton { y: (parent.height - self.height) / 2; icon: "\u{E72B}"; clicked => { root.select-view(3); } }
+                        Text {
+                            text: root.list-title;
+                            color: Palette.text;
+                            font-size: 16px;
+                            font-weight: 600;
+                            vertical-alignment: center;
+                            overflow: elide;
+                        }
+                    }
+                    if root.view == 6: SettingsView { }
+                    if !root.query-panel && root.view != 6: Rectangle {
+                        list := ListView {
+                            for row[i] in root.rows: TrackItem {
+                                track: row;
+                                idx: i;
+                                need-cover(k) => { root.need-cover(k); }
+                                play => { root.play-row(i); }
+                                like => { root.toggle-like(i); }
+                                station => { root.start-station(i); }
+                            }
+                            changed content-y => {
+                                if (-self.content-y + self.visible-height >= self.content-height - 160px) {
+                                    root.load-more();
+                                }
+                            }
+                        }
+                        if root.rows.length == 0: Text {
+                            text: root.loading ? "Loading…" : root.empty-text;
+                            color: Palette.muted;
+                            horizontal-alignment: center;
+                            vertical-alignment: center;
+                        }
+                    }
+                }
+            }
+            if root.wave.length > 0: Waveform {
+                height: 34px;
+                bars: root.wave;
+                progress: root.duration > 0 ? root.position / root.duration : 0;
+                seek(f) => { root.seek(f * root.duration); }
+            }
+            if root.wave.length == 0: Rectangle {
+                height: 10px;
+                background: transparent;
+                Rectangle {
+                    y: 4px;
+                    height: seek-area.has-hover ? 4px : 2px;
+                    background: Palette.wave;
+                }
+                Rectangle {
+                    x: 0;
+                    y: 4px;
+                    width: root.duration > 0 ? parent.width * clamp(root.position / root.duration, 0, 1) : 0;
+                    height: seek-area.has-hover ? 4px : 2px;
+                    background: Palette.accent;
+                }
+                seek-area := TouchArea {
+                    clicked => {
+                        if (root.duration > 0) {
+                            root.seek(self.mouse-x / self.width * root.duration);
+                        }
+                    }
+                }
+            }
+            HorizontalLayout {
+                height: 68px;
+                padding-left: 16px;
+                padding-right: 16px;
+                spacing: 12px;
+                Rectangle {
+                    min-width: 0px;
+                    preferred-width: 0px;
+                    horizontal-stretch: 1;
+                    HorizontalLayout {
+                        spacing: 12px;
+                        if root.now-playing != "": Cover {
+                            width: 44px;
+                            y: (parent.height - self.height) / 2;
+                            source: root.now-cover;
+                        }
+                        VerticalLayout {
+                            horizontal-stretch: 1;
+                            alignment: center;
+                            spacing: 2px;
+                            Text { text: root.now-playing; color: Palette.text; font-weight: 600; overflow: elide; }
+                            Text {
+                                text: root.status != "" ? root.status : root.now-artist;
+                                color: root.status != "" ? Palette.accent : Palette.muted;
+                                font-size: 12px;
+                                overflow: elide;
                             }
                         }
                     }
-                    if root.rows.length == 0: Text {
-                        text: root.loading ? "Loading…" : root.empty-text;
-                        color: Palette.muted;
-                        horizontal-alignment: center;
-                        vertical-alignment: center;
+                }
+                HorizontalLayout {
+                    spacing: 8px;
+                    IconButton {
+                        y: (parent.height - self.height) / 2;
+                        icon: "\u{E8B1}";
+                        size: 14px;
+                        tint: root.shuffle ? Palette.accent : Palette.muted;
+                        clicked => { root.toggle-shuffle(); }
+                    }
+                    IconButton { y: (parent.height - self.height) / 2; icon: "\u{F8AC}"; clicked => { root.prev(); } }
+                    PlayButton { y: (parent.height - self.height) / 2; playing: root.playing; clicked => { root.play-pause(); } }
+                    IconButton { y: (parent.height - self.height) / 2; icon: "\u{F8AD}"; clicked => { root.next(); } }
+                    IconButton {
+                        y: (parent.height - self.height) / 2;
+                        icon: root.repeat == 2 ? "\u{E8ED}" : "\u{E8EE}";
+                        size: 14px;
+                        tint: root.repeat > 0 ? Palette.accent : Palette.muted;
+                        clicked => { root.cycle-repeat(); }
+                    }
+                }
+                Rectangle {
+                    min-width: 0px;
+                    preferred-width: 0px;
+                    horizontal-stretch: 1;
+                    HorizontalLayout {
+                        spacing: 10px;
+                        Text {
+                            horizontal-stretch: 1;
+                            text: root.duration > 0 ? root.mmss(root.position) + " / " + root.mmss(root.duration) : "";
+                            color: Palette.muted;
+                            font-size: 12px;
+                            horizontal-alignment: right;
+                            vertical-alignment: center;
+                        }
+                        Text {
+                            text: root.volume == 0 ? "\u{E74F}" : "\u{E767}";
+                            font-family: "Segoe Fluent Icons";
+                            color: Palette.muted;
+                            vertical-alignment: center;
+                        }
+                        VolumeBar {
+                            width: 90px;
+                            y: (parent.height - self.height) / 2;
+                            value <=> root.volume;
+                            picked(v) => { root.set-volume(v); }
+                        }
                     }
                 }
             }
         }
-        if root.wave.length > 0: Waveform {
-            height: 34px;
-            bars: root.wave;
-            progress: root.duration > 0 ? root.position / root.duration : 0;
-            seek(f) => { root.seek(f * root.duration); }
-        }
-        if root.wave.length == 0: Rectangle {
-            height: 10px;
-            background: transparent;
-            Rectangle {
-                y: 4px;
-                height: seek-area.has-hover ? 4px : 2px;
-                background: Palette.panel;
-            }
-            Rectangle {
-                x: 0;
-                y: 4px;
-                width: root.duration > 0 ? parent.width * clamp(root.position / root.duration, 0, 1) : 0;
-                height: seek-area.has-hover ? 4px : 2px;
-                background: Palette.accent;
-            }
-            seek-area := TouchArea {
-                clicked => {
-                    if (root.duration > 0) {
-                        root.seek(self.mouse-x / self.width * root.duration);
-                    }
-                }
-            }
-        }
-        HorizontalLayout {
-            height: 60px;
-            padding-left: 12px;
-            padding-right: 16px;
-            spacing: 6px;
-            IconButton { y: (parent.height - self.height) / 2; icon: "\u{E892}"; clicked => { root.prev(); } }
-            IconButton { y: (parent.height - self.height) / 2; icon: root.playing ? "\u{E769}" : "\u{E768}"; size: 18px; clicked => { root.play-pause(); } }
-            IconButton { y: (parent.height - self.height) / 2; icon: "\u{E893}"; clicked => { root.next(); } }
-            IconButton {
-                y: (parent.height - self.height) / 2;
-                icon: "\u{E8B1}";
-                size: 14px;
-                tint: root.shuffle ? Palette.accent : Palette.muted;
-                clicked => { root.toggle-shuffle(); }
-            }
-            IconButton {
-                y: (parent.height - self.height) / 2;
-                icon: root.repeat == 2 ? "\u{E8ED}" : "\u{E8EE}";
-                size: 14px;
-                tint: root.repeat > 0 ? Palette.accent : Palette.muted;
-                clicked => { root.cycle-repeat(); }
-            }
-            VerticalLayout {
-                padding-left: 10px;
-                horizontal-stretch: 1;
-                alignment: center;
-                spacing: 2px;
-                Text { text: root.now-playing; color: Palette.text; overflow: elide; }
-                Text {
-                    text: root.status != "" ? root.status : (root.duration > 0 ? root.mmss(root.position) + " / " + root.mmss(root.duration) : "");
-                    color: root.status != "" ? Palette.heart : Palette.muted;
-                    font-size: 12px;
-                    overflow: elide;
-                }
-            }
-            Text { text: "\u{E767}"; font-family: "Segoe Fluent Icons"; color: Palette.muted; vertical-alignment: center; }
-            Slider {
-                width: 110px;
-                minimum: 0;
-                maximum: 1;
-                value <=> root.volume;
-                changed(v) => { root.set-volume(v); }
-            }
-        }
-    }
     }
 
+    property <bool> paste-cookies: false;
     if root.need-token: Rectangle {
         background: Palette.bg;
         TouchArea { }
         VerticalLayout {
+            x: (parent.width - self.width) / 2;
+            width: min(380px, parent.width - 48px);
             alignment: center;
-            padding: 48px;
-            spacing: 14px;
+            spacing: 16px;
+            Image {
+                source: @image-url("../assets/icon.png");
+                width: 72px;
+                height: 72px;
+                x: (parent.width - self.width) / 2;
+            }
             Text {
                 text: "Sign in to SoundCloud";
                 color: Palette.text;
-                font-size: 20px;
+                font-size: 22px;
                 font-weight: 600;
+                horizontal-alignment: center;
             }
             Text {
                 text: root.token-message;
                 color: Palette.muted;
+                horizontal-alignment: center;
                 wrap: word-wrap;
             }
             Rectangle {
                 height: 44px;
-                width: 220px;
                 border-radius: 22px;
-                background: login-ta.has-hover ? Palette.text : Palette.accent;
-                Text { text: "Sign in with SoundCloud"; color: Palette.bg; font-weight: 600; font-size: 14px; }
+                background: login-ta.has-hover ? Palette.accent.brighter(15%) : Palette.accent;
+                accessible-role: button;
+                accessible-label: "Sign in";
+                accessible-action-default => { root.login(); }
+                Text { text: "Sign in"; color: Palette.bg; font-weight: 600; font-size: 14px; }
                 login-ta := TouchArea { clicked => { root.login(); } }
             }
-            Text {
-                text: "Or paste the oauth_token and oauth_refresh_token cookies from soundcloud.com:";
-                color: Palette.muted;
+            if !root.paste-cookies: Text {
+                text: "Use cookies instead";
+                color: cookies-ta.has-hover ? Palette.text : Palette.muted;
                 font-size: 12px;
-                wrap: word-wrap;
+                horizontal-alignment: center;
+                cookies-ta := TouchArea { clicked => { root.paste-cookies = true; } }
             }
-            access := LineEdit { placeholder-text: "oauth_token"; input-type: password; }
-            refresh := LineEdit { input-type: password; placeholder-text: "oauth_refresh_token"; }
-            Rectangle {
-                height: 32px;
-                width: 120px;
-                border-radius: 6px;
-                background: Palette.panel;
-                Text { text: "Use cookies"; color: Palette.text; }
-                TouchArea { clicked => { root.submit-token(access.text, refresh.text); } }
+            if root.paste-cookies: VerticalLayout {
+                spacing: 8px;
+                access := LineEdit { placeholder-text: "oauth_token"; input-type: password; }
+                refresh := LineEdit { input-type: password; placeholder-text: "oauth_refresh_token"; }
+                Rectangle {
+                    height: 34px;
+                    border-radius: 17px;
+                    background: use-ta.has-hover ? Palette.hover : Palette.panel;
+                    Text { text: "Use cookies"; color: Palette.text; }
+                    use-ta := TouchArea { clicked => { root.submit-token(access.text, refresh.text); } }
+                }
             }
         }
     }

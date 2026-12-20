@@ -1,6 +1,6 @@
 use super::TrackRow;
 use super::jobs::Job;
-use super::state::{FEED, HISTORY, LIKES, LikeWatch, List, PLAYLIST, PLAYLISTS, SEARCH, STATION, with_state};
+use super::state::{FEED, HISTORY, LIKES, LikeWatch, List, PLAYLIST, PLAYLISTS, SEARCH, STATION, State, with_state};
 use slint::{Model, SharedString};
 use sound::covers::art_url_50;
 use sound::model::{Playability, classify};
@@ -25,6 +25,7 @@ pub fn refresh_rows() {
         let Some(ui) = st.ui.upgrade() else { return };
         let view = st.current_view();
         let playing_id = st.queue.as_ref().and_then(|q| q.current()).map(|t| t.id);
+        ui.set_now_cover(playing_id.and_then(|id| st.covers.peek(id)).cloned().unwrap_or_default());
         let list = &st.lists[view];
         let rows: Vec<TrackRow> = if view == PLAYLISTS {
             st.playlists
@@ -82,28 +83,34 @@ fn playlist_key(id: u64) -> u64 {
     id | (1 << 63)
 }
 
+pub fn large_cover_key(id: u64) -> u64 {
+    id | (1 << 62)
+}
+
+pub fn request_cover(st: &mut State, key: u64, url: Option<String>) {
+    if let Some(url) = url
+        && st.covers.get(key).is_none()
+        && st.cover_inflight.insert(key)
+    {
+        let _ = st.cover_jobs.send(super::jobs::MediaJob::Cover(key, url));
+    }
+}
+
 pub fn need_cover(i: usize) {
     with_state(|st| {
         let view = st.current_view();
-        if view == PLAYLISTS {
-            let Some(p) = st.playlists.get(i) else { return };
-            let key = playlist_key(p.id);
-            if st.covers.get(key).is_none()
-                && !st.cover_inflight.contains(&key)
-                && let Some(url) = p.artwork_url.as_ref().or(p.user.avatar_url.as_ref())
-            {
-                st.cover_inflight.insert(key);
-                let _ = st.cover_jobs.send(super::jobs::MediaJob::Cover(key, art_url_50(url)));
-            }
-            return;
-        }
-        let Some(t) = st.lists[view].tracks.get(i) else { return };
-        if st.covers.get(t.id).is_some() || st.cover_inflight.contains(&t.id) {
-            return;
-        }
-        if let Some(url) = t.artwork_url.as_ref().or(t.user.avatar_url.as_ref()) {
-            st.cover_inflight.insert(t.id);
-            let _ = st.cover_jobs.send(super::jobs::MediaJob::Cover(t.id, art_url_50(url)));
+        let wanted = if view == PLAYLISTS {
+            st.playlists.get(i).map(|p| {
+                (
+                    playlist_key(p.id),
+                    p.artwork_url.as_ref().or(p.user.avatar_url.as_ref()).map(|u| art_url_50(u)),
+                )
+            })
+        } else {
+            st.lists[view].tracks.get(i).map(|t| (t.id, t.cover_url().map(|u| art_url_50(u))))
+        };
+        if let Some((key, url)) = wanted {
+            request_cover(st, key, url);
         }
     });
 }

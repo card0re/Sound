@@ -15,6 +15,12 @@ pub struct Track {
     pub media: Media,
 }
 
+impl Track {
+    pub fn cover_url(&self) -> Option<&String> {
+        self.artwork_url.as_ref().or(self.user.avatar_url.as_ref())
+    }
+}
+
 #[derive(Deserialize, Clone, Debug, Default)]
 #[serde(default)]
 pub struct User {
