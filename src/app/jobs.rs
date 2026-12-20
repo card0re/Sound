@@ -194,10 +194,11 @@ pub fn spawn_cover_worker(agent: ureq::Agent, ui: slint::Weak<AppWindow>) -> Sen
                 with_state(|st| {
                     st.cover_inflight.remove(&id);
                     if let Some((rgba, w, h)) = img {
-                        st.covers.put(
-                            id,
-                            slint::Image::from_rgba8(slint::SharedPixelBuffer::clone_from_slice(&rgba, w, h)),
-                        );
+                        let img = slint::Image::from_rgba8(slint::SharedPixelBuffer::clone_from_slice(&rgba, w, h));
+                        match super::views::large_cover_id(id) {
+                            Some(track) => st.large_cover = Some((track, img)),
+                            None => st.covers.put(id, img),
+                        }
                     }
                 });
                 refresh_rows();

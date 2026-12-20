@@ -2,7 +2,7 @@
 
 # Sound
 
-SoundCloud for Windows without a browser inside. A native Rust app that uses about 15 MB of RAM.
+SoundCloud for Windows without a browser inside. A native Rust app that uses under 20 MB of RAM.
 
 ### [⬇ Download sound.exe](https://github.com/card0re/Sound/releases/latest/download/sound.exe)
 

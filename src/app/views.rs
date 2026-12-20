@@ -83,8 +83,14 @@ fn playlist_key(id: u64) -> u64 {
     id | (1 << 63)
 }
 
+const LARGE: u64 = 1 << 62;
+
 pub fn large_cover_key(id: u64) -> u64 {
-    id | (1 << 62)
+    id | LARGE
+}
+
+pub fn large_cover_id(key: u64) -> Option<u64> {
+    (key & LARGE != 0).then_some(key & !LARGE)
 }
 
 pub fn request_cover(st: &mut State, key: u64, url: Option<String>) {

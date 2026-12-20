@@ -1,19 +1,19 @@
 # Benchmark
 
 Measured with [`bench/bench.ps1`](../bench/bench.ps1): once a second it sums private bytes, working set and CPU time of the
-app's **whole process tree** (web-based apps run many processes), for 10 minutes of playing likes.
+app's **whole process tree** (web-based apps run many processes), while playing likes.
 
 ## Sound
 
-Windows 11, release build, software renderer, `--autoplay likes`, 10 minutes, 494 samples.
+Windows 11, release build, software renderer, `--autoplay likes`, v0.1.4, 4 minutes, 194 samples.
 
 | | average | peak |
 |---|---|---|
-| Private memory | 15.0 MB | 16.2 MB |
-| Working set | 43.9 MB | 45.2 MB |
-| CPU (% of one core) | 0.74 % | |
+| Private memory | 17.7 MB | 19.1 MB |
+| Working set | 58.2 MB | 59.6 MB |
+| CPU (% of one core) | 0.79 % | |
 | Processes | 1 | |
-| Cold start to window | 104 ms | |
+| Time to window | under 0.1 s, about 1 s on the very first launch | |
 | `sound.exe` size | ~20 MB, no runtime to install | |
 
 ## Official app

@@ -4,16 +4,20 @@ use slint::ComponentHandle;
 use sound::bus::PlaybackEvent;
 use souvlaki::{MediaControlEvent, MediaControls, MediaMetadata, MediaPlayback, PlatformConfig};
 
-pub fn attach(ui: &AppWindow) {
+pub fn hwnd(window: &slint::Window) -> Option<*mut std::ffi::c_void> {
     use raw_window_handle::{HasWindowHandle, RawWindowHandle};
-    let handle = ui.window().window_handle();
-    let Some(RawWindowHandle::Win32(h)) = handle.window_handle().ok().map(|w| w.as_raw()) else {
-        return;
-    };
+    match window.window_handle().window_handle().ok()?.as_raw() {
+        RawWindowHandle::Win32(h) => Some(h.hwnd.get() as *mut std::ffi::c_void),
+        _ => None,
+    }
+}
+
+pub fn attach(ui: &AppWindow) {
+    let Some(hwnd) = hwnd(ui.window()) else { return };
     let Ok(mut controls) = MediaControls::new(PlatformConfig {
         display_name: "Sound",
         dbus_name: "sound",
-        hwnd: Some(h.hwnd.get() as *mut std::ffi::c_void),
+        hwnd: Some(hwnd),
     }) else {
         return;
     };

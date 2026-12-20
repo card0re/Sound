@@ -77,6 +77,7 @@ pub struct State {
     pub continue_after_page: bool,
     pub covers: CoverCache<slint::Image>,
     pub cover_inflight: HashSet<u64>,
+    pub large_cover: Option<(u64, slint::Image)>,
     pub now: Option<NowPlaying>,
     pub events: Vec<PlaybackEvent>,
     pub shuffle: bool,

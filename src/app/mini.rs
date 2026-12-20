@@ -76,7 +76,13 @@ fn sync_track_state(m: &MiniWindow) {
             return;
         };
         m.set_liked(st.liked.contains(&t.id));
-        if let Some(img) = st.covers.peek(super::views::large_cover_key(t.id)).or_else(|| st.covers.peek(t.id)) {
+        if let Some(img) = st
+            .large_cover
+            .as_ref()
+            .filter(|(id, _)| *id == t.id)
+            .map(|(_, img)| img)
+            .or_else(|| st.covers.peek(t.id))
+        {
             m.set_cover(img.clone());
         }
     });
@@ -138,7 +144,24 @@ pub fn hide_all() {
 }
 
 pub fn restore() {
-    if MINI_MODE.with(Cell::get) { show_mini() } else { show_main() }
+    if MINI_MODE.with(Cell::get) {
+        show_mini();
+        let _ = with_mini(|m| to_front(m.window()));
+    } else {
+        show_main();
+        if let Some(ui) = main_window() {
+            to_front(ui.window());
+        }
+    }
+}
+
+fn to_front(window: &slint::Window) {
+    window.set_minimized(false);
+    #[cfg(windows)]
+    if let Some(hwnd) = super::media::hwnd(window) {
+        use windows::Win32::{Foundation::HWND, UI::WindowsAndMessaging::SetForegroundWindow};
+        let _ = unsafe { SetForegroundWindow(HWND(hwnd)) };
+    }
 }
 
 pub fn save_position() {

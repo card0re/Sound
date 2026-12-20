@@ -5,6 +5,7 @@ mod media;
 mod mini;
 mod playback;
 mod settings;
+mod single;
 mod state;
 mod tray;
 mod views;
@@ -24,6 +25,7 @@ slint::include_modules!();
 pub const TOKEN_HELP: &str = "Sign in once with your SoundCloud account. Sound keeps you signed in.";
 
 pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
+    let Some(instance) = single::claim() else { return };
     media::register_identity();
     let cfg = Config::load_migrating();
     let ui = AppWindow::new().expect("окно");
@@ -47,6 +49,7 @@ pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
     ui.set_rows(ModelRc::from(rows.clone()));
     ui.set_volume(cfg.volume);
     ui.set_view(LIKES as i32);
+    single::listen(instance, ui.as_weak());
     state::install(State {
         ui: ui.as_weak(),
         jobs: jobs::spawn_api_worker(api.clone(), ui.as_weak()),
@@ -73,6 +76,7 @@ pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
         continue_after_page: false,
         covers: CoverCache::new(300),
         cover_inflight: HashSet::new(),
+        large_cover: None,
         now: None,
         events: Vec::new(),
         shuffle: cfg.shuffle,
