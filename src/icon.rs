@@ -1,5 +1,5 @@
 const BG: [u8; 4] = [0x1F, 0x26, 0x33, 0xFF];
-const BAR: [u8; 4] = [0x4F, 0xC2, 0xB8, 0xFF];
+const BAR: [u8; 4] = [0xF7, 0x4C, 0x00, 0xFF];
 const BARS: [f32; 5] = [0.26, 0.48, 0.68, 0.42, 0.30];
 
 pub fn rgba(size: u32) -> Vec<u8> {
