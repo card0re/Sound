@@ -36,7 +36,11 @@ The official app is a web page inside Microsoft Edge/WebView2. Sound plays the s
 
 ## Install
 
-Download `sound.exe` from [Releases](https://github.com/card0re/Sound/releases) and run it. No installer, no runtime.
+**[Download sound.exe](https://github.com/card0re/Sound/releases/latest/download/sound.exe)** and run it. No installer, no runtime. All versions are in [Releases](https://github.com/card0re/Sound/releases).
+
+The file is built by GitHub Actions from this repository. It isn't code-signed, so Windows SmartScreen may warn on first launch: **More info → Run anyway**.
+
+On launch Sound adds itself to the Start menu: Windows takes the name and icon for the media controls from that shortcut.
 
 Or build it yourself (Rust 1.88+):
 

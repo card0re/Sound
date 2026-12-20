@@ -32,10 +32,16 @@ pub fn attach(ui: &AppWindow) {
     subscribe(move |e| {
         let _ = match e {
             PlaybackEvent::Started(t) => {
+                let cover = t
+                    .artwork_url
+                    .as_ref()
+                    .or(t.user.avatar_url.as_ref())
+                    .map(|u| sound::covers::art_url_50(u).replace("-t50x50", "-t500x500"));
                 let _ = controls.set_metadata(MediaMetadata {
                     title: Some(&t.title),
                     artist: Some(&t.user.username),
                     duration: Some(std::time::Duration::from_millis(t.duration)),
+                    cover_url: cover.as_deref(),
                     ..Default::default()
                 });
                 controls.set_playback(MediaPlayback::Playing { progress: None })
@@ -46,4 +52,51 @@ pub fn attach(ui: &AppWindow) {
             PlaybackEvent::Progress(_) | PlaybackEvent::Finished { .. } => Ok(()),
         };
     });
+}
+
+#[cfg(windows)]
+pub fn register_identity() {
+    use windows::Win32::UI::Shell::SetCurrentProcessExplicitAppUserModelID;
+    let _ = unsafe { SetCurrentProcessExplicitAppUserModelID(windows::core::w!("card0re.Sound")) };
+    let _ = create_start_menu_shortcut("card0re.Sound");
+}
+
+#[cfg(not(windows))]
+pub fn register_identity() {}
+
+#[cfg(windows)]
+fn create_start_menu_shortcut(aumid: &str) -> windows::core::Result<()> {
+    use windows::Win32::Storage::EnhancedStorage::PKEY_AppUserModel_ID;
+    use windows::Win32::System::Com::StructuredStorage::PROPVARIANT;
+    use windows::Win32::System::Com::{
+        CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, IPersistFile, STGM_READ,
+    };
+    use windows::Win32::UI::Shell::PropertiesSystem::IPropertyStore;
+    use windows::Win32::UI::Shell::{IShellLinkW, SLGP_RAWPATH, ShellLink};
+    use windows::core::{HSTRING, Interface};
+
+    let Some(appdata) = std::env::var_os("APPDATA") else {
+        return Ok(());
+    };
+    let path = std::path::Path::new(&appdata).join(r"Microsoft\Windows\Start Menu\Programs\Sound.lnk");
+    let path = HSTRING::from(path.as_os_str());
+    let exe = HSTRING::from(std::env::current_exe()?.as_os_str());
+    unsafe {
+        CoInitializeEx(None, COINIT_APARTMENTTHREADED).ok()?;
+        let link: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
+        let file: IPersistFile = link.cast()?;
+        let store: IPropertyStore = link.cast()?;
+        if file.Load(&path, STGM_READ).is_ok() {
+            let mut target = [0u16; 1024];
+            link.GetPath(&mut target, std::ptr::null_mut(), SLGP_RAWPATH.0 as u32)?;
+            let len = target.iter().position(|&c| c == 0).unwrap_or(target.len());
+            if target[..len] == exe[..] && store.GetValue(&PKEY_AppUserModel_ID)?.to_string() == aumid {
+                return Ok(());
+            }
+        }
+        link.SetPath(&exe)?;
+        store.SetValue(&PKEY_AppUserModel_ID, &PROPVARIANT::from(aumid))?;
+        store.Commit()?;
+        file.Save(&path, true)
+    }
 }

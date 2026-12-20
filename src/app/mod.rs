@@ -24,6 +24,7 @@ slint::include_modules!();
 pub const TOKEN_HELP: &str = "Sign in once with your SoundCloud account. Sound keeps you signed in.";
 
 pub fn run(autoplay: Result<Option<sound::cli::Autoplay>, String>) {
+    media::register_identity();
     let cfg = Config::load_migrating();
     let ui = AppWindow::new().expect("окно");
 

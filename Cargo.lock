@@ -5244,6 +5244,7 @@ dependencies = [
  "tray-icon",
  "ureq",
  "urlencoding",
+ "windows",
  "winresource",
  "wry",
 ]
