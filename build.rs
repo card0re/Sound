@@ -5,6 +5,8 @@ fn main() {
         res.set_icon("assets/icon.ico");
         res.set("FileDescription", "Sound");
         res.set("ProductName", "Sound");
+        res.set("CompanyName", "card0re");
+        res.set("LegalCopyright", "Copyright (c) 2026 card0re. MIT license.");
         res.compile().unwrap();
     }
 }
