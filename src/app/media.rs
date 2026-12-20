@@ -25,6 +25,7 @@ pub fn attach(ui: &AppWindow) {
     let attached = controls.attach(move |e: MediaControlEvent| {
         let _ = weak.upgrade_in_event_loop(move |ui| match e {
             MediaControlEvent::Play | MediaControlEvent::Pause | MediaControlEvent::Toggle => ui.invoke_play_pause(),
+            MediaControlEvent::Stop => super::playback::stop_to_start(),
             MediaControlEvent::Next => ui.invoke_next(),
             MediaControlEvent::Previous => ui.invoke_prev(),
             _ => {}

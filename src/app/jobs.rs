@@ -420,6 +420,9 @@ pub fn on_done(done: Done) {
                         playlist,
                         start_secs: 0.0,
                     });
+                    if !st.playing {
+                        let _ = st.player.send(PlayerCmd::Pause);
+                    }
                 }
                 Err(e) => super::playback::track_failed(st, &e),
             }

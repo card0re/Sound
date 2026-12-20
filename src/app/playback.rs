@@ -321,6 +321,20 @@ pub fn play_pause() {
     flush_events();
 }
 
+pub fn stop_to_start() {
+    if with_state(|st| st.playing) {
+        play_pause();
+    }
+    seek(0.0);
+    with_state(|st| {
+        st.events.push(PlaybackEvent::Progress(0.0));
+        if let Some(ui) = st.ui.upgrade() {
+            ui.set_position(0.0);
+        }
+    });
+    flush_events();
+}
+
 pub fn next() {
     clear_status();
     if let Step::Start(i) = with_state(advance_step) {
