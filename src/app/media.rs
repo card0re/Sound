@@ -69,7 +69,7 @@ fn create_start_menu_shortcut(aumid: &str) -> windows::core::Result<()> {
     use windows::Win32::Storage::EnhancedStorage::PKEY_AppUserModel_ID;
     use windows::Win32::System::Com::StructuredStorage::PROPVARIANT;
     use windows::Win32::System::Com::{
-        CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, IPersistFile, STGM_READ,
+        CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, IPersistFile, STGM_READWRITE,
     };
     use windows::Win32::UI::Shell::PropertiesSystem::IPropertyStore;
     use windows::Win32::UI::Shell::{IShellLinkW, SLGP_RAWPATH, ShellLink};
@@ -86,7 +86,7 @@ fn create_start_menu_shortcut(aumid: &str) -> windows::core::Result<()> {
         let link: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
         let file: IPersistFile = link.cast()?;
         let store: IPropertyStore = link.cast()?;
-        if file.Load(&path, STGM_READ).is_ok() {
+        if file.Load(&path, STGM_READWRITE).is_ok() {
             let mut target = [0u16; 1024];
             link.GetPath(&mut target, std::ptr::null_mut(), SLGP_RAWPATH.0 as u32)?;
             let len = target.iter().position(|&c| c == 0).unwrap_or(target.len());
